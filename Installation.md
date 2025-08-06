@@ -6,9 +6,11 @@
 
 # 安装教程
 
-Releases中的安装包仅适用于 Windows 系统，Linux(Docker) 系统下的安装需要按照手动安装教程进行。
+Releases中的安装包仅适用于 Windows 系统，Linux(Docker) 系统下的安装无需下载。
 
-补充:也可参阅Alas的[设备支持文档【Emulator_cn】](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Emulator_cn)，目前仅测试了mumu12和蓝叠5国际版（Android13），若无相关说明在遵循手动安装教程
+补充: 也可参阅Alas的[设备支持文档【Emulator_cn】](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Emulator_cn)，目前仅测试了mumu12和蓝叠5国际版（Android13），若无相关说明在遵循手动安装教程
+
+## Windows
 
 ### 获取安装包
 
@@ -51,12 +53,91 @@ Releases中的安装包仅适用于 Windows 系统，Linux(Docker) 系统下的�
 > - 阿里源：`https://mirrors.aliyun.com/pypi/simple/`
 > - 通过搜索引擎获得更多的国内 pypi 镜像
 
-> #### 我的 Alas 启动后是白屏
+> #### 我的 NKAS 启动后是白屏
 >
 > <img src="Installation_cn.assets/install_white.png" alt="install_white" height="360" />
 >
 > 你可以尝试使用 `CTRL+R` 刷新页面，以及尝试 [Issue #876](https://github.com/LmeSzinc/AzurLaneAutoScript/issues/876#issuecomment-1011963386) 中的解决方案。
 >
+
+## Linux
+
+手动安装教程是为开发者编写的，使用手动安装教程需要有基本的编程知识。如果你不是正在或者有意开发 Alas，那么建议使用自动安装器，不需要阅读这一章节。Mac 和 Linux 系统下也需要手动安装。
+
+### 一、获取 Alas
+
+1. 请使用 Git，不要直接下载源码的 zip 压缩包。
+
+   假设你希望安装在 `D:/AzurLaneAutoScript`，那么就在 `D:/` 执行：
+
+
+```
+git clone https://github.com/LmeSzinc/AzurLaneAutoScript
+```
+
+> 如果你遇到了网络连接问题，重试即可
+
+2. 进入目录
+
+```
+cd AzurLaneAutoScript
+```
+
+### 二、准备运行环境
+#### （一）Linux版
+由于 Alas 使用 python 版本和依赖都比较旧，这里建议创建一个新的 python 虚拟环境，而不是使用你本机安装的 python。下面以 Anaconda 为例创建虚拟环境，当然，你也可以使用 venv 等。
+
+1. 创建名为 alas 的虚拟环境，你也可以将它命名为任意名字。python 版本必须为 3.7.6。（不要使用 3.8 或更高版本，以免带来麻烦）
+
+```
+conda create -n alas python==3.7.6 -y
+```
+
+2. 激活刚才创建的虚拟环境：
+
+```
+conda activate alas
+```
+
+3. 安装依赖（这里使用了豆瓣源）：
+
+```
+pip install -r D:\AzurLaneAutoScript\requirements.txt -i https://pypi.douban.com/simple/
+```
+
+>如果你遇到了网络连接问题，重试即可
+
+> 如果你遇到了 pip 需要更新的问题
+>
+> ```
+> WARNING: You are using pip version 21.0.1; however, version 21.1.3 is available.
+> ```
+>
+> 可以执行以下命令解决，也可以无视
+>
+> ```
+> python -m pip install --upgrade pip
+> ```
+
+> 如果你在安装 Python-Levenshtein 的时候遇到 Microsoft Visual C++ 14.0 is required，可以在 [这里](https://www.lfd.uci.edu/~gohlke/pythonlibs/) 下载它的 wheel 文件，然后用 pip 安装
+>
+> ```
+> pip install python_Levenshtein-0.12.0-cp37-cp37m-win_amd64.whl
+> ```
+
+
+### 四、运行 Alas
+
+1. 在激活虚拟环境后，执行：
+
+```
+python gui.py
+```
+
+	然后你就可以在 `http://127.0.0.1:{port}` 访问 Alas，port 默认是 22267。
+
+2. 参照 “开始使用 Alas” 一节，进行设置。
+
 
 
 ## 开始使用 NKAS
@@ -140,99 +221,3 @@ NKAS 启动时，将自动检查更新，你不需要进行其他操作。绝大
 
 注意：使用快捷方式会绕开 Alas 启动器，导致你需要手动更新 Alas。因此，这种方法仅推荐给开发人员使用。
 
-
-
-## 从网页远程控制 Alas
-
-<img src="Installation_cn.assets/alas_remote.png" alt="alas_remote" height="640" />
-
-Alas 客户端的本质，或者说 Electron 的本质，是 Node.js 服务器 + Chromium 浏览器。因此，你只需要以一下方式中的一种，启动 Alas 的 web server：
-
-- 运行 Alas 客户端
-- 在 `console.bat` 中执行 `python gui.py`
-
-然后你就可以在 `http://127.0.0.1:{port}` 访问 Alas，port 默认是 22267。
-
-如果你有幸拥有固定的公网 IP，可以直接通过 `http://{ip}:{port}` 在其他设备上访问 Alas。如果你没有固定的公网 IP（大部分国内用户都是如此），可以使用内网穿透服务，比如 [frp](https://github.com/fatedier/frp) ，以在外部访问 Alas。
-
-注意：将 Alas 暴露到公网上是危险的，任何人都可以停止你的 Alas 或修改你的设置，更糟的是，Alas 自身是不能抵御注入和攻击的。
-
-
-
-## 手动安装教程
-
-手动安装教程是为开发者编写的，使用手动安装教程需要有基本的编程知识。如果你不是正在或者有意开发 Alas，那么建议使用自动安装器，不需要阅读这一章节。Mac 和 Linux 系统下也需要手动安装。
-
-### 一、获取 Alas
-
-1. 请使用 Git，不要直接下载源码的 zip 压缩包。
-
-   假设你希望安装在 `D:/AzurLaneAutoScript`，那么就在 `D:/` 执行：
-
-
-```
-git clone https://github.com/LmeSzinc/AzurLaneAutoScript
-```
-
-> 如果你遇到了网络连接问题，重试即可
-
-2. 进入目录
-
-```
-cd AzurLaneAutoScript
-```
-
-### 二、准备运行环境
-#### （一）Linux版
-由于 Alas 使用 python 版本和依赖都比较旧，这里建议创建一个新的 python 虚拟环境，而不是使用你本机安装的 python。下面以 Anaconda 为例创建虚拟环境，当然，你也可以使用 venv 等。
-
-1. 创建名为 alas 的虚拟环境，你也可以将它命名为任意名字。python 版本必须为 3.7.6。（不要使用 3.8 或更高版本，以免带来麻烦）
-
-```
-conda create -n alas python==3.7.6 -y
-```
-
-2. 激活刚才创建的虚拟环境：
-
-```
-conda activate alas
-```
-
-3. 安装依赖（这里使用了豆瓣源）：
-
-```
-pip install -r D:\AzurLaneAutoScript\requirements.txt -i https://pypi.douban.com/simple/
-```
-
->如果你遇到了网络连接问题，重试即可
-
-> 如果你遇到了 pip 需要更新的问题
->
-> ```
-> WARNING: You are using pip version 21.0.1; however, version 21.1.3 is available.
-> ```
->
-> 可以执行以下命令解决，也可以无视
->
-> ```
-> python -m pip install --upgrade pip
-> ```
-
-> 如果你在安装 Python-Levenshtein 的时候遇到 Microsoft Visual C++ 14.0 is required，可以在 [这里](https://www.lfd.uci.edu/~gohlke/pythonlibs/) 下载它的 wheel 文件，然后用 pip 安装
->
-> ```
-> pip install python_Levenshtein-0.12.0-cp37-cp37m-win_amd64.whl
-> ```
-
-
-### 四、运行 Alas
-
-1. 在激活虚拟环境后，执行：
-
-```
-python gui.py
-```
-
-	然后你就可以在 `http://127.0.0.1:{port}` 访问 Alas，port 默认是 22267。
-
-2. 参照 “开始使用 Alas” 一节，进行设置。
