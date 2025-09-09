@@ -1,9 +1,9 @@
 ## 1. 安装
 [安装指南](https://github.com/megumiss/NIKKEAutoScript/wiki/安装指南)
 ## 2. 使用
-[PC端](https://github.com/megumiss/NIKKEAutoScript/wiki/使用指南/PC端)  
+[PC端](https://github.com/megumiss/NIKKEAutoScript/wiki/PC端使用指南)  
 
-[模拟器](https://github.com/megumiss/NIKKEAutoScript/wiki/使用指南/模拟器)  
+[模拟器](https://github.com/megumiss/NIKKEAutoScript/wiki/模拟器使用指南)  
 ## 3. 更新
 [更新指南](https://github.com/megumiss/NIKKEAutoScript/wiki/更新指南)
 ## 4. 项目配置
