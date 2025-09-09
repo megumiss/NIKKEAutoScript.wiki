@@ -7,6 +7,6 @@
 ## 3. 更新
 [更新指南](https://github.com/megumiss/NIKKEAutoScript/wiki/更新指南)
 ## 4. 项目配置
-[配置教程](https://github.com/megumiss/NIKKEAutoScript/wiki/设置指南)
+[配置教程](https://github.com/megumiss/NIKKEAutoScript/wiki/配置说明)
 ## 5. 常见问题
 [常见问题](https://github.com/megumiss/NIKKEAutoScript/wiki/常见问题)
