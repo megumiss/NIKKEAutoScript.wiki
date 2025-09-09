@@ -1,9 +1,9 @@
 # NIKKEAutoScript (NKAS) 安装指南
 
 > **寻求帮助**  
-> 如果在安装或使用过程中遇到问题，您可以通过以下方式获取帮助：
+> 如果在安装或使用过程中遇到问题，你可以通过以下方式获取帮助：
 > - 在 [GitHub Issues](https://github.com/megumiss/NIKKEAutoScript/issues) 提交问题
-> - 加入官方 QQ 群：[823265807](https://qm.qq.com/q/ibQKuQI9Ko)
+> - 加入划水 QQ 群：[823265807](https://qm.qq.com/q/ibQKuQI9Ko)
 
 ---
 
@@ -13,8 +13,9 @@
 - **Linux 用户**：通过 Docker 安装，无需下载预编译包
 
 > 💡 **重要提示**：  
+> 目前仅支持PC客户端、arm架构的模拟器和安卓设备，x86模拟器会被禁止登录
 > 本项目基于 [Alas](https://github.com/LmeSzinc/AzurLaneAutoScript) （旧版本）开发，设备支持信息可参考 [Alas 设备支持文档](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Emulator_cn)。  
-> 目前已测试通过的模拟器包括：**MuMu5.0、MuMu12 和 蓝叠5国际版（Android13）**。  
+> ~~目前已测试通过的模拟器包括：**MuMu5.0、MuMu12 和 蓝叠5国际版（Android13）**~~。  
 
 ---
 
@@ -25,7 +26,7 @@
 1. 访问 [GitHub Releases 页面](https://github.com/megumiss/NIKKEAutoScript/releases)
 2. 下载带有 **NKAS** 字样的 7Z 压缩包（**不要下载 Source Code**）
 3. 解压安装包到本地目录（建议使用**英文路径**）
-   - 完整安装需要约 **1.5 GB** 的磁盘空间
+   - 完整安装需要约 **2 GB** 的磁盘空间
 
 > ⚠️ **路径注意事项**  
 > 请务必使用**纯英文路径**解压安装包，包含中文或特殊字符的路径可能导致安装失败。
@@ -33,7 +34,7 @@
 ### 2. 编辑安装配置
 
 1. 打开解压后的文件夹，找到 `config/deploy.yaml` 配置文件
-2. 根据您的网络环境进行修改（国际用户可跳过此步骤）
+2. 根据你的网络环境进行修改（国际用户可跳过此步骤）
 
 #### 国内用户必改配置
 
@@ -48,7 +49,7 @@ PypiMirror: 'https://mirrors.aliyun.com/pypi/simple'
 ```
 
 > 💡 **配置技巧**  
-> 您可以直接将 `deploy.template-cn.yaml` 文件的内容覆盖到 `deploy.yaml` 中，这样可以一次性完成国内源配置。
+> 你可以直接将 `deploy.template-cn.yaml` 文件的内容覆盖到 `deploy.yaml` 中，这样可以一次性完成国内源配置。
 
 ### 3. 完成安装
 
@@ -65,7 +66,7 @@ PypiMirror: 'https://mirrors.aliyun.com/pypi/simple'
 安装完成后，双击 `nkas.exe` 启动程序，NKAS 桌面端将自动打开。
 
 > 💡 **替代启动方案**  
-> 如果杀毒软件误报 `nkas.exe` 为病毒，您可以将 `deploy/launcher/nkas.bat` 复制到项目根目录替代启动，两者功能完全相同。
+> 如果杀毒软件误报 `nkas.exe` 为病毒，你可以将 `deploy/launcher/nkas.bat` 复制到项目根目录替代启动，两者功能完全相同。
 
 ---
 
@@ -131,14 +132,15 @@ ERROR: No matching distribution found for XXX
 3. 使用管理员启动
 4. 如果你使用了固定ip或者dns，请尝试更改后重试
 5. 更换pip源，重新执行 `updater.bat` 
-6. 参考 [Issue #876](https://github.com/LmeSzinc/AzurLaneAutoScript/issues/876#issuecomment-1011963386) 中的解决方案（未测试）
+6. 修改 `config/deploy.yaml` 中的 `WebuiHost` 为 `127.0.0.1`，或者修改 `WebuiPort` 为其他端口
+7. 参考 [Issue #876](https://github.com/LmeSzinc/AzurLaneAutoScript/issues/876#issuecomment-1011963386) 中的解决方案（未测试）
 
 ---
 
 ## Linux 安装指南 (Ubuntu)
 
 > ⚠️ **前提要求**  
-> 本指南假设您已具备基本的 Linux 操作知识，以 Ubuntu 20.04/22.04 为例。
+> 本指南假设你已具备基本的 Linux 操作知识，以 Ubuntu 20.04/22.04 为例。
 
 ### 1. 准备运行环境
 
@@ -245,75 +247,6 @@ docker compose up -d
 
 ---
 
-## 开始使用 NKAS
-
-### 1. 模拟器配置
-
-#### 1.1 安装推荐模拟器
-- **MuMu5.0** 或 **MuMu12**
-- **蓝叠5国际版** (Android 13)
-
-#### 1.2 安装 uiautomator2
-1. 在模拟器中安装 `bin/deploy/app-uiautomator.apk`
-2. 安装后会在模拟器中看到 **ATX** 应用（小黄车图标）
-
-#### 1.3 设置模拟器分辨率
-- 分辨率：`720x1280`
-- DPI：`240`
-
-  <img src="assets/install/emulator_1.png" alt="分辨率设置" width="600">
-
-#### 1.4 特定模拟器配置
-
-- **蓝叠/雷电模拟器**：需在设置中开启 ADB
-
-  <img src="assets/install/emulator_2.png" alt="ADB设置" width="600">
-
-- **MuMu5.0/MuMu12**：需关闭保活功能
-
-  <img src="assets/install/emulator_mumu_1.png" alt="MuMu设置" width="600">
-
-#### 1.5 游戏设置建议
-- 确保安装正确的 NIKKE 客户端（国际服/港澳台服不同）
-- 游戏客户端语言必须设置为 **简体中文**
-- 游戏内推荐设置：
-
-  <img src="assets/install/game_setting1.png" alt="游戏设置1" width="300">
-  <img src="assets/install/game_setting2.png" alt="游戏设置2" width="300">
-  <img src="assets/install/game_setting3.png" alt="游戏设置3" width="300">
-  <img src="assets/install/game_setting4.png" alt="游戏设置4" width="300">
-
-> ⚠️ **重要**：**光晕效果**和**颜色分级**必须打开，如果你的游戏设置中没有这两项，请尝试重装游戏、新建模拟器。
-
-### 2. 配置 NKAS
-
-#### 2.1 基本设置
-1. 在 NKAS 侧边栏点击设置图标
-2. 配置以下关键参数：
-   - **模拟器 Serial**：模拟器的设备标识
-   - **游戏内服务器**：选择对应的游戏服务器
-   - **优化设置**：根据设备性能调整
-
-> 💡 **MuMu 用户注意**：  
-> Serial 可在 MuMu 多开管理器右上角的设置中心（MuMu5.0）或者ADB（MuMu12）找到：
-> 
-> <img src="assets/install/emulator_mumu_2.png" alt="MuMu5.0 Serial" width="600">
-> <img src="assets/install/emulator_mumu_3.png" alt="MuMu12 Serial" width="600">
-
-#### 2.2 任务配置
-1. 在侧边栏选择需要运行的任务
-2. 启用任务并配置具体参数
-
-   <img src="assets/install/usage_3.png" alt="任务配置" width="600">
-
-#### 2.3 启动任务
-1. 点击侧边栏顶部的"开始"按钮
-2. 任务队列将显示所有启用的任务
-
-   <img src="assets/install/usage_4.png" alt="任务队列" width="600">
-
----
-
 ## 从旧版 NKAS 迁移
 
 如需从旧版 NKAS 迁移到新版，请执行以下操作：
@@ -321,6 +254,7 @@ docker compose up -d
 1. 从旧版客户端复制以下文件：
    - `config/deploy.yaml`（安装配置）
    - `config/nkas.json`（用户设置）
+   - `config/nkas.acc`（账号信息）
 2. 将这些文件粘贴到新版安装目录的 `config` 文件夹中
 3. 正常安装新版客户端
 

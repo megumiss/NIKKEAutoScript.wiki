@@ -441,23 +441,23 @@ JSON 字符串格式，所有权重加和应为 1，如果只想启用某一个�
 1. 打开网站 [blablalink](https://www.blablalink.com)
 2. 点击页面上方的语言选项，选择繁体中文
 
-  <img src="assets/config/blablalink_lang1.png" alt="语言选择1" width="300">
+  <img src="assets/setting/blablalink_lang1.png" alt="语言选择1" width="300">
 
-  <img src="assets/config/blablalink_lang2.png" alt="语言选择2" width="300">
+  <img src="assets/setting/blablalink_lang2.png" alt="语言选择2" width="300">
 
 3. 点击右上角图标登入账号
 4. 登录回到 `blablalink` 主页后按F12，在开启的侧边栏中选择 `网络` 或者 `Network`，选中下方的 `Fetch/XHR`
 
-  <img src="assets/config/blablalink_f12_1.png" alt="F12" width="300">
+  <img src="assets/setting/blablalink_f12_1.png" alt="F12" width="300">
 
 5. 点击页面右上角头像图标，在侧面的窗口中找到 `GetUserProfile` 并点击
 
-  <img src="assets/config/blablalink_f12_2.png" alt="个人信息请求" width="300">
+  <img src="assets/setting/blablalink_f12_2.png" alt="个人信息请求" width="300">
 
 6. 按住并拖拽鼠标左键选中 `Cookie` 右侧区域的内容，右键复制并粘贴到 `NKAS` 的 `Cookie` 输入框中
 7. 按住并拖拽鼠标左键选中 `x-common-params` 右侧区域的内容，右键复制并粘贴到 `NKAS` 的 `XCommonParams` 输入框中
 
-  <img src="assets/config/blablalink_f12_3.png" alt="Cookie" width="300">
+  <img src="assets/setting/blablalink_f12_3.png" alt="Cookie" width="300">
 
 #### XCommonParams
 
