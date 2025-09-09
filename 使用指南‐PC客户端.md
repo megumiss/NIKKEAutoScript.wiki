@@ -19,10 +19,10 @@
 
 - 游戏内推荐设置如下：
 
-  <img src="../assets/usage/game_setting5.png" alt="游戏设置5" width="300">
-  <img src="../assets/usage/game_setting6.png" alt="游戏设置6" width="300">
-  <img src="../assets/usage/game_setting7.png" alt="游戏设置7" width="300">
-  <img src="../assets/usage/game_setting8.png" alt="游戏设置8" width="300">
+  <img src="assets/usage/game_setting5.png" alt="游戏设置5" width="300">
+  <img src="assets/usage/game_setting6.png" alt="游戏设置6" width="300">
+  <img src="assets/usage/game_setting7.png" alt="游戏设置7" width="300">
+  <img src="assets/usage/game_setting8.png" alt="游戏设置8" width="300">
 
 > ⚠️ **重要**：**光晕效果** 和 **颜色分级** 必须打开，否则脚本无法正常运行  
 > 如果设置中开启了 `自动打红圈`，**同步点击位置和准星** 必须打开，**显示伤害数字** 建议关闭  
@@ -46,13 +46,13 @@
 1. 在侧边栏选择需要运行的任务  
 2. 启用任务并配置具体参数  
 
-   <img src="../assets/usage/usage_3.png" alt="任务配置" width="600">
+   <img src="assets/usage/usage_3.png" alt="任务配置" width="600">
 
 ### 启动任务
 1. 点击侧边栏顶部的 **开始** 按钮  
 2. 任务队列将显示所有启用的任务  
 
-   <img src="../assets/usage/usage_4.png" alt="任务队列" width="600">
+   <img src="assets/usage/usage_4.png" alt="任务队列" width="600">
 
 ---
 
@@ -75,8 +75,8 @@
    - 打开系统的 `计划任务程序`
    - 点击界面右侧的 `创建任务`
    - 在常规标签页中填写名称，勾选 `只在用户登录时运行` 和 `使用最高权限运行`  
-     <img src="../assets/usage/task_1.png" alt="任务配置" width="600">
+     <img src="assets/usage/task_1.png" alt="任务配置" width="600">
    - 在触发器标签页中新建触发器，可根据自己情况设置合适的定时时间和周期，建议为每天早上8点以后
    - 在操作标签页中新建操作，选择操作为 `启动程序`，`程序或脚本` 选择路径为脚本解压路径下的 `deploy\launcher\nkas_auto.bat`  
-     <img src="../assets/usage/task_2.png" alt="任务配置" width="600">
+     <img src="assets/usage/task_2.png" alt="任务配置" width="600">
    - 点击确定
