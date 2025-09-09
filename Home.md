@@ -3,7 +3,7 @@
 ## 2. 使用
 [PC端](https://github.com/megumiss/NIKKEAutoScript/wiki/usage/pc)  
 
-[模拟器](https://github.com/megumiss/NIKKEAutoScript/wiki/eu)  
+[模拟器](https://github.com/megumiss/NIKKEAutoScript/wiki/usage/emu)  
 ## 3. 更新
 [更新指南](https://github.com/megumiss/NIKKEAutoScript/wiki/update)
 ## 4. 项目配置
