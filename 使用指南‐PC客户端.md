@@ -69,11 +69,27 @@
 ## 其他
 
 ### 快捷键/接口
+#### 默认快捷键
+
+- **F8** 更新，对应接口为 `POST 127.0.0.1:12271/api/update`  
 - **F9** 启动，对应接口为 `POST 127.0.0.1:12271/api/{配置文件名称}/start`  
 - **F10** 停止，对应接口为 `POST 127.0.0.1:12271/api/{配置文件名称}/stop`  
 - **F11** 重启，对应接口为 `POST 127.0.0.1:12271/api/restart`  
+- **Ctrl+F12** 屏幕旋转，对应接口为 `POST 127.0.0.1:12271/api/rotate`  
 
 > ⚠️ 使用快捷键时，会对所有配置文件中的实例执行对应的操作
+
+#### 自定义快捷键
+
+将 `config/shortcuts.template.yaml` 复制并重命名为 `config/shortcuts.yaml`，修改 `config/shortcuts.yaml` 即可自定义快捷键：
+- UPDATE: F8, 更新
+- START: F9, 启动
+- STOP: F10, 停止
+- RESTART: F11, 重启
+- ROTATE: Ctrl+F10, 屏幕旋转
+- DEV_TOOLS: Ctrl+Shift+I, 开发者工具
+- REFRESH: Ctrl+R, 刷新
+- HARD_REFRESH: Ctrl+Shift+R, 强制刷新
 
 ### 24小时运行
 1. NKAS默认支持24小时运行，但是需要电脑 `24小时开机`并 `永不锁屏`
@@ -88,5 +104,7 @@
      <img src="assets/usage/task_1.png" alt="任务配置" width="600">
    - 在触发器标签页中新建触发器，可根据自己情况设置合适的定时时间和周期，建议为每天早上8点以后
    - 在操作标签页中新建操作，选择操作为 `启动程序`，`程序或脚本` 选择路径为脚本解压路径下的 `deploy\launcher\nkas_auto.bat`  
-     <img src="assets/usage/task_2.png" alt="任务配置" width="600">
+     <img src="assets/usage/task_2.png" alt="任务配置1" width="600">  
+     如果需要只启动某一个配置文件下的实例，则需要添加两个参数，第一个为端口，第二个为配置文件名：
+     <img src="assets/usage/task_3.png" alt="任务配置2" width="600">
    - 点击确定
