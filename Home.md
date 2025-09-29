@@ -10,3 +10,7 @@
 [配置教程](https://github.com/megumiss/NIKKEAutoScript/wiki/配置说明)
 ## 5. 常见问题
 [常见问题](https://github.com/megumiss/NIKKEAutoScript/wiki/常见问题)
+## 6. 其他
+[游戏多开](https://github.com/megumiss/NIKKEAutoScript/wiki/游戏多开)  
+
+[后台运行](https://github.com/megumiss/NIKKEAutoScript/wiki/后台运行)  
