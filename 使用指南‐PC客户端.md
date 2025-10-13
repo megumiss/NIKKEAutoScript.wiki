@@ -103,8 +103,10 @@
    - 在常规标签页中填写名称，勾选 `只在用户登录时运行` 和 `使用最高权限运行`  
      <img src="assets/usage/task_1.png" alt="任务配置" width="600">
    - 在触发器标签页中新建触发器，可根据自己情况设置合适的定时时间和周期，建议为每天早上8点以后
+   - 修改 `config/deploy.yaml`, 在 `Webui` 下添加 `Run` 参数，具体查看 `deploy.template.yaml` 中的说明
    - 在操作标签页中新建操作，选择操作为 `启动程序`，`程序或脚本` 选择路径为脚本解压路径下的 `deploy\launcher\nkas_auto.bat`  
      <img src="assets/usage/task_2.png" alt="任务配置1" width="600">  
-     如果需要只启动某一个配置文件下的实例，则需要添加两个参数，第一个为端口，第二个为配置文件名：
+     **以下内容废弃**  
+     ~~如果需要只启动某一个配置文件下的实例，则需要添加两个参数，第一个为端口，第二个为配置文件名：~~  
      <img src="assets/usage/task_3.png" alt="任务配置2" width="600">
    - 点击确定
