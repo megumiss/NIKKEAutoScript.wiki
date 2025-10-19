@@ -24,4 +24,6 @@ NKAS同时支持PC端和模拟器（安卓），虽然模拟器天然支持后�
 
 ### PC端
 
-测试中
+参考：
+- [NKAS PC端后台使用](https://www.bilibili.com/video/BV1wcHszLE6S)
+- [三月七的远程多用户指南](https://m7a.top/#/assets/docs/Background)
