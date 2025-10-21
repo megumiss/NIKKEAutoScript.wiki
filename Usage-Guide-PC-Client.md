@@ -18,12 +18,12 @@
 
 ### The following are alternative solutions
 - Users with `1080P (1920*1080)` screens ~~cannot use it directly~~, and can try any of the following solutions:
-  1. Change the screen `Display orientation` to `Portrait`.
-  2. Use `UU Remote` (install on both phone + PC), use your phone to remote control the PC, and change the resolution to `Follow this device`. After confirming `Whether to use Super Screen`, change the resolution again to **2K/4K**. At this point, you can use your phone to remotely start the script.
-  3. Use `Windows Multi-User Remote`. For a detailed tutorial, please refer to: [March 7th's Remote Multi-User Guide](https://m7a.top/#/assets/docs/Background). This method can also achieve background operation.
-  4. NVIDIA card users can try using the DSR option in the NVIDIA Control Panel to change the screen resolution to 2K or 4K. AMD card users can do the same; there is a similar option in the AMD driver settings (called VSR). Please search for specific tutorials.
-
-> ⚠️ In a multi-monitor environment, please set the compliant monitor as the **main display** and drag the script to that screen.
+  1.  In the `PC Client` settings, check `Rotate Screen`. When you click start, the screen will rotate to portrait mode to meet the vertical resolution requirement. After the task ends, it will automatically rotate back to landscape mode, or you can use the hotkey `Ctrl+F12` to manually rotate it back to landscape.
+  2.  Use a **physical secondary monitor, graphics card spoofer (headless plug), or software-based virtual secondary screen** that meets the resolution requirements. Then, in the `PC Client` settings, check `Multi-monitor Mode` and select the `Game Window Target Screen`.
+  3. Change the screen `Display orientation` to `Portrait`.
+  4. Use `UU Remote` (install on both phone + PC), use your phone to remote control the PC, and change the resolution to `Follow this device`. After confirming `Whether to use Super Screen`, change the resolution again to **2K/4K**. At this point, you can use your phone to remotely start the script.
+  5. Use `Windows Multi-User Remote`. For a detailed tutorial, please refer to: [March 7th's Remote Multi-User Guide](https://m7a.top/#/assets/docs/Background). This method can also achieve background operation.
+  6. NVIDIA card users can try using the DSR option in the NVIDIA Control Panel to change the screen resolution to 2K or 4K. AMD card users can do the same; there is a similar option in the AMD driver settings (called VSR). Please search for specific tutorials.
 
 ### Recommended In-Game Settings
 
