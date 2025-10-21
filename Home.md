@@ -1,16 +1,31 @@
-## 1. 安装
-[安装指南](https://github.com/megumiss/NIKKEAutoScript/wiki/安装指南)
-## 2. 使用
-[PC端](https://github.com/megumiss/NIKKEAutoScript/wiki/使用指南‐PC客户端)  
+## 1. Installation
 
-[模拟器](https://github.com/megumiss/NIKKEAutoScript/wiki/使用指南‐模拟器)  
-## 3. 更新
-[更新指南](https://github.com/megumiss/NIKKEAutoScript/wiki/更新指南)
-## 4. 项目配置
-[配置教程](https://github.com/megumiss/NIKKEAutoScript/wiki/配置说明)
-## 5. 常见问题
-[常见问题](https://github.com/megumiss/NIKKEAutoScript/wiki/常见问题)
-## 6. 其他
-[游戏多开](https://github.com/megumiss/NIKKEAutoScript/wiki/游戏多开)  
+[Installation Guide](https://github.com/megumiss/NIKKEAutoScript/wiki/Installation-Guide)
 
-[后台运行](https://github.com/megumiss/NIKKEAutoScript/wiki/后台运行)  
+## 2. Usage
+
+[PC Client](https://github.com/megumiss/NIKKEAutoScript/wiki/Usage-Guide-PC-Client)
+
+[Emulator](https://github.com/megumiss/NIKKEAutoScript/wiki/Usage-Guide-Emulator)
+
+## 3. Update
+
+[Update Guide](https://github.com/megumiss/NIKKEAutoScript/wiki/Update-Guide)
+
+## 4. Project Configuration
+
+[Configuration Tutorial](https://github.com/megumiss/NIKKEAutoScript/wiki/Configuration-Guide)
+
+## 5. FAQ
+
+[Frequently Asked Questions](https://github.com/megumiss/NIKKEAutoScript/wiki/Frequently-Asked-Questions)
+
+## 6. Others
+
+[Multi-Instance Game](https://github.com/megumiss/NIKKEAutoScript/wiki/Multi-Instance-Game)
+
+[Run in Background](https://github.com/megumiss/NIKKEAutoScript/wiki/Run-in-Background)
+
+---
+
+> 📝 *Translated by ChatGPT-5. If there are any translation errors or unclear parts, please feel free to contact me.*
