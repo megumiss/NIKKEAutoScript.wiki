@@ -1,29 +1,29 @@
-## 后台运行
+## Running in the Background
 
-NKAS同时支持PC端和模拟器（安卓），虽然模拟器天然支持后台运行，但是SU禁止模拟器登录，所以只能用 **其他的安卓设备** 来绕过模拟器检测实现后台使用；
-而PC端因为NKAS中PC端适配代码的原理限制，只能前台使用，但是可以采用 **远程本地多用户桌面** 的方式来实现后台使用。
+NKAS supports both PC client and emulators (Android). Although emulators naturally support background operation, Shift Up (SU) prohibits emulator login, so **other Android devices** must be used to bypass emulator detection for background use.
+The PC client, due to limitations in the NKAS PC adaptation code, can only be used in the foreground, but **remote local multi-user desktop** can be used to achieve background operation.
 
-### 安卓设备
+### Android Device
 
-#### 设备要求
-- arm开发版，推荐3588 3568核心的开发版，内存8G或以上，而且需要适配的系统可以正常调用gpu，价格在500-1000不等；  
-  最好还要有Linxu和Docker相关的知识，安装和异常处理会用到  
-  这个方案已经经过验证，可正常使用；而且使用的redroid容器支持多开，可以同时挂碧蓝航线和明日方舟  
-  不过，NKAS还没有在arm设备上用Docker部署过，理论上支持，但是尚未测试（我的NKAS和游戏是分开部署的）  
+#### Device Requirements
+- ARM development board, 3588/3568 cores recommended, 8GB of RAM or more, and requires an adapted system that can properly call the GPU. The price is around 500-1000 CNY.
+  It's best to also have knowledge of Linux and Docker, as they will be used for installation and troubleshooting.
+  This solution has been verified and works properly. Moreover, the redroid container used supports multi-instance, allowing you to run scripts for Azur Lane and Arknights at the same time.
+  However, NKAS has not yet been deployed on an ARM device using Docker. It is theoretically supported but has not been tested (my NKAS and game are deployed separately).
 
-- M芯片的mac，安装mumu模拟器在mac上arm版，也可以绕过检测  
-  但是同样的问题是NKAS还没有在arm设备上直接部署过，理论上可以直接用Docker，但是尚未测试  
+- Mac with M-series chip, installing MuMu emulator (ARM version) on the Mac, can also bypass detection.
+  But the same problem exists: NKAS has not been directly deployed on an ARM device. It is theoretically possible to use Docker directly, but it has not been tested.
 
-#### 3588开发版
+#### 3588 Development Board
 
-以后再写
+To be written later
 
-#### M芯片的mac
+#### M-series Chip Mac
 
-本人没有相关设备，自己研究吧
+I don't have this device, please research it yourself.
 
-### PC端
+### PC Client
 
-参考：
-- [NKAS PC端后台使用](https://www.bilibili.com/video/BV1wcHszLE6S)  
-- [三月七的远程多用户指南](https://m7a.top/#/assets/docs/Background)
+References:
+- [NKAS PC Client Background Usage](https://www.bilibili.com/video/BV1wcHszLE6S)
+- [March 7th's Remote Multi-User Guide](https://m7a.top/#/assets/docs/Background) Re-translation
