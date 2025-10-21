@@ -1,29 +1,5 @@
 # 🌐 Language | 语言
-- [English](Home) & [简体中文](Home.zh-CN)
-
----
-
-# 📘 English Documentation
-
-## 1. Installation  
-[Installation Guide](https://github.com/megumiss/NIKKEAutoScript/wiki/Installation-Guide)
-
-## 2. Usage  
-[PC Client](https://github.com/megumiss/NIKKEAutoScript/wiki/Usage-Guide-PC-Client)  
-[Emulator](https://github.com/megumiss/NIKKEAutoScript/wiki/Usage-Guide-Emulator)
-
-## 3. Update  
-[Update Guide](https://github.com/megumiss/NIKKEAutoScript/wiki/Update-Guide)
-
-## 4. Project Configuration  
-[Configuration Tutorial](https://github.com/megumiss/NIKKEAutoScript/wiki/Configuration-Guide)
-
-## 5. FAQ  
-[Frequently Asked Questions](https://github.com/megumiss/NIKKEAutoScript/wiki/Frequently-Asked-Questions)
-
-## 6. Others  
-[Multi-Instance Game](https://github.com/megumiss/NIKKEAutoScript/wiki/Multi-Instance-Game)  
-[Run in Background](https://github.com/megumiss/NIKKEAutoScript/wiki/Run-in-Background)
+- [简体中文](Home.zh-CN) & [English](Home)
 
 ---
 
@@ -48,3 +24,27 @@
 ## 6. 其他  
 [游戏多开](https://github.com/megumiss/NIKKEAutoScript/wiki/Multi-Instance-Game.zh-CN)  
 [后台运行](https://github.com/megumiss/NIKKEAutoScript/wiki/Run-in-Background.zh-CN)
+
+---
+
+# 📘 English Documentation
+
+## 1. Installation  
+[Installation Guide](https://github.com/megumiss/NIKKEAutoScript/wiki/Installation-Guide)
+
+## 2. Usage  
+[PC Client](https://github.com/megumiss/NIKKEAutoScript/wiki/Usage-Guide-PC-Client)  
+[Emulator](https://github.com/megumiss/NIKKEAutoScript/wiki/Usage-Guide-Emulator)
+
+## 3. Update  
+[Update Guide](https://github.com/megumiss/NIKKEAutoScript/wiki/Update-Guide)
+
+## 4. Project Configuration  
+[Configuration Tutorial](https://github.com/megumiss/NIKKEAutoScript/wiki/Configuration-Guide)
+
+## 5. FAQ  
+[Frequently Asked Questions](https://github.com/megumiss/NIKKEAutoScript/wiki/Frequently-Asked-Questions)
+
+## 6. Others  
+[Multi-Instance Game](https://github.com/megumiss/NIKKEAutoScript/wiki/Multi-Instance-Game)  
+[Run in Background](https://github.com/megumiss/NIKKEAutoScript/wiki/Run-in-Background)
