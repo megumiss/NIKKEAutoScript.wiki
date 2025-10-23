@@ -58,6 +58,9 @@
 <img src="assets/question/q18.png" alt="报错18" width="600">  
 或者nkas.exe消失  
 
+#### 17. 重新安装NKAS
+<img src="assets/question/q19.png" alt="报错19" width="600">  
+
 ---
 
 ### 旧版本常见问题

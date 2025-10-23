@@ -47,6 +47,17 @@ Access denied or “Start” button stuck.
 #### 14. If logged in as Administrator, no need for admin mode.  
 Otherwise, disable “Run as Admin” if the window closes instantly.
 
+#### 15. Refer to **Installation Guide – Edit Installation Configuration** to modify `config/deploy.yaml`
+<img src="assets/question/q16.png" alt="Error 16" width="600">
+
+#### 16. Manually run `updater.bat` twice
+If you see an error like **Unlink xxxxxx**  
+<img src="assets/question/q18.png" alt="Error 18" width="600">  
+or if **nkas.exe** disappears
+
+#### 17. Reinstall **NKAS**
+<img src="assets/question/q19.png" alt="Error 19" width="600">
+
 ---
 
 ### Old Version FAQ
