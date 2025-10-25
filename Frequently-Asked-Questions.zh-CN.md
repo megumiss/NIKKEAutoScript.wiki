@@ -59,7 +59,10 @@
 或者nkas.exe消失  
 
 #### 17. 重新安装NKAS
-<img src="assets/question/q19.png" alt="报错19" width="600">  
+<img src="assets/question/q19.png" alt="报错19" width="600">
+
+#### 17. 手动执行 `updater.bat` 或者 修改 `config/deploy.yaml` 中的 `PypiMirror` 为 `https://pypi.org/simple`
+<img src="assets/question/q20.png" alt="报错20" width="600">
 
 ---
 
