@@ -5,15 +5,17 @@
 #### 1. 压缩包下错了，请先阅读安装教程
 <img src="assets/question/q6.png" alt="报错6" width="600">
 
-#### 2. `config/deploy.yaml` 改错了，请仔细阅读安装教程-编辑安装配置
-<img src="assets/question/q7.png" alt="报错7" width="600">
-<img src="assets/question/q17.png" alt="报错16" width="600">
+#### 2. `config/deploy.yaml` 改错/没改，请仔细阅读安装教程-编辑安装配置
+<img src="assets/question/q7.png" alt="报错7" width="600">  
+<img src="assets/question/q17.png" alt="报错16" width="600">  
+<img src="assets/question/q27.png" alt="报错27" width="600">  
 
 #### 3. PC端请手动选择客户端平台为 `Windows`，如果你是模拟器，请填写Serial
 <img src="assets/question/q1.png" alt="报错1" width="600">
 
-#### 4. PC端设置中开启 `游戏分辨率设置兼容模式`
+#### 4. PC端设置中开启 `游戏分辨率设置兼容模式`，关闭游戏图标右键属性中的兼容模式
 <img src="assets/question/q2.png" alt="报错2" width="600">
+<img src="assets/question/q26.png" alt="报错26" width="600">
 
 #### 5. 必须使用管理员打开NKAS
 报错拒绝访问  
@@ -25,7 +27,8 @@
 <img src="assets/question/q4.png" alt="报错4" width="600">
 
 #### 7. 屏幕分辨率不符合要求，参考PC端使用指南解决
-<img src="assets/question/q5.png" alt="报错5" width="600">
+<img src="assets/question/q5.png" alt="报错5" width="600">  
+<img src="assets/question/q25.png" alt="报错25" width="600">  
 
 #### 8. 游戏设置未更改/关闭自动HDR选项未开启，或者各种软件设置导致了颜色变化，参考PC端使用指南-游戏设置建议
 <img src="assets/question/q8.png" alt="报错8" width="600">
@@ -46,7 +49,7 @@
 #### 13. 启动器变成了竖的，仔细阅读 **游戏客户端** 这个选项的小字
 <img src="assets/question/q15.png" alt="报错15" width="600">
 
-#### 14. 系统用户是Administrator应该不用勾选管理员启动
+#### 14. 系统用户是Administrator应该不用勾选管理员启动，也有可能是因为解压路径在C盘
 勾选管理员启动时，窗口一闪而过没反应，不勾选能正常打开  
 没有图片  
 
@@ -63,6 +66,17 @@
 
 #### 17. 手动执行 `updater.bat` 或者 修改 `config/deploy.yaml` 中的 `PypiMirror` 为 `https://pypi.org/simple`
 <img src="assets/question/q20.png" alt="报错20" width="600">
+
+#### 18. 启动器路径/游戏路径/窗口进程或者标题填错了
+<img src="assets/question/q21.png" alt="报错21" width="600">  
+<img src="assets/question/q22.png" alt="报错22" width="600">  
+<img src="assets/question/q23.png" alt="报错23" width="600">  
+
+#### 19. 可能是加速器的问题
+<img src="assets/question/q24.png" alt="报错24" width="600">
+
+#### 20. 打开脚本路径下的 `\toolkit\Git\git-bash.exe`，执行第二个红框的命令
+<img src="assets/question/q28.png" alt="报错28" width="600">
 
 ---
 
