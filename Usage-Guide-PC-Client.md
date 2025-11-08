@@ -105,7 +105,7 @@ Copy `config/shortcuts.template.yaml` and rename it to `config/shortcuts.yaml`. 
    - On the Triggers tab, create a new trigger. You can set a suitable schedule and frequency according to your needs, recommended for after 8 AM daily.
    - Modify `config/deploy.yaml`, add the `Run` parameter under `Webui`. See the description in `deploy.template.yaml` for details.
    - On the Actions tab, create a new action. Select the action `Start a program`. For `Program/script`, select the path `deploy\launcher\nkas_auto.bat` under the script's extracted path.
-     <img src="assets/usage/task_2.png" alt="Task Config 1" width="600">
+     <img src="assets/usage/task_2.png" alt="Task Config 1" width="600">  
      **The following content is deprecated**
      ~~If you need to start only the instance for a specific configuration file, you need to add two arguments, the first is the port, and the second is the configuration file name:~~
      <img src="assets/usage/task_3.png" alt="Task Config 2" width="600">
