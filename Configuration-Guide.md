@@ -442,7 +442,7 @@ Cookie for the [blablalink](https://www.blablalink.com) website. Needs to be obt
 How to get:
 
 1.  Open the website [blablalink](https://www.blablalink.com)
-2.  Click the language option at the top of the page and select Traditional Chinese.  
+2.  Click the language option at the top of the page and select Traditional Chinese or English.  
     <img src="assets/setting/blablalink_lang1.png" alt="Language1" width="300">  
     <img src="assets/setting/blablalink_lang2.png" alt="Language2" width="300">  
 3.  Click the icon in the top right corner to log in.
