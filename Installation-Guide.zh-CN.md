@@ -13,8 +13,8 @@
 - **Linux 用户**：通过 Docker 安装，无需下载预编译包
 
 > 💡 **重要提示**：  
-> 目前仅支持PC客户端、arm架构的模拟器和安卓设备，x86模拟器会被禁止登录
-> 本项目基于 [Alas](https://github.com/LmeSzinc/AzurLaneAutoScript) （旧版本）开发，设备支持信息可参考 [Alas 设备支持文档](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Emulator_cn)。  
+> 目前仅支持PC客户端、arm架构的模拟器和安卓设备，x86模拟器会被禁止登录  
+> 本项目基于 [Alas](https://github.com/LmeSzinc/AzurLaneAutoScript) （旧版本）开发，~~设备支持信息可参考 [Alas 设备支持文档](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Emulator_cn)。~~  
 > ~~目前已测试通过的模拟器包括：**MuMu5.0、MuMu12 和 蓝叠5国际版（Android13）**~~。  
 
 ---
