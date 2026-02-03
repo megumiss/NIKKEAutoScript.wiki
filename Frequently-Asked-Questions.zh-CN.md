@@ -78,6 +78,15 @@
 #### 20. 打开脚本路径下的 `\toolkit\Git\git-bash.exe`，执行第二个红框的命令
 <img src="assets/question/q28.png" alt="报错28" width="600">
 
+#### 21. 屏幕选错了
+<img src="assets/question/q29.png" alt="报错29" width="600">
+
+#### 22. 脚本报错reject by gitee
+1. 换网
+2. 更换`git`源，将`config/deploy.yaml`中`Repository`改为`https://git.megumiss.top/megumiss/NIKKEAutoScript`或者`https://github.com/megumiss/NIKKEAutoScript`
+3. 关闭自动更新，将`config/deploy.yaml`中`AutoUpdate`改为`false`
+<img src="assets/question/q30.png" alt="报错30" width="600">
+
 ---
 
 ### 旧版本常见问题
