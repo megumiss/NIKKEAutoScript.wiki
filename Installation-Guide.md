@@ -145,10 +145,16 @@ sudo apt install git -y
 ### 2. Clone NKAS
 ```bash
 git clone https://github.com/megumiss/NIKKEAutoScript
+cd NIKKEAutoScript
 ```
 
-### 3. Build and Run
+### 3. Run
 ```bash
+# copy config file
+mv -f config/deploy.template-docker-cn.yaml config/deploy.yaml
+# pull image
+docker pull megumiss/nkas:latest
+# start
 docker compose up -d
 ```
 

@@ -239,10 +239,14 @@ git clone https://gitee.com/megumiss/NIKKEAutoScript
 cd NIKKEAutoScript
 ```
 
-### 3. 构建并运行 NKAS
+### 3. 运行 NKAS
 
 ```bash
-# 构建镜像并启动容器
+# 复制配置文件
+mv -f config/deploy.template-docker-cn.yaml config/deploy.yaml
+# 下载 Docker 镜像
+docker pull megumiss/nkas:latest
+# 启动容器
 docker compose up -d
 ```
 
