@@ -151,7 +151,7 @@ cd NIKKEAutoScript
 ### 3. Run
 ```bash
 # copy config file
-mv -f config/deploy.template-docker-cn.yaml config/deploy.yaml
+mv -f config/deploy.template-docker.yaml config/deploy.yaml
 # pull image
 docker pull megumiss/nkas:latest
 # start
