@@ -14,7 +14,7 @@
 
 > 💡 **Important Note**:  
 > Currently supports PC clients, ARM-based emulators, and Android devices. x86 emulators are not supported.  
-> This project is based on [Alas](https://github.com/LmeSzinc/AzurLaneAutoScript) (old version). For device compatibility, refer to [Alas Device Support Documentation](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Emulator_cn).  
+> This project is based on [Alas](https://github.com/LmeSzinc/AzurLaneAutoScript) (old version). ~~For device compatibility, refer to [Alas Device Support Documentation](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Emulator_cn).~~  
 > ~~Tested and verified emulators: **MuMu5.0, MuMu12, and BlueStacks 5 International (Android 13)**~~.
 
 ---

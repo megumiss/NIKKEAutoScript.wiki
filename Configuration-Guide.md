@@ -442,17 +442,17 @@ Cookie for the [blablalink](https://www.blablalink.com) website. Needs to be obt
 How to get:
 
 1.  Open the website [blablalink](https://www.blablalink.com)
-2.  Click the language option at the top of the page and select Traditional Chinese.
-    \<img src="assets/setting/blablalink\_lang1.png" alt="Language1" width="300"\>
-    \<img src="assets/setting/blablalink\_lang2.png" alt="Language2" width="300"\>
+2.  Click the language option at the top of the page and select Traditional Chinese or English.  
+    <img src="assets/setting/blablalink_lang1.png" alt="Language1" width="300">  
+    <img src="assets/setting/blablalink_lang2.png" alt="Language2" width="300">  
 3.  Click the icon in the top right corner to log in.
-4.  After logging in and returning to the `blablalink` homepage, press F12. In the sidebar that opens, select `Network` and then select `Fetch/XHR` at the bottom.
-    \<img src="assets/setting/blablalink\_f12\_1.png" alt="F12" width="300"\>
-5.  Click the avatar icon in the top right corner, find `GetUserProfile` in the side window, and click it.
-    \<img src="assets/setting/blablalink\_f12\_2.png" alt="ProfileRequest" width="300"\>
+4.  After logging in and returning to the `blablalink` homepage, press F12. In the sidebar that opens, select `Network` and then select `Fetch/XHR` at the bottom.  
+    <img src="assets/setting/blablalink_f12_1.png" alt="F12" width="300">
+5.  Click the avatar icon in the top right corner, find `GetUserProfile` in the side window, and click it.  
+    <img src="assets/setting/blablalink_f12_2.png" alt="ProfileRequest" width="300">
 6.  Click and drag the left mouse button to select the content to the right of `Cookie`, then right-click, copy, and paste it into the `Cookie` input box in `NKAS`.
-7.  Click and drag the left mouse button to select the content to the right of `x-common-params`, then right-click, copy, and paste it into the `XCommonParams` input box in `NKAS`.
-    \<img src="assets/setting/blablalink\_f12\_3.png" alt="Cookie" width="300"\>
+7.  Click and drag the left mouse button to select the content to the right of `x-common-params`, then right-click, copy, and paste it into the `XCommonParams` input box in `NKAS`.  
+    <img src="assets/setting/blablalink_f12_3.png" alt="Cookie" width="300">
 
 #### XCommonParams
 
@@ -465,18 +465,6 @@ See the **Cookie** acquisition steps above.
 Completes the daily tasks on the Nikke community site: browse, like, check-in, comment. Requires manually configuring which post and which comment to reply to.
 
 > ⚠️ Because the community site tasks refresh at 8:00 AM, all community site tasks will be delayed and executed randomly between `8:00 AM and 8:30 AM` on that day.
-
-#### Post ID
-
-1.  Go back to the `blablalink` homepage, find any **spam/water** post and open it.
-2.  Post a comment in the post, and then reply to that comment again with any content.
-3.  Open `My Comments` on your personal page, click on the content of your first comment. The web URL should be in the format `https://www.blablalink.com/post/comments?comment_uuid=xxxxxxxxxxxxxxxx&post_uuid=xxxxxxxxxxxxxxxx`
-4.  Copy the `post_uuid` content from the URL into the `Post ID` field.
-5.  Copy the `comment_uuid` content from the URL into the `Comment ID` field.
-
-#### Comment ID
-
-See the **Post ID** acquisition steps above.
 
 #### Remaining Gold Coins
 

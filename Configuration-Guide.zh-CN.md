@@ -441,9 +441,9 @@ JSON 字符串格式，所有权重加和应为 1，如果只想启用某一个�
 获取教程：
 
 1. 打开网站 [blablalink](https://www.blablalink.com)
-2. 点击页面上方的语言选项，选择繁体中文
+2. 点击页面上方的语言选项，选择繁体中文或者English
 
-  <img src="assets/setting/blablalink_lang1.png" alt="语言选择1" width="300">
+  <img src="assets/setting/blablalink_lang1.png" alt="语言选择1" width="300">  
 
   <img src="assets/setting/blablalink_lang2.png" alt="语言选择2" width="300">
 

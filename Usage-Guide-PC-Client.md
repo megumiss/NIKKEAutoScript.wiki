@@ -6,9 +6,9 @@
 - The game client must be set to **Windowed Mode**, either horizontal or vertical.
 - Must run NKAS with **Administrator Privileges**. It is recommended to check `Run this program as an administrator` in `Properties - Compatibility`.
 
-> ⚠️ If your system account is the local `Administrator` account, you may not need to check `Run this program as an administrator`.
-> ⚠️ After NKAS starts, the game window will be brought to the foreground and **take control of the mouse**. **It cannot run in the background**.
-> ⚠️ If you want to run it in the background, please refer to: [March 7th's Remote Multi-User Guide](https://m7a.top/#/assets/docs/Background)
+> ⚠️ If your system account is the local `Administrator` account, you may not need to check `Run this program as an administrator`.  
+> ⚠️ After NKAS starts, the game window will be brought to the foreground and **take control of the mouse**. **It cannot run in the background**.  
+> ⚠️ If you want to run it in the background, please refer to: [March 7th's Remote Multi-User Guide](https://m7a.top/#/assets/docs/Background)  
 
 ### Resolution Requirements
 - Screen resolution `width` must be greater than **720** pixels, and `height` must be greater than **1280** pixels.
@@ -105,8 +105,8 @@ Copy `config/shortcuts.template.yaml` and rename it to `config/shortcuts.yaml`. 
    - On the Triggers tab, create a new trigger. You can set a suitable schedule and frequency according to your needs, recommended for after 8 AM daily.
    - Modify `config/deploy.yaml`, add the `Run` parameter under `Webui`. See the description in `deploy.template.yaml` for details.
    - On the Actions tab, create a new action. Select the action `Start a program`. For `Program/script`, select the path `deploy\launcher\nkas_auto.bat` under the script's extracted path.
-     <img src="assets/usage/task_2.png" alt="Task Config 1" width="600">
-     **The following content is deprecated**
+     <img src="assets/usage/task_2.png" alt="Task Config 1" width="600">  
+     **The following content is deprecated**  
      ~~If you need to start only the instance for a specific configuration file, you need to add two arguments, the first is the port, and the second is the configuration file name:~~
      <img src="assets/usage/task_3.png" alt="Task Config 2" width="600">
    - Click OK.

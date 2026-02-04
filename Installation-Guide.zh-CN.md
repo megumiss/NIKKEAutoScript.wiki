@@ -13,8 +13,8 @@
 - **Linux 用户**：通过 Docker 安装，无需下载预编译包
 
 > 💡 **重要提示**：  
-> 目前仅支持PC客户端、arm架构的模拟器和安卓设备，x86模拟器会被禁止登录
-> 本项目基于 [Alas](https://github.com/LmeSzinc/AzurLaneAutoScript) （旧版本）开发，设备支持信息可参考 [Alas 设备支持文档](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Emulator_cn)。  
+> 目前仅支持PC客户端、arm架构的模拟器和安卓设备，x86模拟器会被禁止登录  
+> 本项目基于 [Alas](https://github.com/LmeSzinc/AzurLaneAutoScript) （旧版本）开发，~~设备支持信息可参考 [Alas 设备支持文档](https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Emulator_cn)。~~  
 > ~~目前已测试通过的模拟器包括：**MuMu5.0、MuMu12 和 蓝叠5国际版（Android13）**~~。  
 
 ---
@@ -124,7 +124,7 @@ ERROR: No matching distribution found for XXX
 > ⚠️ **重要提示**：  
 > 清华大学 PyPI 镜像可能会因大量下载而阻断请求（显示"尊敬的访问者"提示），此时请**切换至阿里源**。
 
-### ❌ NKAS 启动后白屏/黑屏
+### ❌ NKAS 启动后白屏
 
 **问题现象**：  
 
@@ -132,13 +132,15 @@ ERROR: No matching distribution found for XXX
 
 **解决方案**：
 1. 确认项目是否在 **英文路径** 下
-2. 确认 `updater.bat` 执行成功没有报错
-3. 多次尝试使用 `CTRL+R` 刷新页面
-4. 打开系统终端或者Powershell, 执行 `netsh winsock reset`，并重启电脑
-5. 如果你使用了固定ip或者dns，请尝试更改后重试
-6. 更换pip源，重新执行 `updater.bat` 
-7. 修改 `config/deploy.yaml` 中的 `WebuiHost` 为 `127.0.0.1`，或者修改 `WebuiPort` 为其他端口
-8. 参考 [Issue #876](https://github.com/LmeSzinc/AzurLaneAutoScript/issues/876#issuecomment-1011963386) 中的解决方案（未测试）
+2. 多次尝试使用 `CTRL+R` 刷新页面
+3. 打开系统终端或者Powershell, 执行 `netsh winsock reset`，并重启电脑
+4. 修改 `config/deploy.yaml` 中的 `EnableReload` 为 `false`
+5. 修改 `config/deploy.yaml` 中的 `WebuiHost` 为 `127.0.0.1`，或者修改 `WebuiPort` 为其他端口
+6. 确认 `updater.bat` 执行成功没有报错
+7. 如果你使用了固定ip或者dns，请尝试更改后重试
+8. 更换pip源，重新执行 `updater.bat` 
+9. 参考 [Issue #876](https://github.com/LmeSzinc/AzurLaneAutoScript/issues/876#issuecomment-1011963386) 中的解决方案（未测试）
+10. 重装电脑
 
 ---
 
