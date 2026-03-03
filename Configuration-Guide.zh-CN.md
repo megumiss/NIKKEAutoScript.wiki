@@ -438,32 +438,50 @@ JSON 字符串格式，所有权重加和应为 1，如果只想启用某一个�
 
 [blablalink](https://www.blablalink.com) 网站的Cookie，需要登录后获取
 
-获取教程：
+---
+
+获取教程（**自动**）：
+
+1. 打开浏览器 **管理扩展程序** 页面，并开启右上角的 **开发者选项**，推荐使用的浏览器为 `Chrome` 或者 `Edge`
+2. 点击左上角的 **加载未打包的扩展程序**，选择脚本目录下的 `dev_tools\cookie` 文件夹
+
+     <img src="assets/setting/blablalink_ext1.png" alt="扩展程序2" width="300">  
+
+3. 登录 `blablalink`，并参考下方的 **手动** 教程修改语言选项
+4. 打开扩展程序，默认的接口地址为 `http://127.0.0.1:12271/api/nkas/config`，IP和端口可以根据自身情况手动修改，`nkas` 为脚本界面左侧的配置文件名称
+
+     <img src="assets/setting/blablalink_ext2.png" alt="扩展程序3" width="300">  
+
+5. 扩展程序在打开时会自动检查登录状态（Cookie完整），提示检查通过即可点击 **同步 Cookie** 按钮
+
+---
+
+获取教程（**手动**）：
 
 1. 打开网站 [blablalink](https://www.blablalink.com)
 2. 点击页面上方的语言选项，选择繁体中文或者English
 
-  <img src="assets/setting/blablalink_lang1.png" alt="语言选择1" width="300">  
+    <img src="assets/setting/blablalink_lang1.png" alt="语言选择1" width="300">
 
-  <img src="assets/setting/blablalink_lang2.png" alt="语言选择2" width="300">
+    <img src="assets/setting/blablalink_lang2.png" alt="语言选择2" width="300">
 
 3. 点击右上角图标登入账号
 4. 登录回到 `blablalink` 主页后按F12，在开启的侧边栏中选择 `网络` 或者 `Network`，选中下方的 `Fetch/XHR`
 
-  <img src="assets/setting/blablalink_f12_1.png" alt="F12" width="300">
+    <img src="assets/setting/blablalink_f12_1.png" alt="F12" width="300">
 
 5. 点击页面右上角头像图标，在侧面的窗口中找到 `GetUserProfile` 并点击
 
-  <img src="assets/setting/blablalink_f12_2.png" alt="个人信息请求" width="300">
+    <img src="assets/setting/blablalink_f12_2.png" alt="个人信息请求" width="300">
 
 6. 按住并拖拽鼠标左键选中 `Cookie` 右侧区域的内容，右键复制并粘贴到 `NKAS` 的 `Cookie` 输入框中
 7. 按住并拖拽鼠标左键选中 `x-common-params` 右侧区域的内容，右键复制并粘贴到 `NKAS` 的 `XCommonParams` 输入框中
 
-  <img src="assets/setting/blablalink_f12_3.png" alt="Cookie" width="300">
+    <img src="assets/setting/blablalink_f12_3.png" alt="Cookie" width="300">
 
 #### XCommonParams
 
-见上方的**Cookie**获取步骤
+见上方的 **Cookie** **手动** 获取步骤
 
 ### 7.2 妮游社日常
 

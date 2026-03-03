@@ -439,19 +439,45 @@ Default is fine.
 
 Cookie for the [blablalink](https://www.blablalink.com) website. Needs to be obtained after logging in.
 
-How to get:
+---
 
-1.  Open the website [blablalink](https://www.blablalink.com)
-2.  Click the language option at the top of the page and select Traditional Chinese or English.  
-    <img src="assets/setting/blablalink_lang1.png" alt="Language1" width="300">  
-    <img src="assets/setting/blablalink_lang2.png" alt="Language2" width="300">  
-3.  Click the icon in the top right corner to log in.
-4.  After logging in and returning to the `blablalink` homepage, press F12. In the sidebar that opens, select `Network` and then select `Fetch/XHR` at the bottom.  
+**How to get (Automatic):**
+
+1. Open your browser's **Manage Extensions** page and enable **Developer mode** in the top right corner. Recommended browsers: `Chrome` or `Edge`.
+2. Click **Load unpacked** in the top left and select the `dev_tools\cookie` folder under the script directory.
+
+    <img src="assets/setting/blablalink_ext1.png" alt="Extension 2" width="300">
+
+3. Log in to `blablalink` and refer to the **Manual** guide below to change the language settings.
+4. Open the extension. The default API address is `http://127.0.0.1:12271/api/nkas/config`. The IP and port can be manually modified. `nkas` is the configuration file name on the left side of the script interface.
+
+    <img src="assets/setting/blablalink_ext2.png" alt="Extension 3" width="300">
+
+5. The extension will automatically check the login status (Cookie integrity) upon opening. Once the check passes, click the **Sync Cookie** button.
+
+---
+
+**How to get (Manual):**
+
+1. Open the website [blablalink](https://www.blablalink.com).
+2. Click the language option at the top of the page and select **Traditional Chinese** or **English**.
+
+    <img src="assets/setting/blablalink_lang1.png" alt="Language 1" width="300">
+
+    <img src="assets/setting/blablalink_lang2.png" alt="Language 2" width="300">
+
+3. Click the icon in the top right corner to log in to your account.
+4. After logging in and returning to the `blablalink` homepage, press **F12**. In the sidebar that opens, select **Network**, and then select **Fetch/XHR**.
+
     <img src="assets/setting/blablalink_f12_1.png" alt="F12" width="300">
-5.  Click the avatar icon in the top right corner, find `GetUserProfile` in the side window, and click it.  
-    <img src="assets/setting/blablalink_f12_2.png" alt="ProfileRequest" width="300">
-6.  Click and drag the left mouse button to select the content to the right of `Cookie`, then right-click, copy, and paste it into the `Cookie` input box in `NKAS`.
-7.  Click and drag the left mouse button to select the content to the right of `x-common-params`, then right-click, copy, and paste it into the `XCommonParams` input box in `NKAS`.  
+
+5. Click the avatar icon in the top right corner of the page, find `GetUserProfile` in the side window, and click it.
+
+    <img src="assets/setting/blablalink_f12_2.png" alt="Profile Request" width="300">
+
+6. Click and drag the left mouse button to select the content to the right of `Cookie`, then right-click to copy and paste it into the `Cookie` input box in `NKAS`.
+7. Click and drag the left mouse button to select the content to the right of `x-common-params`, then right-click to copy and paste it into the `XCommonParams` input box in `NKAS`.
+
     <img src="assets/setting/blablalink_f12_3.png" alt="Cookie" width="300">
 
 #### XCommonParams
