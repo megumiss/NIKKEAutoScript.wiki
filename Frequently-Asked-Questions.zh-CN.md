@@ -87,6 +87,11 @@
 3. 关闭自动更新，将`config/deploy.yaml`中`AutoUpdate`改为`false`
 <img src="assets/question/q30.png" alt="报错30" width="600">
 
+#### 22. 脚本弹窗 Git Credential Manager 或者 CredentialHelperSelector
+更换`git`源，将`config/deploy.yaml`中`Repository`改为`https://git.megumiss.top/megumiss/NIKKEAutoScript`或者`https://github.com/megumiss/NIKKEAutoScript`  
+<img src="assets/question/q31.png" alt="报错31" width="600">  
+<img src="assets/question/q32.png" alt="报错32" width="600">  
+
 ---
 
 ### 旧版本常见问题
