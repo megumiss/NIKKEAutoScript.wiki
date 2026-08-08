@@ -2,40 +2,84 @@
 
 如果有使用或者遇到其他问题，可以加入 QQ 划水群 823265807 反馈。
 
-如果 `nkas.exe` 打开会出现一个纯白色的窗口，或者只在任务栏托盘中有一个海伦的图标，请先阅读[安装指南](https://github.com/megumiss/NIKKEAutoScript/wiki/Installation-Guide.zh-CN)。
+如果 `nkas.exe` 打开会出现一个纯白色的窗口，或者只在任务栏托盘中有一个海伦的图标，请直接查看下文「界面白屏、显示异常」。
 
 **问题索引**
 
-- **安装与更新**
+- **使用相关**
+  1. 区服限制
+  2. 前台限制
+  3. PC 端 / 模拟器客户端配置
+  4. 启动器变成了竖的
+  5. 屏幕选错了
+- **错误相关**
   1. 压缩包下错了
   2. `deploy.yaml` 配置报错
   3. 部署配置相关报错
-  4. 更新失败
-  5. 「源码更新」无法更新
-  6. 报错 Unlink / `nkas.exe` 消失
-  7. 更新报错无法解决
-  8. 安装依赖（pip）报错
-  9. 报错 reject by gitee
-  10. 弹出 Git 凭据管理器
-  11. 其他 Git 相关报错
-- **运行与显示**
-  12. 报错拒绝访问 / 一直点击启动按钮
-  13. 界面白屏、显示异常
-  14. 启动器变成了竖的
-  15. 勾选管理员启动后窗口一闪而过
-  16. 购买商品时报错
-  17. 游戏内网络相关报错
-- **PC 端设置**
-  18. 客户端平台 / Serial 填写
+  4. 杀毒软件报毒 `nkas.exe`
+  5. `updater.bat` 安装报错
+  6. 更新失败
+  7. 「源码更新」无法更新
+  8. 报错 Unlink / `nkas.exe` 消失
+  9. 更新报错无法解决
+  10. 安装依赖（pip）报错
+  11. 报错 reject by gitee
+  12. 弹出 Git 凭据管理器
+  13. 其他 Git 相关报错
+  14. 报错拒绝访问 / 一直点击启动按钮
+  15. 界面白屏、显示异常
+  16. 勾选管理员启动后窗口一闪而过
+  17. 购买商品时报错
+  18. 游戏内网络相关报错
   19. 提示游戏分辨率不正确
   20. 屏幕分辨率不符合要求
   21. 画面颜色异常
   22. 启动器路径相关报错
   23. 找不到游戏窗口
-  24. 屏幕选错了
 - **旧版本常见问题**：旧版界面与模拟器相关的历史问题（Q1-Q10）
 
-### 安装与更新
+### 使用相关
+
+#### 1. 区服限制
+
+NKAS 只区分**客户端**版本，需在「游戏客户端」选项中选对，否则无法正常工作：
+
+- 支持 **国际**（`com.proximabeta.nikke`）与 **港澳台**（`com.gamamobi.nikke`）两个客户端，两者是不同的安装包，不能混用；模拟器上同时装有多个客户端时更要确认选对。
+- 游戏启动器与游戏内语言必须设置为 **简体中文**（英文支持尚在进行中，部分功能可能不完全）。
+- PC 端两个客户端的启动器进程名不同：国际服为 `nikke_launcher.exe`，港澳台服为 `nikke_launcher_hmt.exe`；开启「自动填充字段」时会按所选客户端自动填写。
+
+详细设置说明见 [PC 端使用指南](https://github.com/megumiss/NIKKEAutoScript/wiki/Usage-Guide-PC-Client.zh-CN) 和 [模拟器使用指南](https://github.com/megumiss/NIKKEAutoScript/wiki/Usage-Guide-Emulator.zh-CN)。
+
+#### 2. 前台限制
+
+PC 端运行脚本时，NKAS 会把游戏窗口切到前台并**接管鼠标**，期间请不要操作电脑：
+
+- 截图方式选择 `PrintWindow` 时，游戏窗口**被遮挡**也能正常截图，不再需要保持前台可见，但鼠标仍会被接管。
+- 游戏窗口**被最小化**、系统**锁屏**、或所在会话**注销/未登录**时，脚本无法工作。
+- 同一桌面上的多个游戏实例**无法同时运行脚本**（会互相抢占鼠标和前台窗口），多开只能错开时间运行。
+
+需要后台挂机请参考 [后台运行](https://github.com/megumiss/NIKKEAutoScript/wiki/Run-in-Background.zh-CN)（远程多用户桌面、Docker、云手机等方案）。
+
+#### 3. PC 端 / 模拟器客户端配置
+
+1. PC 端请手动选择客户端平台为 `Windows (PC端)`
+2. 如果你是模拟器，请填写 Serial
+
+<img src="assets/question/q1.png" alt="报错1" width="600">
+
+#### 4. 启动器变成了竖的
+
+请仔细阅读 **游戏客户端** 这个选项的小字说明。
+
+<img src="assets/question/q15.png" alt="报错15" width="600">
+
+#### 5. 屏幕选错了
+
+检查 PC 端设置中的「多屏幕模式」和「游戏窗口目标屏幕」选项。
+
+<img src="assets/question/q29.png" alt="报错29" width="600">
+
+### 错误相关
 
 #### 1. 压缩包下错了
 
@@ -63,7 +107,19 @@
 
 <img src="assets/question/q16.png" alt="报错16" width="600">
 
-#### 4. 更新失败
+#### 4. 杀毒软件报毒 `nkas.exe`
+
+属误报，放心加白名单即可。`nkas.exe` 是 Rust 编译的 Tauri 2 桌面端程序，未做商业代码签名，容易被误判。将 `nkas.exe` 或程序目录加入杀毒软件白名单；仍被拦截可暂时关闭实时监控后重试。
+
+#### 5. `updater.bat` 安装报错
+
+国内用户最常见的原因是**未配置国内源**。检查 `config/deploy.yaml` 的国内源配置（见[安装指南](https://github.com/megumiss/NIKKEAutoScript/wiki/Installation-Guide.zh-CN)-基本配置），再重新运行 `updater.bat`。
+
+<img src="assets/install/install_error1.png" alt="安装错误示例1" width="600">
+
+<img src="assets/install/install_error2.png" alt="安装错误示例2" width="600">
+
+#### 6. 更新失败
 
 1. 重新执行 `updater.bat`
 2. 如果执行没有报错，请直接使用 release 中结尾为 full 的安装包
@@ -71,7 +127,7 @@
 
 <img src="assets/question/q9.png" alt="报错9" width="600">
 
-#### 5. 更新页的「源码更新」无法更新，或者更新页面显示异常
+#### 7. 更新页的「源码更新」无法更新，或者更新页面显示异常
 
 现版本的更新页分为「源码更新」和「启动器更新」两个区块。此问题具体原因未定位，请尝试：
 
@@ -80,30 +136,39 @@
 
 <img src="assets/question/q11.png" alt="报错11" width="600">
 
-#### 6. 报错 Unlink xxxxxx，或者 `nkas.exe` 消失
+#### 8. 报错 Unlink xxxxxx，或者 `nkas.exe` 消失
 
 1. 手动执行两次 `updater.bat`
 2. 如果 `nkas.exe` 已损坏或消失，也可以在更新页使用「启动器更新」修复（仅 1.x 版本可用）
 
 <img src="assets/question/q18.png" alt="报错18" width="600">  
 
-#### 7. 更新相关报错无法解决
+#### 9. 更新相关报错无法解决
 
 1. 重新安装 NKAS
 2. 如果只是 `nkas.exe`（桌面启动器）损坏，也可以先在更新页使用「启动器更新」修复（仅 1.x 版本可用）
 
 <img src="assets/question/q19.png" alt="报错19" width="600">
 
-#### 8. 安装依赖（pip）报错
+#### 10. 安装依赖（pip）报错
 
-请按以下任一方式处理：
+报 `No matching distribution found for XXX` 或包下载超时，请按以下方式处理：
 
-1. 手动执行 `updater.bat`
-2. 或者将 `config/deploy.yaml` 中的 `PypiMirror` 改为 `https://pypi.org/simple`（也可在「部署」页修改）
+1. 重新运行 `updater.bat`
+2. 仍失败则在 `config/deploy.yaml` 中把 `PypiMirror` 换成其他镜像（也可在「部署」页修改）：
+
+| 镜像源 | 地址 |
+|--------|------|
+| PyPI 官方 | `https://pypi.org/simple` |
+| 阿里源 | `https://mirrors.aliyun.com/pypi/simple/` |
+| 清华源 | `https://pypi.tuna.tsinghua.edu.cn/simple` |
+| 豆瓣源 | `https://pypi.douban.com/simple/` |
+
+> ⚠️ 清华源可能因大量下载阻断请求（显示"尊敬的访问者"），此时请切换至阿里源。
 
 <img src="assets/question/q20.png" alt="报错20" width="600">
 
-#### 9. 脚本报错 reject by gitee
+#### 11. 脚本报错 reject by gitee
 
 按以下步骤逐一尝试：
 
@@ -114,22 +179,20 @@
 
 <img src="assets/question/q30.png" alt="报错30" width="600">
 
-#### 10. 脚本弹窗 Git Credential Manager 或者 CredentialHelperSelector
+#### 12. 脚本弹窗 Git Credential Manager 或者 CredentialHelperSelector
 
 更换 `git` 源，将 `config/deploy.yaml` 中 `Repository` 改为 `https://git.megumiss.top/megumiss/NIKKEAutoScript` 或者 `https://github.com/megumiss/NIKKEAutoScript`（也可在「部署」页修改）。
 
 <img src="assets/question/q31.png" alt="报错31" width="600">  
 <img src="assets/question/q32.png" alt="报错32" width="600">  
 
-#### 11. 其他 Git 相关报错
+#### 13. 其他 Git 相关报错
 
 打开脚本路径下的 `\toolkit\Git\git-bash.exe`，执行下图中第二个红框的命令。
 
 <img src="assets/question/q28.png" alt="报错28" width="600">
 
-### 运行与显示
-
-#### 12. 报错拒绝访问，或者一直在点击启动器的启动按钮
+#### 14. 报错拒绝访问，或者一直在点击启动器的启动按钮
 
 必须使用管理员权限打开 NKAS。
 
@@ -139,52 +202,47 @@
 一直在点击启动器的启动按钮：  
 <img src="assets/question/q12.png" alt="报错12" width="600">
 
-#### 13. 界面白屏/显示异常
+#### 15. 界面白屏、显示异常
 
-按以下步骤逐一尝试：
+最常见的原因是缺少 **WebView2 Runtime**（NKAS 界面依赖它渲染），请按优先级依次排查：
 
-1. 使用 Ctrl+R 刷新
-2. 重新打开 `nkas.exe`
-3. 重装 NKAS 或者重启电脑
-4. 也可以尝试将 `config/deploy.yaml` 中 `Webui.HardwareAcceleration` 改为 `false` 关闭硬件加速，然后重启桌面壳（也可在「部署」页修改）
+<img src="assets/install/install_white.png" alt="白屏问题示例" width="600">
+
+1. 前往 [微软官网](https://developer.microsoft.com/microsoft-edge/webview2/) 下载安装或修复 WebView2 Runtime（Windows 11 一般已预装）。
+2. **清除 WebView2 缓存**：完全退出 NKAS（包括托盘图标），删除目录 `%LOCALAPPDATA%\com.megumiss.nkas\EBWebView`（即 `C:\Users\你的用户名\AppData\Local\com.megumiss.nkas\EBWebView`），再重新启动。浏览器直连白屏的同理，用 `Ctrl+F5` 强刷或清除 `127.0.0.1` 的站点数据。
+   > 典型场景：某些软件会把注册表中 `.js` 文件的类型改成 `text/plain`，导致界面脚本被内核拒绝执行并**缓存住这个坏结果**——此时日志里能看到资源请求全部返回 304，但页面始终白屏。删缓存可强制重新加载；若删缓存后仍复发，请用**管理员权限**的 PowerShell 执行 `reg add "HKLM\SOFTWARE\Classes\.js" /v "Content Type" /t REG_SZ /d "text/javascript" /f` 修复注册表后重启电脑（新版本已在代码内规避此问题）。
+3. 确认项目在**纯英文路径**下。
+4. 多次 `Ctrl+R` 刷新界面，或重新打开 `nkas.exe`。
+5. 修改 `deploy.yaml` 中的 `HardwareAcceleration`（切换硬件加速开关）后重启桌面端。
+6. 界面显示比例异常或模糊时，修改 `DpiScaling` 后重启桌面端。
+7. 打开系统终端或 PowerShell 执行 `netsh winsock reset`，并重启电脑。
+8. 将 `WebuiHost` 改为 `127.0.0.1`，或将 `WebuiPort` 改为其他端口。
+9. 确认 `updater.bat` 执行成功无报错；必要时更换 pip 源后重新执行。
+10. 使用了固定 IP 或 DNS 的，尝试更改后重试。
+11. 以上均无效时：重装 NKAS、将 `EnableReload` 设为 `false`（旧版本遗留机制，与白屏无直接关联，仅作最后尝试），或参考 [Issue #876](https://github.com/LmeSzinc/AzurLaneAutoScript/issues/876#issuecomment-1011963386)（未测试）。
+
+其他显示异常示例：
 
 <img src="assets/question/q13.png" alt="报错13" width="600">  
 <img src="assets/question/q14.png" alt="报错14" width="600">  
 
-#### 14. 启动器变成了竖的
-
-请仔细阅读 **游戏客户端** 这个选项的小字说明。
-
-<img src="assets/question/q15.png" alt="报错15" width="600">
-
-#### 15. 勾选管理员启动后窗口一闪而过，不勾选能正常打开
+#### 16. 勾选管理员启动后窗口一闪而过，不勾选能正常打开
 
 系统用户是 Administrator 时应该不用勾选管理员启动，也有可能是因为解压路径在 C 盘。
 
 （此问题暂无截图）
 
-#### 16. 在购买商品时有如下报错
+#### 17. 在购买商品时有如下报错
 
 请检查商店购买物品填写正确。
 
 <img src="assets/question/q10.png" alt="报错10" width="600">
 
-#### 17. 出现下图所示报错
+#### 18. 出现下图所示报错
 
 可能是加速器的问题。
 
 <img src="assets/question/q24.png" alt="报错24" width="600">
-
-### PC 端设置
-
-以下问题参考[PC 端使用指南](https://github.com/megumiss/NIKKEAutoScript/wiki/Usage-Guide-PC-Client.zh-CN)。
-
-#### 18. PC 端 / 模拟器客户端配置
-
-1. PC 端请手动选择客户端平台为 `Windows (PC端)`
-2. 如果你是模拟器，请填写 Serial
-
-<img src="assets/question/q1.png" alt="报错1" width="600">
 
 #### 19. 提示游戏分辨率不正确
 
@@ -222,12 +280,6 @@
 <img src="assets/question/q21.png" alt="报错21" width="600">  
 <img src="assets/question/q22.png" alt="报错22" width="600">  
 <img src="assets/question/q23.png" alt="报错23" width="600">  
-
-#### 24. 屏幕选错了
-
-检查 PC 端设置中的「多屏幕模式」和「游戏窗口目标屏幕」选项。
-
-<img src="assets/question/q29.png" alt="报错29" width="600">
 
 ---
 
