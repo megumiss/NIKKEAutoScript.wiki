@@ -1,3 +1,7 @@
+# NKAS Documentation
+
+User documentation for NIKKEAutoScript (NKAS). If you run into problems, check the [FAQ](https://github.com/megumiss/NIKKEAutoScript/wiki/Frequently-Asked-Questions) first.
+
 ## 1. Installation
 
 [Installation Guide](https://github.com/megumiss/NIKKEAutoScript/wiki/Installation-Guide)

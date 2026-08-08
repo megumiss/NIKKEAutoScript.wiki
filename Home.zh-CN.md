@@ -1,3 +1,7 @@
+# NKAS 使用文档
+
+NIKKEAutoScript（NKAS）使用文档，按以下分类查阅；遇到问题先看 [常见问题](https://github.com/megumiss/NIKKEAutoScript/wiki/Frequently-Asked-Questions.zh-CN)。
+
 ## 1. 安装
 
 [安装指南](https://github.com/megumiss/NIKKEAutoScript/wiki/Installation-Guide.zh-CN) —— 环境准备与首次安装 NKAS 的步骤，新用户从这里开始
