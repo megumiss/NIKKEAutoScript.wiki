@@ -1,27 +1,27 @@
 ## 1. 安装
 
-[安装指南](https://github.com/megumiss/NIKKEAutoScript/wiki/Installation-Guide.zh-CN)
+[安装指南](https://github.com/megumiss/NIKKEAutoScript/wiki/Installation-Guide.zh-CN) —— 环境准备与首次安装 NKAS 的步骤，新用户从这里开始
 
 ## 2. 使用
 
-[PC端](https://github.com/megumiss/NIKKEAutoScript/wiki/Usage-Guide-PC-Client.zh-CN)
+[PC端](https://github.com/megumiss/NIKKEAutoScript/wiki/Usage-Guide-PC-Client.zh-CN) —— 使用 PC 客户端运行脚本的操作说明
 
-[模拟器](https://github.com/megumiss/NIKKEAutoScript/wiki/Usage-Guide-Emulator.zh-CN)
+[模拟器](https://github.com/megumiss/NIKKEAutoScript/wiki/Usage-Guide-Emulator.zh-CN) —— 使用安卓模拟器/设备运行脚本的操作说明
 
 ## 3. 更新
 
-[更新指南](https://github.com/megumiss/NIKKEAutoScript/wiki/Update-Guide.zh-CN)
+[更新指南](https://github.com/megumiss/NIKKEAutoScript/wiki/Update-Guide.zh-CN) —— NKAS 版本更新与升级方法
 
 ## 4. 项目配置
 
-[配置教程](https://github.com/megumiss/NIKKEAutoScript/wiki/Configuration-Guide.zh-CN)
+[配置教程](https://github.com/megumiss/NIKKEAutoScript/wiki/Configuration-Guide.zh-CN) —— Web UI 中各项设置与任务配置的详细说明
 
 ## 5. 常见问题
 
-[常见问题](https://github.com/megumiss/NIKKEAutoScript/wiki/Frequently-Asked-Questions.zh-CN)
+[常见问题](https://github.com/megumiss/NIKKEAutoScript/wiki/Frequently-Asked-Questions.zh-CN) —— 报错、连接失败等高频问题的排查方法，遇到问题先查这里
 
 ## 6. 其他
 
-[游戏多开](https://github.com/megumiss/NIKKEAutoScript/wiki/Multi-Instance-Game.zh-CN)
+[游戏多开](https://github.com/megumiss/NIKKEAutoScript/wiki/Multi-Instance-Game.zh-CN) —— 在同一台电脑上多开 NIKKE PC 客户端并配置多实例脚本
 
-[后台运行](https://github.com/megumiss/NIKKEAutoScript/wiki/Run-in-Background.zh-CN)
+[后台运行](https://github.com/megumiss/NIKKEAutoScript/wiki/Run-in-Background.zh-CN) —— 远程多用户、Docker、开发板、云手机等后台挂机方案
