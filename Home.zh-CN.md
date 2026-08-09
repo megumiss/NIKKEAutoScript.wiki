@@ -22,9 +22,9 @@ NIKKEAutoScript（NKAS）使用文档，按以下分类查阅；遇到问题先�
 
 ## 5. 常见问题
 
-[常见问题](https://github.com/megumiss/NIKKEAutoScript/wiki/Frequently-Asked-Questions.zh-CN) —— 区服限制、前台限制、快捷键、定时运行等使用相关的高频问题
+[常见问题](https://github.com/megumiss/NIKKEAutoScript/wiki/Frequently-Asked-Questions.zh-CN) —— NKAS运行常见的使用问题
 
-[错误处理](https://github.com/megumiss/NIKKEAutoScript/wiki/Error-Handling.zh-CN) —— 安装、更新、运行中的各类报错排查方法，遇到报错先查这里
+[报错排查](https://github.com/megumiss/NIKKEAutoScript/wiki/Error-Handling.zh-CN) —— 安装、更新、运行中的各类报错排查方法，遇到报错先查这里
 
 ## 6. 其他
 

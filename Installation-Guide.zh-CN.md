@@ -28,7 +28,7 @@
 3. **启动**：双击 `nkas.exe` 打开桌面端。
 4. **等待首次更新**：首次启动会自动更新项目代码，可能需要几分钟、界面停留在加载状态，**属于正常现象，请勿反复关闭重开**，更新失败时检查网络后重试。
 
-> 💡 部分杀毒软件可能误报 `nkas.exe`，处理方法见[错误处理](https://github.com/megumiss/NIKKEAutoScript/wiki/Error-Handling.zh-CN)。
+> 💡 部分杀毒软件可能误报 `nkas.exe`，处理方法见[报错排查](https://github.com/megumiss/NIKKEAutoScript/wiki/Error-Handling.zh-CN)。
 
 ## 3. 基本配置
 
@@ -37,7 +37,7 @@
 | 配置项 | 说明 | 国内用户建议 |
 |--------|------|--------------|
 | `Repository` | 项目代码源 | `https://git.megumiss.top/megumiss/NIKKEAutoScript` |
-| `PypiMirror` | Python 包镜像 | `https://mirrors.aliyun.com/pypi/simple`（更多镜像见[错误处理](https://github.com/megumiss/NIKKEAutoScript/wiki/Error-Handling.zh-CN)「安装依赖（pip）报错」） |
+| `PypiMirror` | Python 包镜像 | `https://mirrors.aliyun.com/pypi/simple`（更多镜像见[报错排查](https://github.com/megumiss/NIKKEAutoScript/wiki/Error-Handling.zh-CN)「安装依赖（pip）报错」） |
 | `AutoUpdate` | 启动时自动更新项目 | 默认 `true` |
 | `DesktopUpdateManifest` | 桌面端更新源 | 默认国内源，网络好可切换 GitHub 源 |
 | `EnableStatistics` | 匿名使用统计 | 默认 `true`，改为 `false` 可关闭 |
@@ -110,4 +110,4 @@ docker compose up -d
 
 ## 常见问题
 
-安装与启动阶段的常见问题（杀毒误报、`updater.bat` 报错、依赖下载失败、白屏等）已汇总到 [错误处理](https://github.com/megumiss/NIKKEAutoScript/wiki/Error-Handling.zh-CN) 文档，遇到问题请先前往查阅。
+安装与启动阶段的常见问题（杀毒误报、`updater.bat` 报错、依赖下载失败、白屏等）已汇总到 [报错排查](https://github.com/megumiss/NIKKEAutoScript/wiki/Error-Handling.zh-CN) 文档，遇到问题请先前往查阅。

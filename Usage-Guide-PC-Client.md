@@ -1,112 +1,91 @@
 ## Using NKAS - PC Client
 
-## Preparations Before Use
-- Game launcher and game client language must be set to **Simplified Chinese**.
-- When using NKAS to launch the client, the game's automatic HDR will be disabled (if the corresponding option is enabled). The system's HDR switch is not affected. If you **only** launch the game client **manually**, you **must disable HDR first**.
-- The game client must be set to **Windowed Mode**, either horizontal or vertical.
-- Must run NKAS with **Administrator Privileges**. It is recommended to check `Run this program as an administrator` in `Properties - Compatibility`.
+## 1. Prerequisites
 
-> ⚠️ If your system account is the local `Administrator` account, you may not need to check `Run this program as an administrator`.  
-> ⚠️ After NKAS starts, the game window will be brought to the foreground and **take control of the mouse**. **It cannot run in the background**.  
-> ⚠️ If you want to run it in the background, please refer to: [March 7th's Remote Multi-User Guide](https://m7a.top/#/assets/docs/Background)  
+### Runtime Environment
+- Game launcher and game client language must be set to **Simplified Chinese**.
+- The game client must be set to **Windowed Mode**, either horizontal or vertical.
+- NKAS must be run with **Administrator Privileges**. NKAS checks privileges when you click Start; a popup will warn you if privileges are insufficient.
+- When NKAS launches the client, the game's automatic HDR will be disabled (if the corresponding option is enabled). The system HDR switch is not affected. It is recommended to close the game client on the first launch.
+
+> ⚠️ After NKAS starts, the game window will be brought to the foreground and **take control of the mouse**. **It cannot run in the background** (the `PrintWindow` screenshot method is not affected by window occlusion, but the mouse is still taken over). If you want to run it in the background, please refer to: [Run in Background](https://github.com/megumiss/NIKKEAutoScript/wiki/Run-in-Background)
 
 ### Resolution Requirements
-- Screen resolution `width` must be greater than **720** pixels, and `height` must be greater than **1280** pixels.
-- Users with `1080P (1920*1080)` screens need to enable **Screen Rotation** in the NKAS settings. When you click start, the screen will automatically be set to portrait mode.
+- Screen resolution `width` must be at least **720** pixels, and `height` must be at least **1280** pixels.
 
-> ⚠️ A remaining flaw: When stopping NKAS manually or via a hotkey, the screen cannot be restored automatically. You need to manually set the screen orientation in `Tools - Screen Rotation`.
+**Users with `1080P (1920*1080)` screens must use one of the following solutions**:
+1. Check `Rotate Screen` in the `PC Client` settings. When you click start, the screen will rotate to portrait mode to meet the vertical resolution requirement. After the task ends, it will automatically rotate back to landscape mode, or you can use the hotkey `Ctrl+F12` to manually rotate it back to landscape.
 
-### The following are alternative solutions
-- Users with `1080P (1920*1080)` screens ~~cannot use it directly~~, and can try any of the following solutions:
-  1.  In the `PC Client` settings, check `Rotate Screen`. When you click start, the screen will rotate to portrait mode to meet the vertical resolution requirement. After the task ends, it will automatically rotate back to landscape mode, or you can use the hotkey `Ctrl+F12` to manually rotate it back to landscape.
-  2.  Use a **physical secondary monitor, graphics card spoofer (headless plug), or software-based virtual secondary screen** that meets the resolution requirements. Then, in the `PC Client` settings, check `Multi-monitor Mode` and select the `Game Window Target Screen`.
-  3. Change the screen `Display orientation` to `Portrait`.
-  4. Use `UU Remote` (install on both phone + PC), use your phone to remote control the PC, and change the resolution to `Follow this device`. After confirming `Whether to use Super Screen`, change the resolution again to **2K/4K**. At this point, you can use your phone to remotely start the script.
-  5. Use `Windows Multi-User Remote`. For a detailed tutorial, please refer to: [March 7th's Remote Multi-User Guide](https://m7a.top/#/assets/docs/Background). This method can also achieve background operation.
-  6. NVIDIA card users can try using the DSR option in the NVIDIA Control Panel to change the screen resolution to 2K or 4K. AMD card users can do the same; there is a similar option in the AMD driver settings (called VSR). Please search for specific tutorials.
+   > ⚠️ Remaining flaw: When stopping NKAS manually or via a hotkey, the screen cannot be restored automatically. You need to manually set the screen orientation in `Tools - Screen Rotation`.
+2. Use a **physical secondary monitor, graphics card spoofer (headless plug), or software-based virtual secondary screen** that meets the resolution requirements. Then, in the `PC Client` settings, check `Multi-monitor Mode` and select the `Game Window Target Screen`.
+3. Change the screen `Display orientation` to `Portrait`.
+4. Use `UU Remote` (install on both phone + PC), use your phone to remote control the PC, and change the resolution to `Follow this device`. After confirming `Whether to use Super Screen`, change the resolution again to **2K/4K**. At this point, you can use your phone to remotely start the script.
+5. Use `Windows Multi-User Remote`. For a detailed tutorial, please refer to: [March 7th's Remote Multi-User Guide](https://m7a.top/#/assets/docs/Background). This method can also achieve background operation.
+6. NVIDIA card users can try the DSR option in the NVIDIA Control Panel to change the screen resolution to 2K or 4K. AMD card users can do the same; there is a similar option in the AMD driver settings (called VSR). Please search for specific tutorials.
 
-### Recommended In-Game Settings
+### In-Game Settings
 
-- Recommended in-game settings are as follows:
+Recommended in-game settings are as follows:
 
-  <img src="assets/usage/game_setting5.png" alt="Game Setting 5" width="300">
-  <img src="assets/usage/game_setting6.png" alt="Game Setting 6" width="300">
-  <img src="assets/usage/game_setting7.png" alt="Game Setting 7" width="300">
-  <img src="assets/usage/game_setting8.png" alt="Game Setting 8" width="300">
+<img src="assets/usage/game_setting5.png" alt="Game Setting 5" width="300">
+<img src="assets/usage/game_setting6.png" alt="Game Setting 6" width="300">
+<img src="assets/usage/game_setting7.png" alt="Game Setting 7" width="300">
+<img src="assets/usage/game_setting8.png" alt="Game Setting 8" width="300">
 
-> ⚠️ **Important**: **Bloom Effect** and **Color Grading** must be turned on, otherwise the script will not run properly.
-> If `Auto-click red circles` is enabled in the settings, **Sync Aim with Tap Position** must be turned on, and **Show Damage Numbers** is recommended to be turned off.
+> ⚠️ **Important**: **Bloom Effect** and **Color Grading** must be turned on, otherwise the script will not run properly.  
+> If `Auto-click red circles` is enabled in the NKAS settings, **Sync Aim with Tap Position** must be turned on, and **Show Damage Numbers** is recommended to be turned off.
 
 ---
 
-## Configuring NKAS
+## 2. Configuring NKAS
 
-### Basic Settings
-1. In `NKAS - NKAS Settings`, change `Client Platform` to `Windows (PC Client)`.
-2. In `NKAS - PC Client`, configure the following options:
-   - Select the `Game Client` you are using.
-   - Fill in the `Launcher Path`. Window Title and Process fields can be left blank.
-   - Game account and password must be **pasted** into the input box (manual typing is not supported). After filling them in, it will automatically log in if the session expires.
+Configure in the following order:
 
-> ⚠️ Before switching game clients, you need to clear the Window Title and Process fields.
+1. **Client Platform**: In the `NKAS Settings` page of the instance, change `Client Platform` to `Windows (PC Client)`.
+2. **Launcher Path & Game Client**: On the `PC Client` page, select the `Game Client` you are using (Global / HK-TW), and select the `Launcher Path`. The title/process fields can be left to auto-fill with `Auto-fill Fields` enabled. The `Game Path` is usually filled in automatically based on the launcher path; change it manually if it is filled incorrectly.
+3. **Multi-monitor Setup** (optional): To run the game window on a secondary / virtual screen, enable `Multi-monitor Mode` on the `PC Client` page and select the `Game Window Target Screen`.
+   - The `Game Window Target Screen` dropdown lists the detected screens with their `Index | Resolution@Scale | Refresh Rate | Orientation` (e.g. `1 | 2560x1440 @100% | 144Hz | Landscape`). Select a screen that **meets the resolution requirements** (width ≥ 720, height ≥ 1280). Screen index order may differ from the order in the system display settings; distinguish by resolution / orientation.
+   - After selection, the game window will be moved to the target screen on startup. Combine with `Game Window Position` to control the window position on the screen (Center / Left / Right / Top Left / Top Right).
+   - Multi-monitor mode only decides which screen the game window is displayed on. NKAS still brings the window to the foreground and takes over the mouse — **it is not background operation**. `Ctrl+F12` screen rotation only affects the **primary screen**; secondary screens are not affected.
+   - Typical use: when the primary screen resolution does not meet the requirements (e.g. a 1080P primary screen), use a physical secondary monitor / graphics card spoofer / software virtual secondary screen to host the game window, see solution 2 under "Resolution Requirements" above.
+   - For laptop users with an external monitor, it is recommended to set the system screen to `Duplicate/Extend` instead of `Show only on x`.
+4. **Account Settings**: In the `Account Settings` group on the `NKAS Settings` page, fill in the game `Account` and `Password` (only LiPass accounts are supported). After filling them in, it will automatically log in if the session expires.
+
+> ⚠️ Before switching game clients, you need to clear the Window Title and Process fields.  
 > Account and password will be encrypted and stored in `config/xxxx.acc`. Please keep it safe.
-> If the script prompts `Incorrect game resolution` after starting, you need to enable `Resolution Compatibility Mode`.
+
+### Screenshot Method
+
+The `Screenshot Method` option on the `PC Client` page decides how the script captures the game screen. Comparison of the three methods:
+
+| Screenshot Method | Speed | Affected by Window Occlusion | Notes |
+| --- | --- | --- | --- |
+| `pyautogui` | Slower | Yes | Highest compatibility, most stable |
+| `mss` | Fastest | Yes | Fastest speed |
+| `PrintWindow` | Slightly slower than mss | **No** | Compatibility may be slightly worse |
+
+> 💡 If the game window is frequently occluded by other windows, switch to `PrintWindow` — it is **not affected by occlusion** and can still capture the screen even when the game window is covered.
+
+### Other Common PC Client Options
+
+| Option | Description |
+| --- | --- |
+| `Screenshot Interval` | Interval between two screenshots; keeping the default is usually fine |
+| `Game Window Position` | Move the game window to a specified position after launch (Center/Left/Right/Top Left/Top Right) to prevent the window from being occluded or going off-screen |
+| `Disable Sound` | Automatically mute the game process while the script runs, and restore it after it stops; if not restored, enable it manually in the system volume mixer |
+
+---
+
+## 3. Starting the Script
 
 ### Task Configuration
-1. Select the tasks you want to run in the sidebar.
-2. Enable the tasks and configure their specific parameters.
+1. In the `Instances` group in the sidebar, select the instance you want to configure and go to the task page you want to run.
+2. Enable the task and configure its specific parameters.
 
-   <img src="assets/usage/usage_3.png" alt="Task Configuration" width="600">
+> Note: The task configuration screenshots of the old interface (pywebio) no longer apply to the current interface. The current Web UI is the new interface; item locations match the descriptions in this document.
 
 ### Starting Tasks
-1. Click the **Start** button at the top of the sidebar.
-2. The task queue will display all enabled tasks.
+1. Click **Start** on the instance card in the `Overview` page in the sidebar; or go to the instance's `Task Overview` page and click **Start** in the `Scheduler` card.
+2. The `Task Overview` page shows the task queue, divided into `Running` / `Queued` / `Waiting` groups, with live logs on the right.
 
-   <img src="assets/usage/usage_4.png" alt="Task Queue" width="600">
-
----
-
-## Other
-
-### Hotkeys / API
-#### Default Hotkeys
-
-- **F8** Update, corresponds to API `POST 127.0.0.1:12271/api/update`
-- **F9** Start, corresponds to API `POST 127.0.0.1:12271/api/{config_file_name}/start`
-- **F10** Stop, corresponds to API `POST 127.0.0.1:12271/api/{config_file_name}/stop`
-- **F11** Restart, corresponds to API `POST 127.0.0.1:12271/api/restart`
-- **Ctrl+F12** Screen Rotation, corresponds to API `POST 127.0.0.1:12271/api/rotate`
-
-> ⚠️ When using hotkeys, the corresponding action will be executed for instances in all configuration files.
-
-#### Custom Hotkeys
-
-Copy `config/shortcuts.template.yaml` and rename it to `config/shortcuts.yaml`. Modify `config/shortcuts.yaml` to customize hotkeys:
-- UPDATE: F8, Update
-- START: F9, Start
-- STOP: F10, Stop
-- RESTART: F11, Restart
-- ROTATE: Ctrl+F10, Screen Rotation
-- DEV_TOOLS: Ctrl+Shift+I, Developer Tools
-- REFRESH: Ctrl+R, Refresh
-- HARD_REFRESH: Ctrl+Shift+R, Hard Refresh
-
-### 24-Hour Operation
-1. NKAS supports 24-hour operation by default, but it requires the computer to be `on 24/7` and `never lock`.
-
-### Running NKAS on a Schedule
-1. Use a smart plug, wake-on-AC, or other methods to set the computer to start automatically.
-2. Use [Turn on automatic logon in Windows](https://learn.microsoft.com/en-us/troubleshoot/windows-server/user-profiles-and-logon/turn-on-automatic-logon) to set up automatic login on boot.
-3. Add a `Scheduled Task` to run NKAS automatically.
-   - Open the system's `Task Scheduler`.
-   - Click `Create Task` on the right side.
-   - On the General tab, fill in a name, check `Run only when user is logged on` and `Run with highest privileges`.
-     <img src="assets/usage/task_1.png" alt="Task Config" width="600">
-   - On the Triggers tab, create a new trigger. You can set a suitable schedule and frequency according to your needs, recommended for after 8 AM daily.
-   - Modify `config/deploy.yaml`, add the `Run` parameter under `Webui`. See the description in `deploy.template.yaml` for details.
-   - On the Actions tab, create a new action. Select the action `Start a program`. For `Program/script`, select the path `deploy\launcher\nkas_auto.bat` under the script's extracted path.
-     <img src="assets/usage/task_2.png" alt="Task Config 1" width="600">  
-     **The following content is deprecated**  
-     ~~If you need to start only the instance for a specific configuration file, you need to add two arguments, the first is the port, and the second is the configuration file name:~~
-     <img src="assets/usage/task_3.png" alt="Task Config 2" width="600">
-   - Click OK.
+> ⚠️ The sidebar only has `Overview` / `Instances` / `System` navigation; the old `Start` button at the top of the old sidebar has been removed.

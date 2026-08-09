@@ -1,115 +1,74 @@
 ## Frequently Asked Questions
 
-### If `nkas.exe` opens a blank white window or only shows an icon in the system tray, please read the Installation Guide first.
+If you have other usage problems, you can join the QQ group 823265807 for feedback.
 
-#### 1. Wrong archive downloaded — please read the Installation Guide.
-<img src="assets/question/q6.png" width="600">
+**Index**
 
-#### 2. `config/deploy.yaml` misconfigured or not edited — please carefully read the Installation Guide – Edit Installation Configuration.
-<img src="assets/question/q7.png" width="600">  
-<img src="assets/question/q17.png" width="600">  
-<img src="assets/question/q27.png" width="600">  
+- **Usage**
+  1. Server Restrictions
+  2. Foreground Limitation
+  3. Hotkeys
+  4. Running NKAS on a Schedule
 
-#### 3. For PC users, manually select the client platform as `Windows`. For emulator users, please fill in the Serial.
-<img src="assets/question/q1.png" width="600">
+### 1. Server Restrictions
 
-#### 4. On PC, enable `Game Resolution Compatibility Mode` in the settings, and disable Compatibility Mode in the game's shortcut properties.
-<img src="assets/question/q2.png" width="600">
-<img src="assets/question/q26.png" width="600">
+NKAS only distinguishes by **client** version; you must select the correct option in `Game Client`, otherwise it will not work:
 
-#### 5. NKAS must be run as Administrator.
-If you see “Access Denied”  
-<img src="assets/question/q3.png" width="600">  
-Or if the launcher’s “Start” button is stuck  
-<img src="assets/question/q12.png" width="600">
+- Supports **Global** (`com.proximabeta.nikke`) and **HK/TW** (`com.gamamobi.nikke`) clients. They are different packages and cannot be mixed; when multiple clients are installed on the emulator, make sure to select the right one.
+- The game launcher and in-game language must be set to **Simplified Chinese** (English support is still in progress; some features may be incomplete).
+- The launcher process names differ between the two PC clients: Global is `nikke_launcher.exe`, HK/TW is `nikke_launcher_hmt.exe`; with `Auto-fill Fields` enabled, they are filled automatically based on the selected client.
 
-#### 6. Provide the correct launcher path.
-<img src="assets/question/q4.png" width="600">
+For detailed settings, see [PC Client Guide](https://github.com/megumiss/NIKKEAutoScript/wiki/Usage-Guide-PC-Client) and [Emulator Guide](https://github.com/megumiss/NIKKEAutoScript/wiki/Usage-Guide-Emulator).
 
-#### 7. Screen resolution not supported — see the PC Usage Guide for solutions.
-<img src="assets/question/q5.png" width="600">  
-<img src="assets/question/q25.png" width="600">
+### 2. Foreground Limitation
 
-#### 8. Game settings not adjusted, Auto HDR disabled, or color issues caused by software. Refer to PC Usage Guide – Recommended Game Settings.
-<img src="assets/question/q8.png" width="600">
+When running the script on PC, NKAS brings the game window to the foreground and **takes over the mouse**; do not touch the computer during this time:
 
-#### 9. Run `update.bat` again. If no errors occur, use the release package ending with **full**.
-<img src="assets/question/q9.png" width="600">
+- With `PrintWindow` as the screenshot method, the game window can still be captured normally when **occluded**, but the mouse is still taken over.
+- The script cannot work when the game window is **minimized**, the system is **locked**, or the session is **logged off / not logged in**.
+- Multiple game instances on the same desktop **cannot run scripts simultaneously** (they fight over the mouse and the foreground window); multi-instance can only run at different times.
 
-#### 10. Store purchase error — check if the item name is entered correctly.
-<img src="assets/question/q10.png" width="600">
+For background operation, see [Run in Background](https://github.com/megumiss/NIKKEAutoScript/wiki/Run-in-Background) (remote multi-user desktop, Docker, cloud phones, etc.).
 
-#### 11. Update button not working or update page looks like below — try deleting the `.git` folder and running `uoppdater.bat`.
-<img src="assets/question/q11.png" width="600">
+### 3. Hotkeys
 
-#### 12. Press Ctrl+R to refresh, reopen `nkas.exe`, reinstall NKAS, or restart the computer.
-<img src="assets/question/q13.png" width="600">  
-<img src="assets/question/q14.png" width="600">
+> ⚠️ **Important premise**: Hotkeys are registered as **global hotkeys** by the desktop program (`nkas.exe`, the Tauri shell) and only work when NKAS is launched from the desktop. If you access the Web UI directly from a browser (e.g. `127.0.0.1:12271`), pressing F8-F12 will have no effect (you can only call the APIs in the table below manually).
 
-#### 13. Launcher UI appears vertical — read the small text under the **Game Client** option carefully.
-<img src="assets/question/q15.png" width="600">
+| Hotkey | Function | Corresponding API |
+| --- | --- | --- |
+| **F8** | Update | `POST 127.0.0.1:12271/api/update` |
+| **F9** | Start | `POST 127.0.0.1:12271/api/{config_file_name}/start` |
+| **F10** | Stop | `POST 127.0.0.1:12271/api/{config_file_name}/stop` |
+| **F11** | Restart | `POST 127.0.0.1:12271/api/restart` |
+| **Ctrl+F12** | Screen Rotation | `POST 127.0.0.1:12271/api/rotate` |
 
-#### 14. If your system user is Administrator, you don’t need to check “Run as Administrator”.  
-If the window flashes and closes instantly when “Run as Administrator” is enabled, but opens normally when unchecked, it may be because the extraction path is on the C drive.  
-(No image)
+> ⚠️ When using hotkeys, the corresponding action is executed for instances in all configuration files (they actually call `/api/all/start`, `/api/all/stop`).  
+> ⚠️ Screen rotation (`/api/rotate`) only affects the **primary screen** and is a **landscape/portrait toggle** (landscape ↔ portrait), not a fixed rotation to a specific orientation. Multi-monitor users please note that secondary screens are not affected.
 
-#### 15. Refer to **Installation Guide – Edit Installation Configuration** to modify `config/deploy.yaml`.
-<img src="assets/question/q16.png" width="600">
+**Custom hotkeys**: Copy `config/shortcuts.template.yaml` and rename it to `config/shortcuts.yaml`, then modify `config/shortcuts.yaml` to customize hotkeys:
+- UPDATE: F8, Update
+- START: F9, Start
+- STOP: F10, Stop
+- RESTART: F11, Restart
+- ROTATE: Ctrl+F12, Screen Rotation
+- DEV_TOOLS: Ctrl+Shift+I, Developer Tools
+- REFRESH: Ctrl+R, Refresh
+- HARD_REFRESH: Ctrl+Shift+R, Hard Refresh
 
-#### 16. Manually run `updater.bat` twice.
-If you see an **Unlink xxxxxx** error  
-<img src="assets/question/q18.png" width="600">  
-or if `nkas.exe` disappears.
+### 4. Running NKAS on a Schedule
 
-#### 17. Reinstall **NKAS**.
-<img src="assets/question/q19.png" width="600">
-
-#### 17. Manually run `updater.bat` or modify `PypiMirror` in `config/deploy.yaml` to `https://pypi.org/simple`.
-<img src="assets/question/q20.png" width="600">
-
-#### 18. Incorrect launcher path, game path, window process, or title.
-<img src="assets/question/q21.png" width="600">  
-<img src="assets/question/q22.png" width="600">  
-<img src="assets/question/q23.png" width="600">
-
-#### 19. May be caused by an accelerator (network booster).
-<img src="assets/question/q24.png" width="600">
-
-#### 20. Open `\toolkit\Git\git-bash.exe` under the script path and execute the command in the second red box.
-<img src="assets/question/q28.png" width="600">
-
----
-
-### Old Version FAQ
-#### Q0: Join QQ group 823265807 for feedback if you encounter other issues.
-
-#### Q1: “Failed to load resource” when running NikkeAutoScript.exe
-**A1**: This may be due to an incomplete update when running `updater.bat`. Try re-extracting the package and run `updater.bat` again.
-
-#### Q2: The main window is blank except for the top bar.
-**A2**: Some dependencies may be missing. You can manually install them via CMD:  
-`.\toolkit\python.exe -m pip install -r requirements.txt -i https://pypi.org/simple`
-
-#### Q3: `updater.bat` closes instantly.
-**A3**: This happens when GitHub is unreachable. You can set a proxy in the `GitProxy` field in `config/deploy.yaml` or modify your hosts file.
-
-#### Q4: Unable to consult any NIKKE in Consultation Tasks.
-**A4**: Check the NIKKE graphics settings. Ensure both “Bloom Effect” and “Color Grading” are enabled, and that you have favorited the NIKKE you want to consult.
-
-#### Q5: Task clicks in the wrong position.
-**A5**: This happens if the emulator’s resolution is `1280x720` but runs NIKKE in portrait mode. Set it to `720x1280` and try again.
-
-#### Q6: Update page shows “None”.
-**A6**: Git not initialized — run `updater.bat`.
-
-#### Q7: Stuck on updating screen.
-**A7**: Same cause as Q3.
-
-#### Q8: `BaseError: ...apk not found` during scheduler execution.
-**A8**: This occurs if NIKKE was downloaded from Google Play. Uninstall it and reinstall from QooApp.
-
-#### Q9: “Network Error – Failed to load store checkout info” when entering the shop.
-**A9**: Likely caused by a missing Google Play login on the emulator. Log in to your account and try again.
-
-#### Q10: `FileNotFoundError: ...\ch_PP-OCRv4_det_infer.onnx does not exist.`
-**A10**: Copy `bin\deploy\ch_PP-OCRv4_det_infer.onnx` to the reported path.
+1. Use a smart plug, wake-on-AC, or other methods to set the computer to start automatically.
+2. Use [Turn on automatic logon in Windows](https://learn.microsoft.com/en-us/troubleshoot/windows-server/user-profiles-and-logon/turn-on-automatic-logon) to set up automatic login on boot.
+3. Add a `Scheduled Task` to run NKAS automatically.
+   - Open the system's `Task Scheduler`.
+   - Click `Create Task` on the right side.
+   - On the General tab, fill in a name, check `Run only when user is logged on` and `Run with highest privileges`.
+     <img src="assets/usage/task_1.png" alt="Task Config" width="600">
+   - On the Triggers tab, create a new trigger. Set a suitable schedule and frequency according to your needs; after 8 AM daily is recommended.
+   - Modify the `Run` parameter: open the `Deploy` page under the `System` group in the sidebar, find the `Run` parameter under `Webui` and modify it in the UI (a restart is required to take effect).
+   - On the Actions tab, create a new action. Select `Start a program`. For `Program/script`, select `deploy\launcher\nkas_auto.bat` under the script's extracted path.
+     <img src="assets/usage/task_2.png" alt="Task Config 1" width="600">  
+     **The following content is deprecated**  
+     ~~If you need to start only the instance for a specific configuration file, you need to add two arguments: the first is the port, and the second is the configuration file name.~~
+     <img src="assets/usage/task_3.png" alt="Task Config 2" width="600">
+   - Click OK.

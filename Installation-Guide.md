@@ -74,6 +74,8 @@ After installation, double-click `nkas.exe`. If using the PC client, run it **as
 
 ## Troubleshooting Installation
 
+More installation and runtime errors (antivirus false positives, `updater.bat` errors, dependency download failures, white screens, etc.) are collected in [Troubleshooting](https://github.com/megumiss/NIKKEAutoScript/wiki/Error-Handling). Please check there first when you run into an issue.
+
 ### ❌ Antivirus False Positive
 
 **Issue**: Antivirus reports `nkas.exe` as malware.  

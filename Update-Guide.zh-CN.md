@@ -91,10 +91,6 @@ NKAS 运行期间，内置更新器在后台工作：
 |------|------|
 | `https://nkas.megumiss.top/releases/latest/nkas-desktop.json`（默认） | 官方服务器，国内用户速度更快 |
 | `https://github.com/megumiss/NIKKEAutoScript/releases/latest/download/nkas-desktop.json` | 从 GitHub Release 更新 |
-| 留空 | 禁用桌面端更新检查 |
-
-> 💡 **提示**  
-> 桌面端的版本号独立于项目的 Release 版本号，不要因为项目发布了新 Release 就认为启动器一定有更新，以「启动器更新」区块显示的检查结果为准。
 
 ---
 
@@ -154,7 +150,7 @@ NKAS 运行期间，内置更新器在后台工作：
 3. **检查依赖安装**：依赖包下载失败时，将 `PypiMirror` 改为国内镜像（如阿里源 `https://mirrors.aliyun.com/pypi/simple`）
 4. **使用 updater.bat 修复**：双击运行项目根目录下的 `updater.bat`（见「手动更新」）
 
-> 💡 更多更新相关报错（如 `reject by gitee`、弹出 Git 凭据管理器等）的解决方案，请参阅 [错误处理](https://github.com/megumiss/NIKKEAutoScript/wiki/Error-Handling.zh-CN)。
+> 💡 更多更新相关报错（如 `reject by gitee`、弹出 Git 凭据管理器等）的解决方案，请参阅 [报错排查](https://github.com/megumiss/NIKKEAutoScript/wiki/Error-Handling.zh-CN)。
 
 ---
 
