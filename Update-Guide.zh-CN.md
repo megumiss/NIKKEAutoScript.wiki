@@ -154,7 +154,7 @@ NKAS 运行期间，内置更新器在后台工作：
 3. **检查依赖安装**：依赖包下载失败时，将 `PypiMirror` 改为国内镜像（如阿里源 `https://mirrors.aliyun.com/pypi/simple`）
 4. **使用 updater.bat 修复**：双击运行项目根目录下的 `updater.bat`（见「手动更新」）
 
-> 💡 更多更新相关报错（如 `reject by gitee`、弹出 Git 凭据管理器等）的解决方案，请参阅 [常见问题](https://github.com/megumiss/NIKKEAutoScript/wiki/Frequently-Asked-Questions.zh-CN)。
+> 💡 更多更新相关报错（如 `reject by gitee`、弹出 Git 凭据管理器等）的解决方案，请参阅 [错误处理](https://github.com/megumiss/NIKKEAutoScript/wiki/Error-Handling.zh-CN)。
 
 ---
 

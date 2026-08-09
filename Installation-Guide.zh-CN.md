@@ -25,12 +25,10 @@
 
 1. **编辑配置**（仅非 full-cn 包）：打开 `config/deploy.yaml`，国内用户按下文「基本配置」确认国内源，国际用户可跳过。
 2. **运行安装**（仅非 full-cn 包）：双击根目录 `updater.bat`，等待自动拉取项目并安装环境（约 2-3 分钟，多个进度条走完即完成）。**过程中不要关闭命令行窗口**，完成后窗口会自动关闭。
-3. **启动**：双击 `nkas.exe` 打开桌面端；如果游戏是 PC 客户端，必须**以管理员权限运行** `nkas.exe`，有些用户因为系统用户已经是系统管理员所以不需要额外用管理员权限启动，如果启动出现问题可以切换后重试。
-4. **等待首次更新**：首次启动会自动更新项目代码，可能需要几分钟、界面停留在加载状态，**属于正常现象，请勿反复关闭重开**。更新失败时检查网络后重试，或重新运行 `updater.bat`。
+3. **启动**：双击 `nkas.exe` 打开桌面端。
+4. **等待首次更新**：首次启动会自动更新项目代码，可能需要几分钟、界面停留在加载状态，**属于正常现象，请勿反复关闭重开**，更新失败时检查网络后重试。
 
-> 💡 **首次启动会自动做什么**
-> - **项目自动更新**：`AutoUpdate: true`（默认）时自动拉取项目代码并安装依赖。
-> - 部分杀毒软件可能误报 `nkas.exe`，处理方法见[常见问题](https://github.com/megumiss/NIKKEAutoScript/wiki/Frequently-Asked-Questions.zh-CN)。
+> 💡 部分杀毒软件可能误报 `nkas.exe`，处理方法见[错误处理](https://github.com/megumiss/NIKKEAutoScript/wiki/Error-Handling.zh-CN)。
 
 ## 3. 基本配置
 
@@ -39,7 +37,7 @@
 | 配置项 | 说明 | 国内用户建议 |
 |--------|------|--------------|
 | `Repository` | 项目代码源 | `https://git.megumiss.top/megumiss/NIKKEAutoScript` |
-| `PypiMirror` | Python 包镜像 | `https://mirrors.aliyun.com/pypi/simple`（更多镜像见[常见问题](https://github.com/megumiss/NIKKEAutoScript/wiki/Frequently-Asked-Questions.zh-CN)「安装依赖（pip）报错」） |
+| `PypiMirror` | Python 包镜像 | `https://mirrors.aliyun.com/pypi/simple`（更多镜像见[错误处理](https://github.com/megumiss/NIKKEAutoScript/wiki/Error-Handling.zh-CN)「安装依赖（pip）报错」） |
 | `AutoUpdate` | 启动时自动更新项目 | 默认 `true` |
 | `DesktopUpdateManifest` | 桌面端更新源 | 默认国内源，网络好可切换 GitHub 源 |
 | `EnableStatistics` | 匿名使用统计 | 默认 `true`，改为 `false` 可关闭 |
@@ -112,4 +110,4 @@ docker compose up -d
 
 ## 常见问题
 
-安装与启动阶段的常见问题（杀毒误报、`updater.bat` 报错、依赖下载失败、白屏等）已汇总到 [常见问题](https://github.com/megumiss/NIKKEAutoScript/wiki/Frequently-Asked-Questions.zh-CN) 文档，遇到问题请先前往查阅。
+安装与启动阶段的常见问题（杀毒误报、`updater.bat` 报错、依赖下载失败、白屏等）已汇总到 [错误处理](https://github.com/megumiss/NIKKEAutoScript/wiki/Error-Handling.zh-CN) 文档，遇到问题请先前往查阅。

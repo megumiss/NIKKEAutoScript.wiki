@@ -9,6 +9,7 @@
 - [更新指南](https://github.com/megumiss/NIKKEAutoScript/wiki/Update-Guide.zh-CN)
 - [配置教程](https://github.com/megumiss/NIKKEAutoScript/wiki/Configuration-Guide.zh-CN)
 - [常见问题](https://github.com/megumiss/NIKKEAutoScript/wiki/Frequently-Asked-Questions.zh-CN)
+- [错误处理](https://github.com/megumiss/NIKKEAutoScript/wiki/Error-Handling.zh-CN)
 - [游戏多开](https://github.com/megumiss/NIKKEAutoScript/wiki/Multi-Instance-Game.zh-CN)
 - [后台运行](https://github.com/megumiss/NIKKEAutoScript/wiki/Run-in-Background.zh-CN)
 
