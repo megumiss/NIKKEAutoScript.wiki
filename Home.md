@@ -32,6 +32,8 @@ User documentation for NIKKEAutoScript (NKAS), organized by category below. If y
 
 [Run in Background](https://github.com/megumiss/NIKKEAutoScript/wiki/Run-in-Background) — Background solutions: remote multi-user, Docker, dev boards, cloud phones.
 
+[Interactive Control](https://github.com/megumiss/NIKKEAutoScript/wiki/Interactive-Control) — Control the game directly from the overview screen preview, including the ws-scrcpy deployment template and usage limitations.
+
 ---
 
 > 📝 *Translated by ChatGPT-5. If there are any translation errors or unclear parts, please feel free to contact me.*

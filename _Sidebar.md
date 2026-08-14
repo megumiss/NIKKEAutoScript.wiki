@@ -12,6 +12,7 @@
 - [报错排查](https://github.com/megumiss/NIKKEAutoScript/wiki/Error-Handling.zh-CN)
 - [游戏多开](https://github.com/megumiss/NIKKEAutoScript/wiki/Multi-Instance-Game.zh-CN)
 - [后台运行](https://github.com/megumiss/NIKKEAutoScript/wiki/Run-in-Background.zh-CN)
+- [互动控制](https://github.com/megumiss/NIKKEAutoScript/wiki/Interactive-Control.zh-CN)
 
 ## 📖 English
 
@@ -27,3 +28,4 @@
 - [Troubleshooting](https://github.com/megumiss/NIKKEAutoScript/wiki/Error-Handling)
 - [Multi-Instance Game](https://github.com/megumiss/NIKKEAutoScript/wiki/Multi-Instance-Game)
 - [Run in Background](https://github.com/megumiss/NIKKEAutoScript/wiki/Run-in-Background)
+- [Interactive Control](https://github.com/megumiss/NIKKEAutoScript/wiki/Interactive-Control)

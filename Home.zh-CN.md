@@ -31,3 +31,5 @@ NIKKEAutoScript（NKAS）使用文档，按以下分类查阅；遇到问题先�
 [游戏多开](https://github.com/megumiss/NIKKEAutoScript/wiki/Multi-Instance-Game.zh-CN) —— 在同一台电脑上多开 NIKKE PC 客户端并配置多实例脚本
 
 [后台运行](https://github.com/megumiss/NIKKEAutoScript/wiki/Run-in-Background.zh-CN) —— 远程多用户、Docker、开发板、云手机等后台挂机方案
+
+[互动控制](https://github.com/megumiss/NIKKEAutoScript/wiki/Interactive-Control.zh-CN) —— 在总览页画面预览中直接操作游戏，含 ws-scrcpy 部署模板与使用限制
