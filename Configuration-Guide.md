@@ -584,10 +584,21 @@ Configures the login credentials of the [blablalink](https://www.blablalink.com)
 | Configuration Item | Description |
 | ------ | ---- |
 | Browser UA | Default is fine |
-| Cookie | The Cookie of the blablalink website; needs to be obtained after logging in; see the tutorial below for how to obtain it |
-| XCommonParams | The x-common-params parameter in the request header; must contain openid; must be filled in manually, and generally does not need to be updated; see the **Manual** acquisition steps below |
+| Cookie | The Cookie of the blablalink website; recommended to obtain via the **One-click login** button, see the tutorial below |
+| XCommonParams | The x-common-params parameter in the request header; must contain openid; filled in automatically by **One-click login**, and generally does not need to be updated |
+| Auto Renew (BETA) | When enabled, the cookie is renewed automatically before it expires. An expired cookie cannot be renewed — use **One-click login** to obtain a new one |
+| Cookie Expire Time | Written automatically after login/renewal; cannot be edited manually |
 
-How to obtain (**Automatic**):
+How to obtain (**One-click login, recommended**):
+
+1. Fill in your LiPass account and password in `NKAS Settings` - `Account Settings`
+2. Open the `Nikke Community Site` - `Cookie` page and click the **One-click login** button
+3. The script fills in the account and password and submits automatically; if a slider captcha appears, drag the slider to the gap on the image in the popup
+4. On success, `Cookie`, `XCommonParams` and `Cookie Expire Time` are filled in and saved automatically
+
+> Playwright is installed automatically on first use; chromium is downloaded automatically if no Chrome/Edge is available. Also works in Docker.
+
+How to obtain (**Browser extension**):
 
 1. Open the browser's **Manage Extensions** page and enable **Developer mode** in the top right corner. Recommended browsers: `Chrome` or `Edge`
 2. Click **Load unpacked** in the top left, and select the `dev_tools\cookie` folder under the script directory
