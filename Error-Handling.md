@@ -4,7 +4,9 @@ Solutions for errors during installation, update, and running. If you encounter 
 
 **Index**
 
-- **Errors**
+- **1.x Version Troubleshooting**: Errors specific to the 1.x desktop launcher (Tauri 2)
+  1. System notification: `git remote add origin` failed
+- **Errors**: General
   1. Wrong archive downloaded
   2. `deploy.yaml` configuration error
   3. Deployment configuration errors
@@ -32,6 +34,28 @@ Solutions for errors during installation, update, and running. If you encounter 
   25. Launcher became vertical
   26. Wrong screen selected
 - **Old Version FAQ**: Historical issues related to the old interface and emulators (Q1-Q10)
+
+### 1.x Version Troubleshooting
+
+Common errors in 1.x.
+
+#### 1. System notification: `git remote add origin` failed
+
+A system notification pops up during "Launcher Update" or auto-update, reporting that `git remote add origin ...` failed with exit code 128. Common causes: the `repository address` is unreachable, SSL certificate verification failed, or the `.git` directory is corrupted.  
+
+<img src="assets/question/nq1.png" alt="1.x error 1" width="600">
+
+Troubleshoot in the following order:
+
+1. Change the repository address in `Deploy` - `Git` - `Repository`.
+2. Turn off accelerators / VPNs / host modification tools, or switch networks.
+3. Run the following commands in a terminal:
+    ```
+    git config --global --unset http.proxy
+    git config --global --unset https.proxy
+    ```
+4. Delete the `.git` folder in the repository root.
+5. If you encounter SSL certificate verification errors on an untrusted network, disable the `Deploy` - `Git` - `SSLVerify` switch.
 
 ### Errors
 
