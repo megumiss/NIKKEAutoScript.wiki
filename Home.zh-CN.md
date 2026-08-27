@@ -12,6 +12,8 @@ NIKKEAutoScript（NKAS）使用文档，按以下分类查阅；遇到问题先�
 
 [模拟器](https://github.com/megumiss/NIKKEAutoScript/wiki/Usage-Guide-Emulator.zh-CN) —— 使用安卓模拟器/设备运行脚本的操作说明
 
+[真机](https://github.com/megumiss/NIKKEAutoScript/wiki/Usage-Guide-Physical-Device.zh-CN) —— 使用安卓真机运行脚本的操作说明：USB/无线调试连接、分辨率切换与注意事项
+
 ## 3. 更新
 
 [更新指南](https://github.com/megumiss/NIKKEAutoScript/wiki/Update-Guide.zh-CN) —— NKAS 版本更新与升级方法

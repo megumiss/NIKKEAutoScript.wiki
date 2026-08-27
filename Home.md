@@ -12,6 +12,8 @@ User documentation for NIKKEAutoScript (NKAS), organized by category below. If y
 
 [Emulator](https://github.com/megumiss/NIKKEAutoScript/wiki/Usage-Guide-Emulator) — How to run the script with an Android emulator/device.
 
+[Physical Device](https://github.com/megumiss/NIKKEAutoScript/wiki/Usage-Guide-Physical-Device) — How to run the script with an Android phone: USB/wireless debugging, resolution switching, and caveats.
+
 ## 3. Update
 
 [Update Guide](https://github.com/megumiss/NIKKEAutoScript/wiki/Update-Guide) — How to update and upgrade NKAS.
