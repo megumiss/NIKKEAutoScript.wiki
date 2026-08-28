@@ -234,7 +234,7 @@ It may be a problem with the accelerator (network booster).
 
 Refer to the [PC Client Guide](https://github.com/megumiss/NIKKEAutoScript/wiki/Usage-Guide-PC-Client) for solutions.
 
-1080p screen users can enable the `Rotate Screen` option: when you click start, the screen will rotate to portrait mode to meet the vertical resolution requirement, and will automatically rotate back to landscape after the task ends. You can also use the hotkey Ctrl+F12 to manually rotate back to landscape.
+1080p screen users can enable the `Rotate Screen` option: when you click start, the screen will rotate to portrait mode to meet the vertical resolution requirement, and will automatically rotate back to landscape after the task ends. You can also use the hotkey Ctrl+F12 to manually rotate back to landscape. The VDD virtual display solution is recommended (see the usage guide above): the main screen is unaffected and the virtual display can be disabled automatically after tasks finish.
 
 <img src="assets/question/q5.png" alt="Error 5" width="600">  
 <img src="assets/question/q25.png" alt="Error 25" width="600">  

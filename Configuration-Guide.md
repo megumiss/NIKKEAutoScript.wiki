@@ -173,13 +173,15 @@ PC Screenshot Method comparison:
 | ------ | ------ | ---- |
 | Multi-monitor Mode | Off | When enabled, the game window can run on a secondary/virtual screen; you also need to manually select the game window target screen |
 | Game Window Target Screen | 0 (main screen) | Requires enabling Multi-monitor Mode first; after selection, the game window will be moved to the corresponding screen; the screen order may differ from the order in the system settings |
+| Target Screen Is VDD Virtual Display | Off | Enable when the target screen is a VDD (Virtual Display Driver) virtual display; select the target screen while the virtual display is enabled |
+| Auto-Manage VDD Screen | Off | Requires 'Target Screen Is VDD Virtual Display' to be enabled; the virtual display is automatically enabled when a task starts and disabled after it finishes |
 | Game Window Position | Center | Prevents the window from being occluded or going off-screen; options: Center / Center-Left / Center-Right / Top-Left / Top-Right |
 | Game Resolution Settings Compatibility Mode | On | Enable this option when the script reports that the game resolution is incorrect, or the game window resolution in the log output is not 720×1280 |
 | Rotate Screen | Off | Only recommended for 1080p screen users to enable; see the explanation below |
 | Disable Auto HDR | On | NKAS may not run properly when the system HDR is enabled; enabling this option disables the game's auto HDR, while global HDR is not affected |
 | Disable Sound | Off | Automatically disables the game process sound while the script is running, and automatically restores it when finished; if it is not restored, enable it manually in the system taskbar volume mixer |
 
-> 💡 After enabling "Rotate Screen", the screen will rotate to portrait when clicking Start to satisfy the vertical resolution requirement, and will automatically rotate back to landscape after the tasks finish; you can also use the shortcut **Ctrl+F12** to rotate manually.
+> 💡 After enabling "Rotate Screen", the screen will rotate to portrait when clicking Start to satisfy the vertical resolution requirement, and will automatically rotate back to landscape after the tasks finish; you can also use the shortcut **Ctrl+F12** to rotate manually. 1080p users can also switch to the VDD virtual display solution; see the [PC Client Usage Guide](https://github.com/megumiss/NIKKEAutoScript/wiki/Usage-Guide-PC-Client).
 
 ### 1.4 Notification Tasks
 

@@ -14,14 +14,18 @@
 - Screen resolution `width` must be at least **720** pixels, and `height` must be at least **1280** pixels.
 
 **Users with `1080P (1920*1080)` screens must use one of the following solutions**:
-1. Check `Rotate Screen` in the `PC Client` settings. When you click start, the screen will rotate to portrait mode to meet the vertical resolution requirement. After the task ends, it will automatically rotate back to landscape mode, or you can use the hotkey `Ctrl+F12` to manually rotate it back to landscape.
+1. Use a `VDD virtual display` (recommended): install the [Virtual Display Driver](https://github.com/VirtualDrivers/Virtual-Display-Driver/releases) (installing `Virtual.Display.Driver-vxx.xx.xx-setup-x64.exe` directly is recommended) to create a virtual display in the system.
+   1. After installing the driver, open the system display settings, select the newly appeared screen, and set its resolution to 1920x1080 in portrait orientation.
+   2. In the `PC Client` settings, check `Multi-monitor Mode`, click `Enable Virtual Display`, then select the virtual display in `Game Window Target Screen`.
+   3. Check `Target Screen Is VDD Virtual Display` and `Auto-Manage VDD Screen`. The virtual display is automatically enabled when a task starts and disabled after it finishes, leaving your main screen completely unaffected.
+2. Check `Rotate Screen` in the `PC Client` settings. When you click start, the screen will rotate to portrait mode to meet the vertical resolution requirement. After the task ends, it will automatically rotate back to landscape mode, or you can use the hotkey `Ctrl+F12` to manually rotate it back to landscape.
 
    > ⚠️ Remaining flaw: When stopping NKAS manually or via a hotkey, the screen cannot be restored automatically. You need to manually set the screen orientation in `Tools - Screen Rotation`.
-2. Use a **physical secondary monitor, graphics card spoofer (headless plug), or software-based virtual secondary screen** that meets the resolution requirements. Then, in the `PC Client` settings, check `Multi-monitor Mode` and select the `Game Window Target Screen`.
-3. Change the screen `Display orientation` to `Portrait`.
-4. Use `UU Remote` (install on both phone + PC), use your phone to remote control the PC, and change the resolution to `Follow this device`. After confirming `Whether to use Super Screen`, change the resolution again to **2K/4K**. At this point, you can use your phone to remotely start the script.
-5. Use `Windows Multi-User Remote`. For a detailed tutorial, please refer to: [March 7th's Remote Multi-User Guide](https://m7a.top/#/assets/docs/Background). This method can also achieve background operation.
-6. NVIDIA card users can try the DSR option in the NVIDIA Control Panel to change the screen resolution to 2K or 4K. AMD card users can do the same; there is a similar option in the AMD driver settings (called VSR). Please search for specific tutorials.
+3. Use a **physical secondary monitor, graphics card spoofer (headless plug), or software-based virtual secondary screen** that meets the resolution requirements. Then, in the `PC Client` settings, check `Multi-monitor Mode` and select the `Game Window Target Screen`.
+4. Change the screen `Display orientation` to `Portrait`.
+5. Use `UU Remote` (install on both phone + PC), use your phone to remote control the PC, and change the resolution to `Follow this device`. After confirming `Whether to use Super Screen`, change the resolution again to **2K/4K**. At this point, you can use your phone to remotely start the script.
+6. Use `Windows Multi-User Remote`. For a detailed tutorial, please refer to: [March 7th's Remote Multi-User Guide](https://m7a.top/#/assets/docs/Background). This method can also achieve background operation.
+7. NVIDIA card users can try the DSR option in the NVIDIA Control Panel to change the screen resolution to 2K or 4K. AMD card users can do the same; there is a similar option in the AMD driver settings (called VSR). Please search for specific tutorials.
 
 ### In-Game Settings
 
@@ -47,7 +51,7 @@ Configure in the following order:
    - The `Game Window Target Screen` dropdown lists the detected screens with their `Index | Resolution@Scale | Refresh Rate | Orientation` (e.g. `1 | 2560x1440 @100% | 144Hz | Landscape`). Select a screen that **meets the resolution requirements** (width ≥ 720, height ≥ 1280). Screen index order may differ from the order in the system display settings; distinguish by resolution / orientation.
    - After selection, the game window will be moved to the target screen on startup. Combine with `Game Window Position` to control the window position on the screen (Center / Left / Right / Top Left / Top Right).
    - Multi-monitor mode only decides which screen the game window is displayed on. NKAS still brings the window to the foreground and takes over the mouse — **it is not background operation**. `Ctrl+F12` screen rotation only affects the **primary screen**; secondary screens are not affected.
-   - Typical use: when the primary screen resolution does not meet the requirements (e.g. a 1080P primary screen), use a physical secondary monitor / graphics card spoofer / software virtual secondary screen to host the game window, see solution 2 under "Resolution Requirements" above.
+   - Typical use: when the primary screen resolution does not meet the requirements (e.g. a 1080P primary screen), use a physical secondary monitor / graphics card spoofer / software virtual secondary screen to host the game window, see solution 3 under "Resolution Requirements" above.
    - For laptop users with an external monitor, it is recommended to set the system screen to `Duplicate/Extend` instead of `Show only on x`.
 4. **Account Settings**: In the `Account Settings` group on the `NKAS Settings` page, fill in the game `Account` and `Password` (only LiPass accounts are supported). After filling them in, it will automatically log in if the session expires.
 

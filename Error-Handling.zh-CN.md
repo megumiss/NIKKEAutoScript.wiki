@@ -235,7 +235,7 @@
 
 参考 [PC 端使用指南](https://github.com/megumiss/NIKKEAutoScript/wiki/Usage-Guide-PC-Client.zh-CN) 解决。
 
-1080p 屏幕用户可以开启「旋转屏幕」选项：点击启动时屏幕会旋转为竖屏以满足竖向分辨率要求，任务结束后会自动恢复横屏，也可以使用快捷键 Ctrl+F12 手动旋转回横屏。
+1080p 屏幕用户可以开启「旋转屏幕」选项：点击启动时屏幕会旋转为竖屏以满足竖向分辨率要求，任务结束后会自动恢复横屏，也可以使用快捷键 Ctrl+F12 手动旋转回横屏。推荐使用 VDD 虚拟屏幕方案（见上述使用指南），主屏不受影响且任务结束后可自动关闭虚拟屏。
 
 <img src="assets/question/q5.png" alt="报错5" width="600">  
 <img src="assets/question/q25.png" alt="报错25" width="600">  
