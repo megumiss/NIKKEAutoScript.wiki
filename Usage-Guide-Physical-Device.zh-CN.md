@@ -1,9 +1,17 @@
 ## 使用 NKAS - 安卓真机
 
+<div style="border:2px solid #e5484d; background:rgba(229,72,77,.10); border-radius:10px; padding:16px 20px; margin:18px 0;">
+<p style="margin:0 0 8px; font-weight:700; color:#e5484d; font-size:16px;">⚠️ 风险提示（必读）</p>
+<ul style="margin:0; padding-left:22px; line-height:1.8;">
+<li><b>已有被临时（三小时）封禁的案例，用别怕，怕别用，封别叫</b></li>
+<li><b>不建议使用主力机，修改分辨率可能会导致各种问题</b></li>
+</ul>
+</div>
+
 本文档适用于**不 root 的安卓真机**。真机方案分两种：
 
 - **PC 运行 NKAS + 安卓真机运行游戏**（推荐）
-- **安卓真机运行 NKAS + 安卓真机运行游戏**（测试中）
+- **安卓真机运行 NKAS + 安卓真机运行游戏**
 
 ---
 
@@ -30,37 +38,37 @@
 
 > ⚠️ **无线调试的端口是随机的**：每次关闭再打开无线调试，端口都会变。如果连不上，先核对手机上的当前端口。
 
-### 方式二：USB 调试（有线连接）
+### 方式二：USB 调试（有线连接，怀疑会被检测封禁）
 
 1. 用 USB 数据线将手机连接到 PC。
 2. 打开 **USB 调试** 开关。
 3. 手机弹出"允许 USB 调试吗"时，勾选 **一律允许** 后确认。
 4. 在 NKAS 控制台执行以下命令验证连接：
-   ```
+   ```bash
    adb devices
    ```
    列表中能看到设备且状态为 `device` 即成功，例如：
-   ```
+   ```bash
    List of devices attached
    0123456789ABCDEF   device
    ```
    如果状态是 `unauthorized`，说明手机上的授权弹窗还没确认；`offline` 则重插数据线或换一根线试试。
 5. 在 NKAS 的 Serial 中填入 `adb devices` 显示的序列号（上例中的 `0123456789ABCDEF`）。
 
-### 方式三：adb tcpip 开启无线运行（Android 10 及以下 / 想固定端口）
+### 方式三：USB 调试，adb tcpip 开启无线运行
 
 部分旧版本手机（Android 10 及以下）的开发者选项里没有 **无线调试**，可以用 `adb tcpip` 命令把 adbd 切换到 TCP 模式实现无线运行；端口固定为 `5555`，不受随机端口影响：
 
 1. 先按**方式二**用 USB 数据线连接好手机，并在控制台执行 `adb devices` 确认能识别。
 2. 在控制台执行，将 adbd 切换到 TCP 模式：
-   ```
+   ```bash
    adb tcpip 5555
    ```
    输出 `restarting in TCP mode port: 5555` 即成功。
 3. 拔掉 USB 数据线。手机和 PC 需处于**同一个局域网（同一 WiFi）**。
 4. 查询手机的局域网 IP：手机 **设置 → WLAN → 点击当前连接的 WiFi** 查看 IP 地址（如 `192.168.1.65`）。
 5. 在控制台连接手机：
-   ```
+   ```bash
    adb connect 192.168.1.65:5555
    ```
    输出 `connected to 192.168.1.65:5555` 即成功。
@@ -105,9 +113,54 @@ NKAS 的模板和坐标基准是 **720x1280 @ 240dpi**，真机上的工作流�
 ## 五、其他
 
 - **自动解锁运行**：暂不支持。
+- 部分刘海屏、挖孔屏可能不支持，因为游戏画面上方会被占用一部分，有些系统可以自行调整相关设置，有些不行
 
 ---
 
 # 安卓真机运行 NKAS + 安卓真机运行游戏
 
-（测试中）
+前置条件：
+
+1. 从 GitHub 下载安装的 Termux（Play 商店的是阉割版）
+2. 可以流畅访问 GitHub 的网络
+
+## 一、更新 Termux 并安装基础工具
+
+```bash
+pkg update
+pkg upgrade -y
+pkg install -y git proot-distro
+```
+
+## 二、下载 NKAS 项目
+
+```bash
+git clone https://github.com/megumiss/NIKKEAutoScript.git
+cd ~/NIKKEAutoScript
+```
+
+## 三、创建配置文件
+
+```bash
+cp config/deploy.template-docker-cn.yaml config/deploy.yaml
+```
+
+## 四、安装 NKAS 镜像
+
+```bash
+proot-distro install megumiss/nkas:latest --name nkas
+```
+
+## 五、启动 NKAS
+
+```bash
+proot-distro run -b "$HOME/NIKKEAutoScript:/app/NIKKEAutoScript" -w /app/NIKKEAutoScript nkas -- /usr/local/bin/python gui.py
+```
+
+PaddleOCR 对 ARM64 Linux 环境的稳定性适配有问题，线程越多越容易崩溃。如遇崩溃，请在 **实例 → NKAS（⚙️）→ 优化设置 → OCR 线程数** 中将线程数改为 `1`。
+
+## 六、查看 NKAS WebUI
+
+浏览器访问：http://127.0.0.1:12271
+
+如果无法正常访问，可能是 Termux 被限制后台了，去设置一下不限制后台运行。

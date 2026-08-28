@@ -1,5 +1,14 @@
 ## Using NKAS - Android Physical Device
 
+<div style="border:2px solid #e5484d; background:rgba(229,72,77,.10); border-radius:10px; padding:16px 20px; margin:18px 0;">
+<p style="margin:0 0 8px; font-weight:700; color:#e5484d; font-size:16px;">⚠️ Risk notice (read first)</p>
+<ul style="margin:0; padding-left:22px; line-height:1.8;">
+<li><b>Temporary (3-hour) bans have been reported. Don't fear it if you use it; don't use it if you fear it; don't complain if you get banned</b></li>
+<li><b>Not recommended on your main phone</b></li>
+<li><b>Changing resolution may cause issues</b></li>
+</ul>
+</div>
+
 This guide applies to **non-rooted Android phones**. There are two setups:
 
 - **NKAS on PC + game on Android phone** (recommended)
@@ -30,7 +39,7 @@ Open **Developer options** and turn on debugging. There are three ways to connec
 
 > ⚠️ **The wireless debugging port is random**: it changes every time you toggle wireless debugging off and on. If the connection fails, check the current port on the phone first.
 
-### Option 2: USB debugging (wired)
+### Option 2: USB debugging (wired; suspected of being detected and banned)
 
 1. Connect the phone to the PC with a USB cable.
 2. Turn on **USB debugging**.
@@ -47,7 +56,7 @@ Open **Developer options** and turn on debugging. There are three ways to connec
    If the status is `unauthorized`, the authorization prompt on the phone has not been confirmed yet; if it is `offline`, replug the cable or try another one.
 5. Enter the serial shown by `adb devices` (`0123456789ABCDEF` in the example) as the Serial in NKAS.
 
-### Option 3: Wireless via adb tcpip (Android 10 and below / fixed port)
+### Option 3: USB debugging, wireless via adb tcpip
 
 Older phones (Android 10 and below) have no **Wireless debugging** toggle. You can switch adbd to TCP mode with `adb tcpip` instead; the port is fixed at `5555` and does not change:
 
@@ -105,9 +114,54 @@ NKAS templates and coordinates are based on **720x1280 @ 240dpi**. On a physical
 ## 5. Miscellaneous
 
 - **Auto-unlock**: not supported yet.
+- Some notch/punch-hole displays may not be supported: the top of the game screen is occupied, and while some systems let you adjust the related settings, others do not.
 
 ---
 
 # NKAS on Android phone + game on Android phone
 
-(In testing)
+Prerequisites:
+
+1. Termux installed from GitHub (the Play Store version is crippled)
+2. A network that can reliably access GitHub
+
+## 1. Update Termux and install basic tools
+
+```bash
+pkg update
+pkg upgrade -y
+pkg install -y git proot-distro
+```
+
+## 2. Clone the NKAS repo
+
+```bash
+git clone https://github.com/megumiss/NIKKEAutoScript.git
+cd ~/NIKKEAutoScript
+```
+
+## 3. Create the config file
+
+```bash
+cp config/deploy.template-docker-cn.yaml config/deploy.yaml
+```
+
+## 4. Install the NKAS image
+
+```bash
+proot-distro install megumiss/nkas:latest --name nkas
+```
+
+## 5. Start NKAS
+
+```bash
+proot-distro run -b "$HOME/NIKKEAutoScript:/app/NIKKEAutoScript" -w /app/NIKKEAutoScript nkas -- /usr/local/bin/python gui.py
+```
+
+PaddleOCR is unstable on ARM64 Linux; the more threads, the more likely it is to crash. If it crashes, set **Instance → NKAS (⚙️) → Optimization Settings → OCR Threads** to `1`.
+
+## 6. Open the NKAS WebUI
+
+Open http://127.0.0.1:12271 in a browser.
+
+If it is unreachable, Termux may be restricted in the background; allow it to run unrestricted.
