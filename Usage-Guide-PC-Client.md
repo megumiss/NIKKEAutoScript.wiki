@@ -18,9 +18,7 @@
    1. After installing the driver, open the system display settings, select the newly appeared screen, and set its resolution to 1920x1080 in portrait orientation.
    2. In the `PC Client` settings, check `Multi-monitor Mode`, click `Enable Virtual Display`, then select the virtual display in `Game Window Target Screen`.
    3. Check `Target Screen Is VDD Virtual Display` and `Auto-Manage VDD Screen`. The virtual display is automatically enabled when a task starts and disabled after it finishes, leaving your main screen completely unaffected.
-2. Check `Rotate Screen` in the `PC Client` settings. When you click start, the screen will rotate to portrait mode to meet the vertical resolution requirement. After the task ends, it will automatically rotate back to landscape mode, or you can use the hotkey `Ctrl+F12` to manually rotate it back to landscape.
-
-   > ⚠️ Remaining flaw: When stopping NKAS manually or via a hotkey, the screen cannot be restored automatically. You need to manually set the screen orientation in `Tools - Screen Rotation`.
+2. Check `Rotate Screen` in the `PC Client` settings. When you click start, the screen will rotate to portrait mode to meet the vertical resolution requirement. After the task ends or NKAS is stopped manually, it will automatically rotate back to landscape mode, or you can use the hotkey `Ctrl+F12` to manually rotate it back to landscape.
 3. Use a **physical secondary monitor, graphics card spoofer (headless plug), or software-based virtual secondary screen** that meets the resolution requirements. Then, in the `PC Client` settings, check `Multi-monitor Mode` and select the `Game Window Target Screen`.
 4. Change the screen `Display orientation` to `Portrait`.
 5. Use `UU Remote` (install on both phone + PC), use your phone to remote control the PC, and change the resolution to `Follow this device`. After confirming `Whether to use Super Screen`, change the resolution again to **2K/4K**. At this point, you can use your phone to remotely start the script.
