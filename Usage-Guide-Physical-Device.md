@@ -5,7 +5,7 @@
 <ul style="margin:0; padding-left:22px; line-height:1.8;">
 <li><b>Temporary (3-hour) bans have been reported. Don't fear it if you use it; don't use it if you fear it; don't complain if you get banned</b></li>
 <li><b>Not recommended on your main phone</b></li>
-<li><b>Changing resolution may cause issues</b></li>
+<li><b>Resolution mode changes the system resolution and may cause issues; virtual display mode is not affected</b></li>
 </ul>
 </div>
 
@@ -95,23 +95,31 @@ Go to **Instance → NKAS (⚙️) → Emulator/Device** in the sidebar:
 **Physical Device** group:
 
 - **Enable physical device mode**: turn on.
-- **Auto restore resolution on stop**: recommended to keep on; see the next section.
-- **Resolution control**: the "Set resolution" / "Restore resolution" buttons switch manually.
+- **Run game on a virtual display**: recommended; see "4. Virtual display mode".
+- **Auto restore resolution on stop**: resolution mode only; recommended to keep on — see "5. Resolution mode".
+- **Resolution control**: resolution mode only; the "Set resolution" / "Restore resolution" buttons switch manually.
 
 **In-game settings**:
 
 Same as the emulator version — set the language to Simplified Chinese and enable **Bloom** and **Color Grading** (see the game settings section of the [Emulator Guide](https://github.com/megumiss/NIKKEAutoScript/wiki/Usage-Guide-Emulator)).
 
-## 4. Resolution notes (must read)
+## 4. Virtual display mode (recommended)
 
-NKAS templates and coordinates are based on **720x1280 @ 240dpi**. On a physical device the workflow is:
+Enable **Run game on a virtual display** in the Physical Device group:
+
+- When the instance starts, a `720x1280 @ 240dpi` virtual display is created inside Android. The game runs in it; NKAS captures frames and sends input directly to it. The physical screen resolution stays untouched and the phone remains usable.
+- The game is restarted into the virtual display on start; the virtual display is released on stop, and force-stops are cleaned up by the WebUI process.
+
+## 5. Resolution mode (alternative)
+
+NKAS templates and coordinates are based on **720x1280 @ 240dpi**. In resolution mode the workflow on a physical device is:
 
 1. **When the instance starts**: the phone resolution is automatically set to `720x1280`, DPI `240`.
 2. **When the instance stops**: `wm size reset` + `wm density reset` restore the native resolution automatically.
 
 > ⚠️ **Changing the resolution kills foreground apps**. If the game is already in the foreground, starting the script will cold-start it — **the correct order is to start NKAS first and let the script launch the game itself**. Stopping the script also reloads a running game when the resolution is restored.
 
-## 5. Miscellaneous
+## 6. Miscellaneous
 
 - **Auto-unlock**: not supported yet.
 - Some notch/punch-hole displays may not be supported: the top of the game screen is occupied, and while some systems let you adjust the related settings, others do not.
