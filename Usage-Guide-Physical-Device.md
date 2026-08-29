@@ -82,9 +82,13 @@ Older phones (Android 10 and below) have no **Wireless debugging** toggle. You c
 
 ## 3. Configure NKAS / the game
 
-Go to **Instance → NKAS (⚙️) → Emulator/Device** in the sidebar:
+Go to **Instance → NKAS (⚙️) → NKAS Settings** in the sidebar, **Client Settings** group:
 
-**ADB Settings** group:
+| Setting | What to enter on a physical device |
+| --- | --- |
+| Client Platform | **ADB (Emulator/Device)** |
+
+Go to **Instance → NKAS (⚙️) → Emulator** in the sidebar, **ADB Settings** group:
 
 | Setting | What to enter on a physical device |
 | --- | --- |
