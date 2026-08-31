@@ -156,6 +156,7 @@ group: nkas
 | 游戏标题 / 游戏进程 | 空 | 一般无需手动填写 |
 | 截图方式 | pyautogui | 见下方对比表 |
 | 截图间隔 | 0.3 秒 | 建议保留默认 |
+| 控制方案 | pyautogui | `pyautogui`（前台模式，默认）/ `postmessage`（后台模式）；后台模式下截图方式建议选择 `PrintWindow`，详见 [PC客户端使用指南](https://github.com/megumiss/NIKKEAutoScript/wiki/Usage-Guide-PC-Client.zh-CN#控制方案) |
 
 PC 端截图方式对比：
 

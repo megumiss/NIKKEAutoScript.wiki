@@ -20,7 +20,9 @@
 
 #### 2. 能后台运行吗
 
-请参考 [后台运行](https://github.com/megumiss/NIKKEAutoScript/wiki/Run-in-Background.zh-CN)。
+可以。PC 端已支持后台模式，详见 [PC客户端使用指南 - 控制方案](https://github.com/megumiss/NIKKEAutoScript/wiki/Usage-Guide-PC-Client.zh-CN#控制方案)。
+
+如需锁屏挂机或完全独立的挂机会话，请参考 [后台运行](https://github.com/megumiss/NIKKEAutoScript/wiki/Run-in-Background.zh-CN)（远程多用户桌面、Docker、云手机等）。
 
 #### 3. 怎么设置快捷键
 

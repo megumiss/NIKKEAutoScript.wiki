@@ -2,12 +2,14 @@
 
 NKAS supports both PC client and emulators (Android). Although emulators naturally support background operation, Shift Up (SU) prohibits emulator login, so **other Android devices** must be used to bypass emulator detection for background use.
 
-For the PC client, since May 2026, NKAS has added the PrintWindow screenshot method — screenshots now work correctly even when the game window is occluded, and the window **no longer needs to stay visible in the foreground**. However, the script's mouse and keyboard input still depends on a real interactive desktop session; it cannot work when the screen is locked or in sessions without a login. So background operation on PC still requires the **remote local multi-user desktop** approach (see the [PC Client](#pc-client) section below).
+For the PC client, NKAS now supports background operation: see [Control Scheme](https://github.com/megumiss/NIKKEAutoScript/wiki/Usage-Guide-PC-Client#control-scheme).
+However, the script's mouse and keyboard input still depends on a real interactive desktop session; it cannot work when the screen is locked or in sessions without a login. If you need locked-screen AFK or a fully isolated session, use the **remote local multi-user desktop** approach (see the [PC Client](#pc-client) section below).
 
 Choose a solution based on your client type:
 
 **PC Client**
-- Have only one PC and want to AFK while using it → [PC Client (Remote Multi-User Desktop)](#pc-client)
+- Want the game window occluded and no foreground stealing → set the `Control Scheme` to `postmessage` (background mode), see [Control Scheme](https://github.com/megumiss/NIKKEAutoScript/wiki/Usage-Guide-PC-Client#control-scheme)
+- Need locked-screen AFK or a fully isolated session → [PC Client (Remote Multi-User Desktop)](#pc-client)
 
 **Mac**
 - Use an M-series chip Mac → [M-series Chip Mac](#m-series-chip-mac)
@@ -27,7 +29,7 @@ Core idea: Mouse input must happen in a real logged-in desktop session, so a rem
 References:
 
 - [NKAS PC Client Background Usage](https://www.bilibili.com/video/BV1wcHszLE6S)
-- [March 7th's Remote Multi-User Guide](https://m7a.top/#/assets/docs/Background) Re-translation
+- [March 7th's Remote Multi-User Guide](https://m7a.top/#/assets/docs/Background)
 
 ### M-series Chip Mac
 

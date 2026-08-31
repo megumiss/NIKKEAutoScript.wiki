@@ -4,35 +4,27 @@ If you have other usage problems, you can join the QQ group 823265807 for feedba
 
 **Index**
 
-- **Usage**
-  1. Server Restrictions
-  2. Foreground Limitation
-  3. Hotkeys
-  4. Running NKAS on a Schedule
+1. Server Restrictions
+2. Can it run in the background?
+3. Hotkeys
+4. Running NKAS Automatically on Start
+5. Running NKAS on a Schedule
 
-### 1. Server Restrictions
+### Usage
 
-NKAS only distinguishes by **client** version; you must select the correct option in `Game Client`, otherwise it will not work:
+#### 1. Server Restrictions
 
-- Supports **Global** (`com.proximabeta.nikke`) and **HK/TW** (`com.gamamobi.nikke`) clients. They are different packages and cannot be mixed; when multiple clients are installed on the emulator, make sure to select the right one.
-- The game launcher and in-game language must be set to **Simplified Chinese** (English support is still in progress; some features may be incomplete).
-- The launcher process names differ between the two PC clients: Global is `nikke_launcher.exe`, HK/TW is `nikke_launcher_hmt.exe`; with `Auto-fill Fields` enabled, they are filled automatically based on the selected client.
+Not supported.
 
-For detailed settings, see [PC Client Guide](https://github.com/megumiss/NIKKEAutoScript/wiki/Usage-Guide-PC-Client) and [Emulator Guide](https://github.com/megumiss/NIKKEAutoScript/wiki/Usage-Guide-Emulator).
+Only the **Global** and **HK/TW** clients are supported.
 
-### 2. Foreground Limitation
+#### 2. Can it run in the background?
 
-When running the script on PC, NKAS brings the game window to the foreground and **takes over the mouse**; do not touch the computer during this time:
+Yes. The PC client now supports background mode; see [PC Client Guide - Control Scheme](https://github.com/megumiss/NIKKEAutoScript/wiki/Usage-Guide-PC-Client#control-scheme).
 
-- With `PrintWindow` as the screenshot method, the game window can still be captured normally when **occluded**, but the mouse is still taken over.
-- The script cannot work when the game window is **minimized**, the system is **locked**, or the session is **logged off / not logged in**.
-- Multiple game instances on the same desktop **cannot run scripts simultaneously** (they fight over the mouse and the foreground window); multi-instance can only run at different times.
+For locked-screen AFK or a fully isolated session, see [Run in Background](https://github.com/megumiss/NIKKEAutoScript/wiki/Run-in-Background) (remote multi-user desktop, Docker, cloud phones, etc.).
 
-For background operation, see [Run in Background](https://github.com/megumiss/NIKKEAutoScript/wiki/Run-in-Background) (remote multi-user desktop, Docker, cloud phones, etc.).
-
-### 3. Hotkeys
-
-> ⚠️ **Important premise**: Hotkeys are registered as **global hotkeys** by the desktop program (`nkas.exe`, the Tauri shell) and only work when NKAS is launched from the desktop. If you access the Web UI directly from a browser (e.g. `127.0.0.1:12271`), pressing F8-F12 will have no effect (you can only call the APIs in the table below manually).
+#### 3. Hotkeys
 
 | Hotkey | Function | Corresponding API |
 | --- | --- | --- |
@@ -55,7 +47,11 @@ For background operation, see [Run in Background](https://github.com/megumiss/NI
 - REFRESH: Ctrl+R, Refresh
 - HARD_REFRESH: Ctrl+Shift+R, Hard Refresh
 
-### 4. Running NKAS on a Schedule
+#### 4. Running NKAS Automatically on Start
+
+Open the `Deploy` page under the `System` group in the sidebar, find the `Run` parameter under `Webui` and modify it (a restart is required to take effect).
+
+#### 5. Running NKAS on a Schedule
 
 1. Use a smart plug, wake-on-AC, or other methods to set the computer to start automatically.
 2. Use [Turn on automatic logon in Windows](https://learn.microsoft.com/en-us/troubleshoot/windows-server/user-profiles-and-logon/turn-on-automatic-logon) to set up automatic login on boot.

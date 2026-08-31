@@ -24,7 +24,7 @@ User documentation for NIKKEAutoScript (NKAS), organized by category below. If y
 
 ## 5. FAQ
 
-[Frequently Asked Questions](https://github.com/megumiss/NIKKEAutoScript/wiki/Frequently-Asked-Questions) — Usage-related questions: server restrictions, foreground limitations, hotkeys, scheduled runs.
+[Frequently Asked Questions](https://github.com/megumiss/NIKKEAutoScript/wiki/Frequently-Asked-Questions) — Common usage questions for NKAS.
 
 [Troubleshooting](https://github.com/megumiss/NIKKEAutoScript/wiki/Error-Handling) — Solutions for errors during installation, update, and running. Check here first when you hit an error.
 
@@ -32,7 +32,7 @@ User documentation for NIKKEAutoScript (NKAS), organized by category below. If y
 
 [Multi-Instance Game](https://github.com/megumiss/NIKKEAutoScript/wiki/Multi-Instance-Game) — Running multiple NIKKE PC clients on the same computer with multi-instance script configuration.
 
-[Run in Background](https://github.com/megumiss/NIKKEAutoScript/wiki/Run-in-Background) — Background solutions: remote multi-user, Docker, dev boards, cloud phones.
+[Run in Background](https://github.com/megumiss/NIKKEAutoScript/wiki/Run-in-Background) — Background operation: PC client `postmessage` mode, plus locked-screen / isolated-session solutions (remote multi-user desktop, Docker, dev boards, cloud phones).
 
 [Interactive Control](https://github.com/megumiss/NIKKEAutoScript/wiki/Interactive-Control) — Control the game directly from the overview screen preview, including the ws-scrcpy deployment template and usage limitations.
 

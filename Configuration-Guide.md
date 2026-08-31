@@ -156,6 +156,7 @@ The emulator type, instance name, and installation path will be **auto-filled** 
 | Game Title / Game Process | Blank | Generally no need to fill in manually |
 | Screenshot Method | pyautogui | See the comparison table below |
 | Screenshot Interval | 0.3 seconds | Recommended to keep the default |
+| Control Scheme | pyautogui | `pyautogui` (foreground mode, default) / `postmessage` (background mode); in background mode the Screenshot Method is recommended to be `PrintWindow`, see the [PC Client guide](https://github.com/megumiss/NIKKEAutoScript/wiki/Usage-Guide-PC-Client#control-scheme) |
 
 PC Screenshot Method comparison:
 

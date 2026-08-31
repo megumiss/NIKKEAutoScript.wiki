@@ -8,8 +8,6 @@
 - NKAS must be run with **Administrator Privileges**. NKAS checks privileges when you click Start; a popup will warn you if privileges are insufficient.
 - When NKAS launches the client, the game's automatic HDR will be disabled (if the corresponding option is enabled). The system HDR switch is not affected. It is recommended to close the game client on the first launch.
 
-> ⚠️ After NKAS starts, the game window will be brought to the foreground and **take control of the mouse**. **It cannot run in the background** (the `PrintWindow` screenshot method is not affected by window occlusion, but the mouse is still taken over). If you want to run it in the background, please refer to: [Run in Background](https://github.com/megumiss/NIKKEAutoScript/wiki/Run-in-Background)
-
 ### Resolution Requirements
 - Screen resolution `width` must be at least **720** pixels, and `height` must be at least **1280** pixels.
 
@@ -48,7 +46,8 @@ Configure in the following order:
 3. **Multi-monitor Setup** (optional): To run the game window on a secondary / virtual screen, enable `Multi-monitor Mode` on the `PC Client` page and select the `Game Window Target Screen`.
    - The `Game Window Target Screen` dropdown lists the detected screens with their `Index | Resolution@Scale | Refresh Rate | Orientation` (e.g. `1 | 2560x1440 @100% | 144Hz | Landscape`). Select a screen that **meets the resolution requirements** (width ≥ 720, height ≥ 1280). Screen index order may differ from the order in the system display settings; distinguish by resolution / orientation.
    - After selection, the game window will be moved to the target screen on startup. Combine with `Game Window Position` to control the window position on the screen (Center / Left / Right / Top Left / Top Right).
-   - Multi-monitor mode only decides which screen the game window is displayed on. NKAS still brings the window to the foreground and takes over the mouse — **it is not background operation**. `Ctrl+F12` screen rotation only affects the **primary screen**; secondary screens are not affected.
+   - Multi-monitor mode only decides which screen the game window is displayed on. `Ctrl+F12` screen rotation only affects the **primary screen**; secondary screens are not affected.
+   - When using a VDD (Virtual Display Driver) virtual display: check `Target Screen Is VDD Virtual Display`, and select the `Game Window Target Screen` while the virtual display is enabled; with `Auto-Manage VDD Screen` checked, the virtual display is automatically enabled when a task starts and disabled after it finishes. You can also enable/disable it manually with the `Enable Virtual Display` / `Disable Virtual Display` buttons (requires Virtual Display Driver installed and NKAS run as administrator).
    - Typical use: when the primary screen resolution does not meet the requirements (e.g. a 1080P primary screen), use a physical secondary monitor / graphics card spoofer / software virtual secondary screen to host the game window, see solution 3 under "Resolution Requirements" above.
    - For laptop users with an external monitor, it is recommended to set the system screen to `Duplicate/Extend` instead of `Show only on x`.
 4. **Account Settings**: In the `Account Settings` group on the `NKAS Settings` page, fill in the game `Account` and `Password` (only LiPass accounts are supported). After filling them in, it will automatically log in if the session expires.
@@ -67,6 +66,21 @@ The `Screenshot Method` option on the `PC Client` page decides how the script ca
 | `PrintWindow` | Slightly slower than mss | **No** | Compatibility may be slightly worse |
 
 > 💡 If the game window is frequently occluded by other windows, switch to `PrintWindow` — it is **not affected by occlusion** and can still capture the screen even when the game window is covered.
+
+### Control Scheme
+
+The `Control Scheme` option on the `PC Client` page (right below `Screenshot Interval`) decides how the script sends input to the game window:
+
+| Scheme | Description |
+| --- | --- |
+| `pyautogui` (foreground mode) | Simulates physical mouse input; clicks, scrolling and swipes occupy the real mouse |
+| `postmessage` (background mode) | Clicks, scrolling and swipes are sent as window messages (PostMessage) with brief real-cursor movement; the game window is **not** brought to the foreground and no foreground is stolen |
+
+Notes for `postmessage` (background mode):
+
+- The game window no longer needs to stay in the foreground: the script does not call `SetForegroundWindow` on the game window. **Select `PrintWindow` as the `Screenshot Method`** so the capture is not occluded by other windows.
+- The launcher still depends on foreground input: background mode only applies to the game window (`Game`); login and other launcher steps still activate the window.
+- The real mouse cursor briefly moves during operations — this is expected.
 
 ### Other Common PC Client Options
 

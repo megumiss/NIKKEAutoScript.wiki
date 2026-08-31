@@ -54,6 +54,8 @@ After multi-instancing the game, create a new configuration file for the second 
 
 ### Restrictions on Running Simultaneously
 
-> **Important**: NKAS must bring the game window to the foreground and take over the mouse to control the PC client; it cannot run in the background. Therefore, two game instances on the same desktop **cannot run scripts at the same time** — multi-instance will fight over the mouse and the foreground window, and can only run at staggered times.
+> **Important**: With the default `pyautogui` (foreground mode), NKAS brings the game window to the foreground and takes over the mouse, so two game instances on the same desktop **cannot run scripts at the same time** — they fight over the mouse and the foreground window, and can only run at staggered times.
+>
+> With the `Control Scheme` set to `postmessage` (background mode), the game window is **not** brought to the foreground, but the script still briefly moves the real cursor, so two instances on the same desktop running scripts simultaneously still compete for the cursor and may interfere with each other.
 
-To run scripts on two instances simultaneously, refer to the remote multi-user solution: [Run in Background](https://github.com/megumiss/NIKKEAutoScript/wiki/Run-in-Background)
+To run scripts on two instances simultaneously without interference, refer to the remote multi-user solution: [Run in Background](https://github.com/megumiss/NIKKEAutoScript/wiki/Run-in-Background)
