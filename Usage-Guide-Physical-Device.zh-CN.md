@@ -3,9 +3,7 @@
 <div style="border:2px solid #e5484d; background:rgba(229,72,77,.10); border-radius:10px; padding:16px 20px; margin:18px 0;">
 <p style="margin:0 0 8px; font-weight:700; color:#e5484d; font-size:16px;">⚠️ 风险提示（必读）</p>
 <ul style="margin:0; padding-left:22px; line-height:1.8;">
-<li><b>已有被临时（三小时）封禁的案例，用别怕，怕别用，封别叫</b></li>
-<li><b>不建议使用主力机</b></li>
-<li><b>分辨率模式会修改系统分辨率，可能导致各种问题；虚拟屏幕模式不涉及</b></li>
+<li><b>不开启虚拟屏幕模式会修改真机系统分辨率，可能导致各种问题</b></li>
 </ul>
 </div>
 
@@ -39,7 +37,7 @@
 
 > ⚠️ **无线调试的端口是随机的**：每次关闭再打开无线调试，端口都会变。如果连不上，先核对手机上的当前端口。
 
-### 方式二：USB 调试（有线连接，怀疑会被检测封禁）
+### 方式二：USB 调试（有线连接）
 
 1. 用 USB 数据线将手机连接到 PC。
 2. 打开 **USB 调试** 开关。

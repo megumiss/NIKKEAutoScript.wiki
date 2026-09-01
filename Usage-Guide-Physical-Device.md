@@ -3,9 +3,7 @@
 <div style="border:2px solid #e5484d; background:rgba(229,72,77,.10); border-radius:10px; padding:16px 20px; margin:18px 0;">
 <p style="margin:0 0 8px; font-weight:700; color:#e5484d; font-size:16px;">⚠️ Risk notice (read first)</p>
 <ul style="margin:0; padding-left:22px; line-height:1.8;">
-<li><b>Temporary (3-hour) bans have been reported. Don't fear it if you use it; don't use it if you fear it; don't complain if you get banned</b></li>
-<li><b>Not recommended on your main phone</b></li>
-<li><b>Resolution mode changes the system resolution and may cause issues; virtual display mode is not affected</b></li>
+<li><b>Without virtual display mode, the device system resolution is changed, which may cause various issues</b></li>
 </ul>
 </div>
 
@@ -39,7 +37,7 @@ Open **Developer options** and turn on debugging. There are three ways to connec
 
 > ⚠️ **The wireless debugging port is random**: it changes every time you toggle wireless debugging off and on. If the connection fails, check the current port on the phone first.
 
-### Option 2: USB debugging (wired; suspected of being detected and banned)
+### Option 2: USB debugging (wired)
 
 1. Connect the phone to the PC with a USB cable.
 2. Turn on **USB debugging**.
