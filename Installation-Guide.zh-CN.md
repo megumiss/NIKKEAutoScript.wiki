@@ -6,6 +6,10 @@
 
 > 💡 **设备支持**：仅支持 PC 客户端、arm 架构模拟器和安卓设备，**x86 模拟器会被禁止登录**。本项目基于 [Alas](https://github.com/LmeSzinc/AzurLaneAutoScript)（旧版本）开发。
 
+## 安卓真机 APK
+
+安卓端使用 NKAS Mobile APK 安装 Termux 环境并运行 NKAS。APK 当前不放在 GitHub Releases，**请在项目 QQ 群（823265807）内下载**。安装前请确认手机为 Android 11+ ARM64，并先安装 [Termux 官方 GitHub 版本](https://github.com/termux/termux-app/releases)。完整的安装、初始化、无线调试和故障处理步骤请参阅[安卓真机使用指南](https://github.com/megumiss/NIKKEAutoScript/wiki/Usage-Guide-Physical-Device.zh-CN)中的「NKAS Mobile APK」章节。
+
 ---
 
 ## 1. 下载安装包（Windows）
