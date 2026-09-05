@@ -171,3 +171,9 @@ Access `http://127.0.0.1:12271`.
 3. Run installation normally.
 
 > 💡 Most settings will carry over, but some may need reconfiguration.
+
+---
+
+## Android physical-device APK
+
+The Android version uses the NKAS Mobile APK to prepare Termux and run NKAS. The APK is currently not published in GitHub Releases; **download it from the project QQ group (823265807)**. The phone must be Android 11+ and ARM64, and the official [Termux GitHub build](https://github.com/termux/termux-app/releases) must be installed first. For the complete installation, initialization, wireless debugging, and troubleshooting steps, see the **NKAS Mobile APK** section in the [Android physical-device guide](https://github.com/megumiss/NIKKEAutoScript/wiki/Usage-Guide-Physical-Device).

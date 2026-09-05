@@ -14,6 +14,43 @@ This guide applies to **non-rooted Android phones**. There are two setups:
 
 ---
 
+# NKAS Mobile APK (run NKAS on Android)
+
+NKAS Mobile prepares the Termux environment, installs NKAS, and opens the local Web UI on an Android phone. The APK is currently not published in GitHub Releases; **download it from the project QQ group (823265807)**.
+
+## Before you start
+
+1. Android 11 or newer, with an ARM64 device.
+2. Install the official Termux build from [Termux GitHub Releases](https://github.com/termux/termux-app/releases). Do not use the Google Play build.
+3. Keep the phone online. During initialization, keep NKAS Mobile in the foreground and do not lock the screen or switch to an app that restricts background activity.
+4. Allow NKAS Mobile and Termux to autostart, launch each other, and run in the background. Set their battery policy to **Unrestricted** where available; the wording differs by Android vendor.
+5. Enable **Wireless debugging** in Developer options. The APK discovers the local wireless ADB endpoint through mDNS when possible; the port may change after wireless debugging is toggled off and on.
+
+## Install and initialize
+
+1. Install the NKAS Mobile APK from the QQ group and complete the project authorization shown on first launch.
+2. Open **Initialization** from the sidebar. The upper **Environment preparation** section must complete Termux, external command permission, the Termux external-app setting, and wireless debugging before project installation can start.
+3. If the Termux external-app setting is incomplete, run the command shown on that step in Termux, fully exit and reopen Termux, then return to NKAS Mobile and check again. Use the page's **Copy command** button instead of typing the command manually.
+4. After environment preparation is complete, tap **Start installation**. The lower section installs Termux tools, the NKAS source, project configuration, the container, and the container service in order. Each step has expandable logs.
+5. Keep NKAS Mobile in the foreground and keep the network stable. After a failure, tap **Retry installation**; the app checks actual artifacts and resumes without clearing data or reinstalling the APK.
+6. When installation finishes, tap **Open NKAS UI** to configure instances and start tasks in the Web UI. The APK does not start NIKKE automatically.
+
+## Serial auto-fill
+
+Initialization discovers the local wireless ADB endpoint through mDNS and writes it to `Emulator.Emulator.Serial` in `config/nkas.json`.
+
+- When Serial is `auto`, a recheck tries to fill the current working `IP:port`, for example `192.168.31.67:41437`.
+- A manually entered Serial is never overwritten by the recheck.
+- If the wireless debugging port changes, reopen Initialization and check again. If discovery still fails, enter the current `IP:port` shown by Android manually in the NKAS Web UI emulator settings.
+
+## Common issues
+
+- **Stuck on requesting Termux**: fully restart Termux, confirm `allow-external-apps=true`, and check NKAS Mobile's external command permission.
+- **Wireless debugging not detected**: confirm the phone is online and wireless debugging is enabled. Use the current port shown by Android; do not assume it is always `5555`.
+- **Service not ready**: expand the running or failed step and read its logs. Keep the app in the foreground while downloads finish, and avoid tapping the installation button repeatedly.
+
+---
+
 # NKAS on PC + game on Android phone
 
 How it works: NKAS runs on the PC and connects to the phone over adb (USB or wireless debugging); all screenshots and control go through the adb channel.
