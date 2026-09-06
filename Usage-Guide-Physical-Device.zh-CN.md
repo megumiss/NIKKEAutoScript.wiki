@@ -14,43 +14,6 @@
 
 ---
 
-# NKAS Mobile APK（安卓端运行 NKAS）
-
-NKAS Mobile 用于在安卓真机上准备 Termux 环境、安装 NKAS，并打开本机 Web UI。APK 当前不放在 GitHub Releases，**请在项目 QQ 群（823265807）内下载**。
-
-## 使用前准备
-
-1. Android 11 或更高版本，且设备为 ARM64 架构。
-2. 从 [Termux 官方 GitHub Releases](https://github.com/termux/termux-app/releases) 安装 Termux；不要使用 Google Play 版本。
-3. 手机与网络保持正常连接。初始化下载项目和容器时，请保持 NKAS Mobile 在前台，不要锁屏或切换到会限制后台的应用。
-4. 在系统设置中允许 NKAS Mobile 和 Termux 自启动、关联启动及后台运行，并将电池策略设为“不限制”（不同品牌名称可能不同）。
-5. 在开发者选项中打开 **无线调试**。APK 会优先通过 mDNS 自动发现本机无线调试地址；无线调试端口可能在关闭后重新开启时变化。
-
-## 安装与初始化
-
-1. 安装群内的 NKAS Mobile APK，打开后按页面完成项目授权。
-2. 进入侧边栏的「初始化」。上半部分是**环境准备**：Termux、外部命令权限、Termux 外部应用开关和无线调试必须全部完成。
-3. 如果页面显示 Termux 外部应用开关未完成，请在 Termux 中执行页面提供的命令，然后完全退出并重新打开 Termux，再回到 NKAS Mobile 点击重新检查。命令支持页面上的「复制命令」按钮，不需要手敲。
-4. 环境准备完成后，点击下方的「开始安装」。下半部分会依次执行 Termux 工具、NKAS 源码、项目配置、容器和容器服务安装；每一步的日志可展开查看。
-5. 初始化过程中请保持 NKAS Mobile 在前台并确保网络稳定。失败后点击「重试安装」即可从实际产物检查结果继续，不需要清除数据或重新安装 APK。
-6. 完成后点击「打开 NKAS UI」，在 Web UI 中配置实例并启动任务。APK 不会自动启动 NIKKE 游戏。
-
-## Serial 自动填充
-
-初始化会从无线调试 mDNS 服务中发现本机地址，并将结果写入 `config/nkas.json` 的 `Emulator.Emulator.Serial`。
-
-- Serial 为 `auto` 时，重新检查会尝试自动填入当前有效的 `IP:端口`，例如 `192.168.31.67:41437`。
-- 如果已经手动填写了具体 Serial，检查时不会覆盖该值。
-- 无线调试端口变化后，可重新打开初始化页面并点击重新检查；如果仍未发现设备，也可以在 NKAS Web UI 的模拟器设置中手动填写手机当前显示的 `IP:端口`。
-
-## 常见问题
-
-- **一直显示正在请求 Termux**：确认 Termux 已完全重启，并在 Termux 配置中设置 `allow-external-apps=true`；同时检查 NKAS Mobile 的外部命令权限。
-- **无线调试未检测到**：确认手机和网络正常、无线调试开关已打开；端口以系统无线调试页面当前显示的值为准，不能固定使用 `5555`。
-- **服务尚未就绪**：展开当前运行或失败步骤查看日志，保持应用前台等待下载完成；不要连续快速点击安装按钮。
-
----
-
 # PC 运行 NKAS + 安卓真机运行游戏
 
 原理：NKAS 跑在 PC 上，通过 adb（USB 或无线调试）连接手机，截图与控制全部由 adb 通道完成。
@@ -167,12 +130,56 @@ NKAS 的模板和坐标基准是 **720x1280 @ 240dpi**，分辨率模式下的�
 
 # 安卓真机运行 NKAS + 安卓真机运行游戏
 
+## 方式一：NKAS Mobile APK（推荐）
+
+NKAS Mobile 是官方安卓应用：自动下载安装 Termux、部署 NKAS 运行环境、连接本机无线调试，并在本机打开 Web UI。APK 当前不放在 GitHub Releases，**请在项目 QQ 群（823265807）内下载**。
+
+### 使用前准备
+
+1. 手机为 Android 11 或更高版本，ARM64 架构。
+2. 网络可以正常访问 GitHub（初始化需要下载 Termux、项目源码和容器）。
+3. 在系统设置中允许 NKAS Mobile 和 Termux 自启动、关联启动及后台运行，电池策略设为「不限制」（不同品牌名称可能不同）。
+4. 在开发者选项中打开 **无线调试**。
+
+### 安装与初始化
+
+1. 安装 APK，首次打开按页面完成 **Star 验证**。
+2. 侧边栏进入「初始化」，上半部分**环境准备**需要完成三项：
+   - **Termux**：未安装时点击底部按钮，应用会自动下载并安装与设备架构匹配的最新版 Termux；也可以自行从 [Termux GitHub Releases](https://github.com/termux/termux-app/releases) 安装，不要使用 Google Play 版本。
+   - **Android 外部命令权限**：点击按钮授权；部分系统不会弹授权框，需要在系统应用权限设置里手动允许「Run commands in Termux environment」。
+   - **Termux 外部应用开关**：在 Termux 中执行页面提供的命令（点「复制命令」即可，不用手敲），然后完全退出并重新打开 Termux，回到 NKAS Mobile 点击「重新检查」。
+3. 环境准备完成后点击「开始安装」，依次执行 Termux 工具、NKAS 源码、项目配置、容器、容器服务五步；每个步骤完成后自动折叠，点击标题可展开查看日志。
+4. 安装期间保持 NKAS Mobile 在前台、网络稳定，不要锁屏或切到后台。失败后点击「重试安装」会从已完成的产物继续，不需要清除数据或重装 APK。
+
+### 设备连接（无线调试）
+
+安装完成后，页面底部的**设备连接**分区负责连接本机 ADB：
+
+1. 打开 **无线调试** 开关（可点「打开无线调试设置」直达系统设置页）。应用会通过 mDNS 自动发现本机端口并填入；没有发现时，在「ADB 设备连接」中手动填写无线调试页面显示的**端口号**，输入框失焦后自动保存。
+2. **首次使用需要配对一次**：点击「配对」，到无线调试页面打开「使用配对码配对」，在弹出的通知里输入配对码。配对成功后应用自动执行连接，步骤状态变为「已连接」。
+3. 之后只要打开无线调试即可直接连接，**不需要再配对**；但无线调试端口每次关闭重开后都会变化，连不上时回到初始化页重新填写端口或重新检查即可。
+
+### 打开 NKAS UI
+
+1. 全部完成后底部按钮变为「打开 NKAS UI」，在 Web UI 中配置实例并启动任务。APK 不会自动启动 NIKKE 游戏。
+2. 打开 Web UI 时会校验 `config/nkas.json` 中的 Serial 与当前设备是否一致，不一致会弹窗询问是否覆盖。
+3. 初始化过程中的日志可以在侧边栏「日志」页查看。
+
+### 常见问题
+
+- **一直显示正在请求 Termux**：确认 Termux 已完全退出并重新打开，`allow-external-apps=true` 已生效；同时检查 NKAS Mobile 的外部命令权限是否已授予。
+- **无线调试检测不到 / 连接失败**：确认无线调试开关已打开、本机已完成配对；端口以系统无线调试页面当前显示的值为准，不是固定的 `5555`。
+- **某一步失败**：展开失败步骤查看日志（或到侧边栏「日志」页查看完整记录），修复后点击「重试安装」继续。
+
+
+## 方式二：手动命令（Termux）
+
 前置条件：
 
 1. 从 GitHub 下载安装的 Termux（Play 商店的是阉割版）
 2. 可以流畅访问 GitHub 的网络
 
-## 一、更新 Termux 并安装基础工具
+### 一、更新 Termux 并安装基础工具
 
 ```bash
 pkg update
@@ -180,26 +187,26 @@ pkg upgrade -y
 pkg install -y git proot-distro
 ```
 
-## 二、下载 NKAS 项目
+### 二、下载 NKAS 项目
 
 ```bash
 git clone https://github.com/megumiss/NIKKEAutoScript.git
 cd ~/NIKKEAutoScript
 ```
 
-## 三、创建配置文件
+### 三、创建配置文件
 
 ```bash
 cp config/deploy.template-docker-cn.yaml config/deploy.yaml
 ```
 
-## 四、安装 NKAS 镜像
+### 四、安装 NKAS 镜像
 
 ```bash
 proot-distro install megumiss/nkas:latest --name nkas
 ```
 
-## 五、启动 NKAS
+### 五、启动 NKAS
 
 ```bash
 proot-distro run -b "$HOME/NIKKEAutoScript:/app/NIKKEAutoScript" -w /app/NIKKEAutoScript nkas -- /usr/local/bin/python gui.py
@@ -207,7 +214,7 @@ proot-distro run -b "$HOME/NIKKEAutoScript:/app/NIKKEAutoScript" -w /app/NIKKEAu
 
 PaddleOCR 对 ARM64 Linux 环境的稳定性适配有问题，线程越多越容易崩溃。如遇崩溃，请在 **实例 → NKAS（⚙️）→ 优化设置 → OCR 线程数** 中将线程数改为 `1`。
 
-## 六、查看 NKAS WebUI
+### 六、查看 NKAS WebUI
 
 浏览器访问：http://127.0.0.1:12271
 
