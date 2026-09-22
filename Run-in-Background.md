@@ -8,7 +8,7 @@ However, the script's mouse and keyboard input still depends on a real interacti
 Choose a solution based on your client type:
 
 **PC Client**
-- Want the game window occluded and no foreground stealing → set the `Control Scheme` to `postmessage` (background mode), see [Control Scheme](https://github.com/megumiss/NIKKEAutoScript/wiki/Usage-Guide-PC-Client#control-scheme)
+- Want the game window occluded and no foreground stealing → set the `Mouse Control Scheme` to `postmessage` (background mode), see [Control Scheme](https://github.com/megumiss/NIKKEAutoScript/wiki/Usage-Guide-PC-Client#control-scheme)
 - Need locked-screen AFK or a fully isolated session → [PC Client (Remote Multi-User Desktop)](#pc-client)
 
 **Mac**

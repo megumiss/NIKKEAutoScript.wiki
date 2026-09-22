@@ -279,6 +279,29 @@
 
 <img src="assets/question/q29.png" alt="报错29" width="600">
 
+#### 27. 虚拟屏幕驱动未安装
+
+点击启动时弹出「虚拟屏幕驱动未安装」提示：当前实例开启了 `启用VDD虚拟屏幕` 且 `自动管理VDD屏幕` 为开启状态，脚本需要自己启用虚拟屏，但没有检测到对应的虚拟屏驱动。
+
+按 `虚拟屏幕类型` 安装对应的驱动：
+
+1. `ParsecVDD`（默认）：安装官方 [ParsecVDD 驱动](https://github.com/nomi-san/parsec-vdd/releases)（`ParsecVDisplay-v0.45-setup.exe`），不需要管理员权限
+2. `MttVDD`：安装 [Virtual Display Driver](https://github.com/VirtualDrivers/Virtual-Display-Driver/releases)（`Virtual.Display.Driver-vxx.xx.xx-setup-x64.exe`），安装后打开系统显示设置，选择出现的新屏幕并将其分辨率设为 1920x1080 竖屏，且 NKAS 需以管理员身份运行
+
+如果暂时不想安装驱动，也可以在任务设置的 `虚拟屏幕` 分组（提示中显示为「虚拟屏幕(VDD)」）中关闭 `自动管理VDD屏幕`，改为自行准备满足分辨率要求的屏幕后重试。
+
+#### 28. 虚拟鼠标驱动未安装
+
+点击启动时弹出「虚拟鼠标驱动未安装」提示：当前实例的 `鼠标控制方案` 为 `driver`，该方案依赖虚拟鼠标驱动，驱动缺失时启动后所有点击 / 滑动都会失败，因此在启动前就被拦下。
+
+处置方式：
+
+1. 前往 `常用工具` 页的 `虚拟鼠标驱动` 卡片点击安装
+2. 若驱动包仍在，NKAS 会先自动重装一次（重启后设备可能变隐藏，重装即可重建），仍然失败说明驱动包也已缺失，需要重新安装
+3. 也可以改用 GHUB 作为替代，或者将 `鼠标控制方案` 改回 `pyautogui` / `postmessage`
+
+> ⚠️ 安装 / 卸载虚拟鼠标驱动前需先停止所有使用 `driver` 方案的实例，否则 Windows 会因实例持有的设备句柄而拒绝移除设备。
+
 ---
 
 ### 旧版本常见问题

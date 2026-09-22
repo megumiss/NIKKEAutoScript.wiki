@@ -8,7 +8,7 @@ PC端方面，NKAS 现已支持后台运行：详见 [控制方案](https://gith
 按客户端类型选择方案：
 
 **PC端**
-- 游戏窗口想被遮挡、不抢前台 → 将 `控制方案` 设置为 `postmessage`（后台模式），详见 [控制方案](https://github.com/megumiss/NIKKEAutoScript/wiki/Usage-Guide-PC-Client.zh-CN#控制方案)
+- 游戏窗口想被遮挡、不抢前台 → 将 `鼠标控制方案` 设置为 `postmessage`（后台模式），详见 [控制方案](https://github.com/megumiss/NIKKEAutoScript/wiki/Usage-Guide-PC-Client.zh-CN#控制方案)
 - 需要锁屏挂机 / 完全独立的挂机会话 → [PC端方案（远程多用户桌面）](#pc端方案)
 
 **Mac端**

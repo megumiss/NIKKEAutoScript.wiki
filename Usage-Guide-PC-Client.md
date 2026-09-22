@@ -12,10 +12,11 @@
 - Screen resolution `width` must be at least **720** pixels, and `height` must be at least **1280** pixels.
 
 **Users with `1080P (1920*1080)` screens must use one of the following solutions**:
-1. Use a `VDD virtual display` (recommended): install the [Virtual Display Driver](https://github.com/VirtualDrivers/Virtual-Display-Driver/releases) (installing `Virtual.Display.Driver-vxx.xx.xx-setup-x64.exe` directly is recommended) to create a virtual display in the system.
-   1. After installing the driver, open the system display settings, select the newly appeared screen, and set its resolution to 1920x1080 in portrait orientation.
-   2. In the `PC Client` settings, check `Multi-monitor Mode`, click `Enable Virtual Display`, then select the virtual display in `Game Window Target Screen`.
-   3. Check `Target Screen Is VDD Virtual Display` and `Auto-Manage VDD Screen`. The virtual display is automatically enabled when a task starts and disabled after it finishes, leaving your main screen completely unaffected.
+1. Use a `VDD virtual display` (recommended): on the `PC Client` page, open the `Virtual Display` group and enable `Enable VDD Virtual Display`. Your main screen is left completely untouched.
+   1. `Virtual Display Type` selects the backend and defaults to `ParsecVDD`: just install the official [ParsecVDD driver](https://github.com/nomi-san/parsec-vdd/releases) (`ParsecVDisplay-v0.45-setup.exe`) — **no administrator privileges required**. Creating the display, its resolution and the screen index are all handled by NKAS; no manual display setup is needed.
+   2. If you switch to `MttVDD`: install the [Virtual Display Driver](https://github.com/VirtualDrivers/Virtual-Display-Driver/releases) (`Virtual.Display.Driver-vxx.xx.xx-setup-x64.exe`), then in the system display settings select the new screen and set its resolution to 1920x1080 in portrait orientation. NKAS must also be run as administrator.
+   3. Enabling `Enable VDD Virtual Display` automatically turns on `Multi-monitor Mode` and the game window is moved onto the virtual display; the screen index is located automatically when a task starts, so **you do not need to pick `Game Window Target Screen` manually**. `Auto-Manage VDD Screen` is on by default: the virtual display is enabled when a task starts and disabled after it finishes.
+   4. To test the driver manually, use the `Enable virtual display` / `Disable virtual display` buttons on the task page (the `Manually Manage VDD Screen` row).
 2. Check `Rotate Screen` in the `PC Client` settings. When you click start, the screen will rotate to portrait mode to meet the vertical resolution requirement. After the task ends or NKAS is stopped manually, it will automatically rotate back to landscape mode, or you can use the hotkey `Ctrl+F12` to manually rotate it back to landscape.
 3. Use a **physical secondary monitor, graphics card spoofer (headless plug), or software-based virtual secondary screen** that meets the resolution requirements. Then, in the `PC Client` settings, check `Multi-monitor Mode` and select the `Game Window Target Screen`.
 4. Change the screen `Display orientation` to `Portrait`.
@@ -47,7 +48,7 @@ Configure in the following order:
    - The `Game Window Target Screen` dropdown lists the detected screens with their `Index | Resolution@Scale | Refresh Rate | Orientation` (e.g. `1 | 2560x1440 @100% | 144Hz | Landscape`). Select a screen that **meets the resolution requirements** (width ≥ 720, height ≥ 1280). Screen index order may differ from the order in the system display settings; distinguish by resolution / orientation.
    - After selection, the game window will be moved to the target screen on startup. Combine with `Game Window Position` to control the window position on the screen (Center / Left / Right / Top Left / Top Right).
    - Multi-monitor mode only decides which screen the game window is displayed on. `Ctrl+F12` screen rotation only affects the **primary screen**; secondary screens are not affected.
-   - When using a VDD (Virtual Display Driver) virtual display: check `Target Screen Is VDD Virtual Display`, and select the `Game Window Target Screen` while the virtual display is enabled; with `Auto-Manage VDD Screen` checked, the virtual display is automatically enabled when a task starts and disabled after it finishes. You can also enable/disable it manually with the `Enable Virtual Display` / `Disable Virtual Display` buttons (requires Virtual Display Driver installed and NKAS run as administrator).
+   - When using a VDD virtual display: in the `Virtual Display` group, enable `Enable VDD Virtual Display` and pick a `Virtual Display Type` (`ParsecVDD` needs no administrator rights, `MttVDD` does). Enabling it also turns on `Multi-monitor Mode` automatically and the screen index is located automatically at task startup, so **there is no need to select `Game Window Target Screen` manually**. `Auto-Manage VDD Screen` is on by default: the virtual display is enabled when a task starts and disabled after it finishes. You can also enable/disable it manually with the `Enable virtual display` / `Disable virtual display` buttons on the task page.
    - Typical use: when the primary screen resolution does not meet the requirements (e.g. a 1080P primary screen), use a physical secondary monitor / graphics card spoofer / software virtual secondary screen to host the game window, see solution 3 under "Resolution Requirements" above.
    - For laptop users with an external monitor, it is recommended to set the system screen to `Duplicate/Extend` instead of `Show only on x`.
 4. **Account Settings**: In the `Account Settings` group on the `NKAS Settings` page, fill in the game `Account` and `Password` (only LiPass accounts are supported). After filling them in, it will automatically log in if the session expires.
@@ -69,18 +70,26 @@ The `Screenshot Method` option on the `PC Client` page decides how the script ca
 
 ### Control Scheme
 
-The `Control Scheme` option on the `PC Client` page (right below `Screenshot Interval`) decides how the script sends input to the game window:
+The `Mouse Control Scheme` option on the `PC Client` page decides how the script sends input to the game window:
 
 | Scheme | Description |
 | --- | --- |
 | `pyautogui` (foreground mode) | Simulates physical mouse input; clicks, scrolling and swipes occupy the real mouse |
 | `postmessage` (background mode) | Clicks, scrolling and swipes are sent as window messages (PostMessage) with brief real-cursor movement; the game window is **not** brought to the foreground and no foreground is stolen |
+| `driver` (driver-level foreground mode, BETA) | Mouse input is injected at driver level through a virtual mouse device, so the **real mouse is not occupied**; the virtual mouse driver must be installed first |
 
 Notes for `postmessage` (background mode):
 
 - The game window no longer needs to stay in the foreground: the script does not call `SetForegroundWindow` on the game window. **Select `PrintWindow` as the `Screenshot Method`** so the capture is not occluded by other windows.
 - The launcher still depends on foreground input: background mode only applies to the game window (`Game`); login and other launcher steps still activate the window.
 - The real mouse cursor briefly moves during operations — this is expected.
+
+Notes for `driver` (driver-level foreground mode):
+
+- The virtual mouse driver must be installed first: go to the `Tools` page and click install on the `Virtual mouse driver` card. If an instance uses this scheme while the driver is missing, clicking Start is blocked with a prompt. If the driver is not installed, you may alternatively install GHUB.
+- Stop every instance using the `driver` scheme before installing or uninstalling the driver, otherwise Windows refuses to remove the device.
+- `Mouse Move Method` only applies to this scheme: `driver` (relative-report loop, affected by Enhance Pointer Precision and mouse sensitivity) or `cursor` (sets the cursor position through the system cursor API in one call, unaffected by those mouse settings).
+- This scheme has not been widely tested and may still be detected by anti-cheat.
 
 ### Other Common PC Client Options
 

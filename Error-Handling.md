@@ -278,6 +278,29 @@ Check the `Multi-monitor Mode` and `Game Window Target Screen` options in the PC
 
 <img src="assets/question/q29.png" alt="Error 29" width="600">
 
+#### 27. Virtual display driver not installed
+
+Clicking Start shows a "Virtual display driver not installed" popup: the instance has `Enable VDD Virtual Display` turned on with `Auto-Manage VDD Screen` enabled, so the script has to enable the virtual display itself, but the matching display driver was not detected.
+
+Install the driver that matches `Virtual Display Type`:
+
+1. `ParsecVDD` (default): install the official [ParsecVDD driver](https://github.com/nomi-san/parsec-vdd/releases) (`ParsecVDisplay-v0.45-setup.exe`); no administrator privileges required.
+2. `MttVDD`: install the [Virtual Display Driver](https://github.com/VirtualDrivers/Virtual-Display-Driver/releases) (`Virtual.Display.Driver-vxx.xx.xx-setup-x64.exe`), then open the system display settings, select the new screen and set its resolution to 1920x1080 in portrait orientation. NKAS must also be run as administrator.
+
+If you do not want to install a driver for now, turn off `Auto-Manage VDD Screen` in the `Virtual Display` group of the task settings (shown as "Virtual display (VDD)" in the prompt), prepare a screen that meets the resolution requirements yourself, and try again.
+
+#### 28. Virtual mouse driver not installed
+
+Clicking Start shows a "Virtual mouse driver not installed" popup: the instance's `Mouse Control Scheme` is `driver`, which depends on the virtual mouse driver. Without the driver every click / swipe would fail after starting, so it is blocked before launch.
+
+How to fix:
+
+1. Go to the `Tools` page and click install on the `Virtual mouse driver` card.
+2. If the driver package is still present, NKAS first reinstalls it automatically (after a reboot the device may become hidden, and reinstalling rebuilds it). If it still fails, the driver package is missing too and must be reinstalled.
+3. You can also use GHUB instead, or switch `Mouse Control Scheme` back to `pyautogui` / `postmessage`.
+
+> ⚠️ Stop every instance using the `driver` scheme before installing or uninstalling the virtual mouse driver, otherwise Windows refuses to remove the device because the instances hold its device handle.
+
 ---
 
 ### Old Version FAQ
