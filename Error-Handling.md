@@ -284,7 +284,7 @@ Clicking Start shows a "Virtual display driver not installed" popup: the instanc
 
 Install the driver that matches `Virtual Display Type`:
 
-1. `ParsecVDD` (default): install the official [ParsecVDD driver](https://github.com/nomi-san/parsec-vdd/releases) (`ParsecVDisplay-v0.45-setup.exe`); no administrator privileges required.
+1. `ParsecVDD` (default): install the official [ParsecVDD driver](https://github.com/nomi-san/parsec-vdd/releases) (`ParsecVDisplay-v0.45-setup.exe`); no administrator privileges required. After installing, right-click the ParsecDisplay icon in the taskbar, untick `Options → Run on startup` and click `Exit`.
 2. `MttVDD`: install the [Virtual Display Driver](https://github.com/VirtualDrivers/Virtual-Display-Driver/releases) (`Virtual.Display.Driver-vxx.xx.xx-setup-x64.exe`), then open the system display settings, select the new screen and set its resolution to 1920x1080 in portrait orientation. NKAS must also be run as administrator.
 
 If you do not want to install a driver for now, turn off `Auto-Manage VDD Screen` in the `Virtual Display` group of the task settings (shown as "Virtual display (VDD)" in the prompt), prepare a screen that meets the resolution requirements yourself, and try again.

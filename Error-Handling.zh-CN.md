@@ -285,7 +285,7 @@
 
 按 `虚拟屏幕类型` 安装对应的驱动：
 
-1. `ParsecVDD`（默认）：安装官方 [ParsecVDD 驱动](https://github.com/nomi-san/parsec-vdd/releases)（`ParsecVDisplay-v0.45-setup.exe`），不需要管理员权限
+1. `ParsecVDD`（默认）：安装官方 [ParsecVDD 驱动](https://github.com/nomi-san/parsec-vdd/releases)（`ParsecVDisplay-v0.45-setup.exe`），不需要管理员权限；安装完成后右键任务栏的 ParsecDisplay 图标，取消勾选 `选项 → 开机启动`，再点击 `退出`
 2. `MttVDD`：安装 [Virtual Display Driver](https://github.com/VirtualDrivers/Virtual-Display-Driver/releases)（`Virtual.Display.Driver-vxx.xx.xx-setup-x64.exe`），安装后打开系统显示设置，选择出现的新屏幕并将其分辨率设为 1920x1080 竖屏，且 NKAS 需以管理员身份运行
 
 如果暂时不想安装驱动，也可以在任务设置的 `虚拟屏幕` 分组（提示中显示为「虚拟屏幕(VDD)」）中关闭 `自动管理VDD屏幕`，改为自行准备满足分辨率要求的屏幕后重试。
