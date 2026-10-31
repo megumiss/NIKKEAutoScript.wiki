@@ -3,6 +3,7 @@
 **语言**：简体中文 | [English](https://github.com/megumiss/NIKKEAutoScript/wiki/Home)
 
 - [首页](https://github.com/megumiss/NIKKEAutoScript/wiki/Home.zh-CN)
+- [快速安装教程](https://github.com/megumiss/NIKKEAutoScript/wiki/Quick-Installation-Guide.zh-CN)
 - [安装指南](https://github.com/megumiss/NIKKEAutoScript/wiki/Installation-Guide.zh-CN)
 - [PC端使用指南](https://github.com/megumiss/NIKKEAutoScript/wiki/Usage-Guide-PC-Client.zh-CN)
 - [模拟器使用指南](https://github.com/megumiss/NIKKEAutoScript/wiki/Usage-Guide-Emulator.zh-CN)

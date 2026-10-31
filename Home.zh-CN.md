@@ -4,7 +4,9 @@ NIKKEAutoScript（NKAS）使用文档，按以下分类查阅；遇到问题先�
 
 ## 1. 安装
 
-[安装指南](https://github.com/megumiss/NIKKEAutoScript/wiki/Installation-Guide.zh-CN) —— 环境准备与首次安装 NKAS 的步骤，新用户从这里开始
+[快速安装教程](https://github.com/megumiss/NIKKEAutoScript/wiki/Quick-Installation-Guide.zh-CN) —— Windows PC 客户端新用户按推荐方案完成下载、驱动安装、游戏路径与任务配置
+
+[安装指南](https://github.com/megumiss/NIKKEAutoScript/wiki/Installation-Guide.zh-CN) —— 环境准备与首次安装 NKAS 的完整步骤，包含非 full 安装包、旧版迁移和 Linux / Docker
 
 ## 2. 使用
 

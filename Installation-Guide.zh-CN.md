@@ -2,6 +2,8 @@
 
 本页带你从零完成 NKAS 的安装与首次启动。Windows 用户按顺序往下看即可；Linux 用户请直接跳到「Linux / Docker」一节。
 
+> 使用 Windows PC 客户端和 full 安装包的新用户，也可以直接查看[快速安装教程](https://github.com/megumiss/NIKKEAutoScript/wiki/Quick-Installation-Guide.zh-CN)，按推荐方案完成虚拟鼠标、1080p 虚拟屏幕、游戏路径和任务配置。
+
 > **遇到问题？** 在 [GitHub Issues](https://github.com/megumiss/NIKKEAutoScript/issues) 提交问题，或加入划水 QQ 群：[823265807](https://qm.qq.com/q/ibQKuQI9Ko)。
 
 > 💡 **设备支持**：仅支持 PC 客户端、arm 架构模拟器和安卓设备，**x86 模拟器会被禁止登录**。本项目基于 [Alas](https://github.com/LmeSzinc/AzurLaneAutoScript)（旧版本）开发。
