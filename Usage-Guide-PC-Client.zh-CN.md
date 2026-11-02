@@ -13,7 +13,7 @@
 
 **1080P（1920*1080）屏幕用户需要使用以下方案之一**：
 1. 使用 `VDD 虚拟屏幕`（推荐）：在 `PC客户端` 页的 `虚拟屏幕` 分组中开启 `启用VDD虚拟屏幕` 即可，主屏完全不受影响
-   1. `虚拟屏幕类型` 选择后端实现，默认 `ParsecVDD`：只需安装官方 [ParsecVDD 驱动](https://github.com/nomi-san/parsec-vdd/releases)（`ParsecVDisplay-v0.45-setup.exe`），**不需要管理员权限**；安装完成后右键任务栏的 ParsecDisplay 图标，取消勾选 `选项 → 开机启动`，再点击 `退出`；建屏、分辨率与屏幕序号都由 NKAS 自动处理，无需手动建屏或改系统显示设置
+   1. `虚拟屏幕类型` 选择后端实现，默认 `ParsecVDD`：只需安装官方 [ParsecVDD 驱动](https://github.com/nomi-san/parsec-vdd/releases)（`ParsecVDisplay-v0.45-setup.exe`），**不需要管理员权限**；安装完成后右键任务栏的 ParsecDisplay 图标，**取消勾选 `选项 → 开机启动`，再点击 `退出`**；建屏、分辨率与屏幕序号都由 NKAS 自动处理，无需手动建屏或改系统显示设置
    2. 若改用 `MttVDD`：需安装 [Virtual Display Driver](https://github.com/VirtualDrivers/Virtual-Display-Driver/releases)（`Virtual.Display.Driver-vxx.xx.xx-setup-x64.exe`），安装后在系统显示设置中选择出现的新屏幕、将其分辨率设为 1920x1080 竖屏，且 NKAS 需以管理员身份运行
    3. 开启 `启用VDD虚拟屏幕` 会自动打开 `多屏幕模式`，游戏窗口会移动到虚拟屏幕；屏幕序号在任务启动时自动定位，**无需手动选择 `游戏窗口目标屏幕`**。`自动管理VDD屏幕` 默认开启，任务启动时自动启用虚拟屏、结束后自动禁用
    4. 需要手动测试驱动是否可用时，可用任务页的 `启动虚拟屏幕` / `禁用虚拟屏幕` 按钮启停（对应 `手动管理VDD屏幕` 一行）
