@@ -21,6 +21,7 @@
 **Language**: [简体中文](https://github.com/megumiss/NIKKEAutoScript/wiki/Home.zh-CN) | English
 
 - [Home](https://github.com/megumiss/NIKKEAutoScript/wiki/Home)
+- [Quick Installation Guide](https://github.com/megumiss/NIKKEAutoScript/wiki/Quick-Installation-Guide)
 - [Installation Guide](https://github.com/megumiss/NIKKEAutoScript/wiki/Installation-Guide)
 - [PC Client Guide](https://github.com/megumiss/NIKKEAutoScript/wiki/Usage-Guide-PC-Client)
 - [Emulator Guide](https://github.com/megumiss/NIKKEAutoScript/wiki/Usage-Guide-Emulator)

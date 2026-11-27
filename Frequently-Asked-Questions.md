@@ -63,8 +63,11 @@ Open the `Deploy` page under the `System` group in the sidebar, find the `Run` p
    - On the Triggers tab, create a new trigger. Set a suitable schedule and frequency according to your needs; after 8 AM daily is recommended.
    - Modify the `Run` parameter: open the `Deploy` page under the `System` group in the sidebar, find the `Run` parameter under `Webui` and modify it in the UI (a restart is required to take effect).
    - On the Actions tab, create a new action. Select `Start a program`. For `Program/script`, select `deploy\launcher\nkas_auto.bat` under the script's extracted path.
-     <img src="assets/usage/task_2.png" alt="Task Config 1" width="600">  
-     **The following content is deprecated**  
+     <img src="assets/usage/task_2.png" alt="Task Config 1" width="600">
+
+     **The following content is deprecated**
+
      ~~If you need to start only the instance for a specific configuration file, you need to add two arguments: the first is the port, and the second is the configuration file name.~~
+
      <img src="assets/usage/task_3.png" alt="Task Config 2" width="600">
    - Click OK.
